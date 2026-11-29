@@ -101,6 +101,7 @@ article h3{font-size:18px;margin:22px 0 6px;letter-spacing:-.01em}
 article h4{font-size:16px;margin:18px 0 4px;color:var(--muted)}
 article p{margin:10px 0}
 blockquote{margin:14px 0;padding:11px 16px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 9px 9px 0;font-style:italic}
+blockquote p{margin:8px 0}
 ul,ol{padding-left:22px;margin:10px 0}
 li{margin:5px 0}
 hr{border:0;border-top:1px solid var(--rule);margin:26px 0}
@@ -256,7 +257,7 @@ body.playing #player{transform:none}
 </div>
 
 <script>
-const BUILD={"v": "f757cf55f0", "shell": "bacfr-shell-f757cf55f0", "files": ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json"]};
+const BUILD={"v": "0889e28746", "shell": "bacfr-shell-0889e28746", "files": ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json", "./data/oral/p2-presentation-douai.json"]};
 const $=s=>document.querySelector(s);
 const home=$('#home'), view=$('#view'), foot=$('#foot'), au=$('#au');
 const store={
@@ -344,6 +345,7 @@ function renderHome(tab){
       for(const id of g.textes) h+=cardTrack('oral:'+id);
     }
     for(const p of (o.a_venir||[])) h+='<div class="card dim"><div class="open"><div class="tag">'+esc(p.tag)+'</div><div class="ttl">'+esc(p.titre)+'</div></div></div>';
+    if((o.partie2||[]).length){ h+='<h2 class="sec">2ᵉ partie · œuvre choisie</h2>'; for(const id of o.partie2) h+=cardTrack('oral2:'+id); }
   }
   home.innerHTML=h; showResume(); foot.innerHTML=CAT.pied||'';
 }
@@ -449,6 +451,16 @@ function highlight(force){
   if(ci!==lastC || force){ document.querySelectorAll('.chip').forEach(e=>e.classList.toggle('on', +e.dataset.ci===ci)); lastC=ci; }
 }
 
+/* ---------- oral, 2e partie ---------- */
+async function renderOral2(id){
+  const key='oral2:'+id, t=TRK[key]; if(!t) return go('#/oral');
+  const d=await getJSON(t.data);
+  crumbs([['Oral','#/oral'],[t.titre]]); subhead(''); document.title=t.titre;
+  view.innerHTML='<div class="kicker blue">'+esc(d.kicker)+'</div><h1>'+t.titreHTML+'</h1>'+(d.sub?'<p class="hint">'+d.sub+'</p>':'')
+    +'<p><button class="btn listen blue" data-play="'+key+'">'+ICO_PLAY+' Écouter · '+fmt(t.dur)+'</button></p>'+d.body;
+  showView(); window.scrollTo(0,0);
+}
+
 /* ---------- liste de révision ---------- */
 function renderListe(){
   crumbs([['Accueil','#/'],['Ma liste de révision']]); subhead(''); document.title='Ma liste de révision';
@@ -479,6 +491,7 @@ async function route(){
     else if(p[0]==='ecrit' && p.length===2) await renderWork(p[1]);
     else if(p[0]==='ecrit' && p.length>=3) await renderFiche(p[1],p[2]);
     else if(p[0]==='oral' && p.length>=2) await renderLL(p[1]);
+    else if(p[0]==='oral2' && p.length>=2) await renderOral2(p[1]);
     else if(p[0]==='liste') renderListe();
     else renderHome();
   }catch(e){ view.innerHTML='<p class="empty">Contenu indisponible hors-ligne. Ouvre cette page une fois avec du réseau, ou télécharge tout depuis « Hors-ligne ».</p>'; showView(); }

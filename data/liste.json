@@ -1,0 +1,15 @@
+[
+ {"id":"poemes","txt":"Retravailler et ficher chaque poème du recueil","lien":"#/ecrit/douai","lien_txt":"Les 22 fiches poèmes"},
+ {"id":"sujet","txt":"Revoir l'analyse du sujet de la dissertation","lien":"#/ecrit/douai/00-methode-dissertation","lien_txt":"Fiche 1 · Méthode de la dissertation"},
+ {"id":"lettres","txt":"Travailler les lettres de Rimbaud ; amorce avec la lettre où il supplie un poète","lien":"#/ecrit/douai/11-lettres-de-rimbaud","lien_txt":"Fiche 12 · Les lettres de Rimbaud"},
+ {"id":"char","txt":"Le texte de René Char et son intro","lien":"#/ecrit/douai/12-prefaces-et-regards","lien_txt":"Fiche 13 · Préfaces et regards"},
+ {"id":"cours","txt":"Ficher tous mes cours sur Rimbaud pour le 2ᵉ DST et commencer à apprendre","lien":"#/ecrit/douai/01-rimbaud-vie","lien_txt":"Fiche 2 · Rimbaud, ce qui sert"},
+ {"id":"ll","txt":"Revoir toutes les analyses linéaires, avec les documents reçus","lien":"#/oral","lien_txt":"Les lectures linéaires"},
+ {"id":"oeuvre","txt":"Préparer la présentation de l'œuvre choisie et la montrer à la prof au plus vite","lien":"#/oral2/presentation-douai","lien_txt":"Présenter le Cahier de Douai"},
+ {"id":"carnet","txt":"Lire avec un carnet de lecture personnel"},
+ {"id":"genres","txt":"Revoir les différents genres"},
+ {"id":"oralblanc","txt":"Revoir les poèmes de l'oral blanc 1"},
+ {"id":"techniques","txt":"Revoir les fiches techniques","lien":"#/ecrit/douai/07-formes-et-versification","lien_txt":"Fiche 8 · Formes et versification"},
+ {"id":"verlaine","txt":"Préface de Verlaine aux Illuminations","lien":"#/ecrit/douai/12-prefaces-et-regards","lien_txt":"Fiche 13 · Préfaces et regards"},
+ {"id":"prefaces","txt":"Travailler sur des préfaces","lien":"#/ecrit/douai/12-prefaces-et-regards","lien_txt":"Fiche 13 · Préfaces et regards"}
+]

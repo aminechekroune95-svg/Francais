@@ -1,7 +1,7 @@
 // Service worker — Bac de français. Ne touche qu'à ses propres caches (préfixe « bacfr- »).
-const V = 'f757cf55f0';
+const V = '0889e28746';
 const SHELL = 'bacfr-shell-' + V, AUDIO = 'bacfr-audio-v1', FONTS = 'bacfr-fonts-v1';
-const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json"];
+const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json", "./data/oral/p2-presentation-douai.json"];
 
 self.addEventListener('install', e => {
   self.skipWaiting();

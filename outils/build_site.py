@@ -18,6 +18,25 @@ def strip(h): return re.sub(r'<[^>]+>', '', h)
 # ---------- écrit : Cahier de Douai ----------
 douai = json.load(open('data/ecrit/douai.json', encoding='utf-8'))
 F = douai['fiches']
+# fiches Markdown ajoutées depuis (dans fiches/ecrit/douai/, avec leur audio « NN-<id>.mp3 ») : on les intègre
+sys.path.insert(0, 'outils'); from md import md2html, inline
+connus = {f['id'] for f in F}
+for fn in sorted(os.listdir('fiches/ecrit/douai')):
+    fid = fn[:-3]
+    if not fn.endswith('.md') or fid in connus: continue
+    raw = open('fiches/ecrit/douai/' + fn, encoding='utf-8').read()
+    first, rest = raw.split('\n', 1)
+    first = first.lstrip('# ').strip(); tag, ttl = [x.strip() for x in first.split('—', 1)]
+    m = re.match(r'\s*\*(.+?)\*\s*\n', rest); sub = m.group(1).strip() if m else ''
+    if m: rest = rest[m.end():]
+    body = md2html(rest)
+    aud = next(a for a in os.listdir('audio/ecrit/douai') if a.endswith('-' + fid + '.mp3'))
+    court = {'11-lettres-de-rimbaud': 'Les lettres de Rimbaud', '12-prefaces-et-regards': 'Préfaces et regards'}.get(fid, strip(inline(ttl)).split(' : ')[0].capitalize())
+    entry = dict(id=fid, tag=inline(tag), title=inline(ttl), plainTitle=tag.capitalize().replace('Fiche', 'Fiche') + ' · ' + court,
+                 sub=inline(sub), kind='poeme' if fid.startswith('p') else 'transversal', body=body, audio=aud, dur=0,
+                 plain=re.sub(r'<[^>]+>', ' ', body).lower())
+    pos = next((i for i, f in enumerate(F) if f['kind'] == 'poeme'), len(F)) if entry['kind'] == 'transversal' else len(F)
+    F.insert(pos, entry); connus.add(fid)
 p_douai = []
 for f in F:
     lab, _, ttl = f['plainTitle'].partition(' · ')
@@ -62,11 +81,28 @@ for lid in ORDRE:
             md += [html.unescape(strip(p['h'].replace('<q>', '« ').replace('</q>', ' »'))), '']
     open(f"fiches/oral/{d['num']:02d}-{lid}.md", 'w', encoding='utf-8').write('\n'.join(md))
 
+# ---------- oral, 2e partie : pages simples (Markdown → HTML) ----------
+p_oral2 = []
+for fn in sorted(os.listdir('fiches/oral')):
+    if 'partie-2' not in fn: continue
+    raw = open('fiches/oral/' + fn, encoding='utf-8').read()
+    first, rest = raw.split('\n', 1)
+    m = re.match(r'\s*\*(.+?)\*\s*\n', rest); sub = m.group(1).strip() if m else ''
+    if m: rest = rest[m.end():]
+    pid = 'presentation-douai'; audio = 'audio/oral/05-presentation-douai.mp3'
+    page = dict(id=pid, kicker='Oral · 2ᵉ partie · œuvre choisie', titre=first.lstrip('# ').split('—', 1)[1].strip(),
+                sub=inline(sub), body=md2html(rest), audio=audio, dur=dur(audio))
+    json.dump(page, open(f'data/oral/p2-{pid}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    p_oral2.append(dict(id=pid, label='Oral · 2ᵉ partie', titre='Présenter le Cahier de Douai', tag='2ᵉ partie · œuvre choisie',
+                        titreHTML='Présenter le <em>Cahier de Douai</em>', sub='Présentation modèle (3 min) + 10 questions d\'entretien',
+                        audio=audio, dur=page['dur'], href='#/oral2/' + pid, album='Oral · 2ᵉ partie', data=f'data/oral/p2-{pid}.json'))
+
 liste = json.load(open('data/liste.json', encoding='utf-8')) if os.path.exists('data/liste.json') else None
 cat = dict(
   groupes=dict(douai=dict(label=f"Écrit · Cahier de Douai ({len(p_douai)} fiches)", mo=mo([p['audio'] for p in p_douai])),
-               oral=dict(label=f"Oral · lectures linéaires ({len(p_oral)})", mo=mo([p['audio'] for p in p_oral]))),
-  pistes=dict(douai=p_douai, oral=p_oral),
+               oral=dict(label=f"Oral · lectures linéaires ({len(p_oral)})", mo=mo([p['audio'] for p in p_oral])),
+               oral2=dict(label="Oral · 2ᵉ partie : présenter l'œuvre", mo=mo([p['audio'] for p in p_oral2]))),
+  pistes=dict(douai=p_douai, oral=p_oral, oral2=p_oral2),
   ecrit=dict(intro="Dissertation sur œuvre : une œuvre par objet d'étude. Chaque fiche a son audio.",
              oeuvres=[dict(id='douai', statut='ok', objet='Poésie du XIXᵉ au XXIᵉ siècle', titre='Cahier de Douai', auteur='Rimbaud',
                            sous=f"Parcours « Émancipations créatrices » · {len(p_douai)} fiches · {len(p_douai)} audios · "
@@ -79,7 +115,8 @@ cat = dict(
   oral=dict(intro="Tes lectures linéaires : le texte annoté pour la diction (e muets, diérèses, liaisons, enjambements), "
                   "ton explication, et l'audio complet lu par la même voix que les fiches.",
             groupes=[dict(titre='Poésie · Cahier de Douai et parcours', textes=ORDRE)],
-            a_venir=[dict(tag='Textes 5 à 7', titre='À ajouter')]),
+            a_venir=[dict(tag='Textes 5 à 7', titre='À ajouter')],
+            partie2=[p['id'] for p in p_oral2]),
   liens={v: k for k, v in FICHE_DU_POEME.items()},
   liens_inv={k: ['douai', v] for k, v in FICHE_DU_POEME.items()},
   pied="Contenus : fiches et explications (Markdown) dans le dossier <a href=\"https://github.com/aminechekroune95-svg/Francais/tree/main/fiches\">fiches</a> du dépôt.",
@@ -89,7 +126,7 @@ json.dump(cat, open('data/catalogue.json', 'w', encoding='utf-8'), ensure_ascii=
 
 # ---------- coquille de l'app + service worker ----------
 files = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png',
-         './data/catalogue.json', './data/ecrit/douai.json'] + [f'./data/oral/{l}.json' for l in ORDRE]
+         './data/catalogue.json', './data/ecrit/douai.json'] + [f'./data/oral/{l}.json' for l in ORDRE] + [f"./{p['data']}" for p in p_oral2]
 tpl = open('outils/template-index.html', encoding='utf-8').read()
 h = hashlib.sha1()
 for f in files[2:] + ['outils/template-index.html', 'outils/template-sw.js']:
