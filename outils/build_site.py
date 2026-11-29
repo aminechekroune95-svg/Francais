@@ -17,7 +17,8 @@ def strip(h): return re.sub(r'<[^>]+>', '', h)
 
 # ---------- écrit : Cahier de Douai ----------
 douai = json.load(open('data/ecrit/douai.json', encoding='utf-8'))
-F = douai['fiches']
+F = [f for f in douai['fiches'] if f.get('src') != 'md']   # les fiches issues du Markdown sont reconstruites à chaque fois
+douai['fiches'] = F
 # fiches Markdown ajoutées depuis (dans fiches/ecrit/douai/, avec leur audio « NN-<id>.mp3 ») : on les intègre
 sys.path.insert(0, 'outils'); from md import md2html, inline
 connus = {f['id'] for f in F}
@@ -34,7 +35,7 @@ for fn in sorted(os.listdir('fiches/ecrit/douai')):
     court = {'11-lettres-de-rimbaud': 'Les lettres de Rimbaud', '12-prefaces-et-regards': 'Préfaces et regards'}.get(fid, strip(inline(ttl)).split(' : ')[0].capitalize())
     entry = dict(id=fid, tag=inline(tag), title=inline(ttl), plainTitle=tag.capitalize().replace('Fiche', 'Fiche') + ' · ' + court,
                  sub=inline(sub), kind='poeme' if fid.startswith('p') else 'transversal', body=body, audio=aud, dur=0,
-                 plain=re.sub(r'<[^>]+>', ' ', body).lower())
+                 plain=re.sub(r'<[^>]+>', ' ', body).lower(), src='md')
     pos = next((i for i, f in enumerate(F) if f['kind'] == 'poeme'), len(F)) if entry['kind'] == 'transversal' else len(F)
     F.insert(pos, entry); connus.add(fid)
 p_douai = []

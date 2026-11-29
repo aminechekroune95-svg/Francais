@@ -81,5 +81,5 @@ Choisis-en une et adapte-la au sujet. Une amorce = deux ou trois phrases, puis t
 |---|---|
 | « Dans la lettre du voyant, il demande de brûler ses poèmes » | La demande de brûler date du **10 juin 1871**, après les lettres du voyant |
 | « Le *Cahier de Douai* applique la théorie du voyant » | La théorie est **postérieure** de sept mois |
-| Confondre les deux lettres du voyant | **13 mai** à Izambard (« JE est un autre ») ; **15 mai** à Demeny (le « dérèglement de tous les sens ») |
+| Confondre les deux lettres du voyant | **13 mai** à Izambard, courte ; **15 mai** à Demeny, longue et théorique (le « raisonné dérèglement de tous les sens »). « JE est un autre » figure dans les deux |
 | « Rimbaud a seize ans dans la lettre à Banville » | Il a **quinze ans et demi** et prétend en avoir presque dix-sept |
