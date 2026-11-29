@@ -1,11 +1,29 @@
-// Service worker — Bac de français. Ne touche qu'à ses propres caches (préfixe « bacfr- »).
-const V = 'a8cecd5971';
+// Service worker — Bac de français.
+// Rôle : enregistrer l'interface de l'app sur le téléphone (elle s'ouvre alors sans réseau)
+// et servir les audios téléchargés. Il ne touche qu'à ses propres caches (préfixe « bacfr- »).
+const V = 'c19176d75e';
 const SHELL = 'bacfr-shell-' + V, AUDIO = 'bacfr-audio-v1', FONTS = 'bacfr-fonts-v1';
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json", "./data/oral/p2-presentation-douai.json"];
+const FONT_CSS = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap";
+
+async function cacheFonts() {
+  const c = await caches.open(FONTS);
+  const r = await fetch(FONT_CSS, { mode: 'cors' });
+  if (!r.ok) return;
+  await c.put(FONT_CSS, r.clone());
+  const css = await r.text();
+  const urls = [...css.matchAll(/url\((https:[^)]+)\)/g)].map(m => m[1]);
+  await Promise.all(urls.map(u => c.match(u).then(hit => hit || fetch(u, { mode: 'cors' }).then(x => x.ok && c.put(u, x))).catch(() => {})));
+}
 
 self.addEventListener('install', e => {
-  self.skipWaiting();
-  e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).catch(() => {}));
+  // Si une seule pièce de l'interface manque, l'installation échoue et l'ancienne version reste en place.
+  e.waitUntil((async () => {
+    const c = await caches.open(SHELL);
+    await c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })));
+    try { await cacheFonts(); } catch (err) {}
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', e => {
@@ -39,23 +57,20 @@ async function fromAudioCache(req, url) {
   });
 }
 
-// Réseau d'abord (contenu toujours à jour), cache si le réseau est absent ou trop lent.
-function networkFirst(req) {
-  return caches.open(SHELL).then(c => new Promise(resolve => {
-    let done = false;
-    const fallback = async () => {
-      const hit = await c.match(req, { ignoreSearch: true }) || (req.mode === 'navigate' ? await c.match('./index.html') : null);
-      return hit;
-    };
-    const timer = setTimeout(async () => { const hit = await fallback(); if (hit && !done) { done = true; resolve(hit); } }, 3500);
-    fetch(req).then(r => {
-      if (r.ok && r.type === 'basic') { const copy = r.clone(); c.put(req, copy).catch(() => {}); }
-      if (!done) { done = true; clearTimeout(timer); resolve(r); }
-    }).catch(async () => {
-      clearTimeout(timer); if (done) return;
-      const hit = await fallback(); done = true; resolve(hit || Response.error());
-    });
-  }));
+// Interface et données : d'abord la copie enregistrée (ouverture instantanée, même sans réseau),
+// sinon le réseau. Une nouvelle version du site installe un nouveau service worker, et l'app propose de recharger.
+async function shellFirst(req) {
+  const c = await caches.open(SHELL);
+  let hit = await c.match(req, { ignoreSearch: true });
+  if (!hit && req.mode === 'navigate') hit = await c.match('./index.html');
+  if (hit) return hit;
+  try {
+    const r = await fetch(req);
+    if (r.ok && r.type === 'basic') c.put(req, r.clone()).catch(() => {});
+    return r;
+  } catch (err) {
+    return Response.error();
+  }
 }
 
 self.addEventListener('fetch', e => {
@@ -64,13 +79,14 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.origin === 'https://fonts.googleapis.com' || url.origin === 'https://fonts.gstatic.com') {
     e.respondWith(caches.open(FONTS).then(async c => {
-      const hit = await c.match(req);
-      const net = fetch(req).then(r => { if (r.ok || r.type === 'opaque') c.put(req, r.clone()).catch(() => {}); return r; }).catch(() => hit);
-      return hit || net;
+      const hit = await c.match(req.url);
+      if (hit) return hit;
+      try { const r = await fetch(req); if (r.ok || r.type === 'opaque') c.put(req.url, r.clone()).catch(() => {}); return r; }
+      catch (err) { return Response.error(); }
     }));
     return;
   }
   if (url.origin !== location.origin) return;
   if (url.pathname.endsWith('.mp3')) { e.respondWith(fromAudioCache(req, url)); return; }
-  e.respondWith(networkFirst(req));
+  e.respondWith(shellFirst(req));
 });

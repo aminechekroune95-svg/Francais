@@ -135,6 +135,7 @@ for f in files[2:] + ['outils/template-index.html', 'outils/template-sw.js']:
 V = h.hexdigest()[:10]
 build = f"const BUILD={json.dumps(dict(v=V, shell='bacfr-shell-' + V, files=files), ensure_ascii=False)};"
 open('index.html', 'w', encoding='utf-8').write(tpl.replace('/*__BUILD__*/', build))
-sw = open('outils/template-sw.js', encoding='utf-8').read().replace('__V__', V).replace('__FILES__', json.dumps(files))
+fontcss = re.search(r'href="(https://fonts\.googleapis\.com/css2[^"]+)"', tpl).group(1).replace('&amp;', '&')
+sw = open('outils/template-sw.js', encoding='utf-8').read().replace('__V__', V).replace('__FILES__', json.dumps(files)).replace('__FONTCSS__', json.dumps(fontcss))
 open('sw.js', 'w', encoding='utf-8').write(sw)
 print('ok', V, f"douai {len(p_douai)} pistes {cat['groupes']['douai']['mo']} Mo · oral {len(p_oral)} pistes {cat['groupes']['oral']['mo']} Mo")
