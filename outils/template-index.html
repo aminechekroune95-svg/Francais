@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bac de français — Révisions</title>
+<meta name="description" content="Révisions du bac de français : écrit (Cahier de Douai, fiches et audios) et oral (lectures linéaires lues et expliquées).">
+<meta name="theme-color" content="#8c2f23">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bac français">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fbf8f2; --ink:#1c1a17; --muted:#6f6659; --rule:#e2dacb;
+  --accent:#8c2f23; --accent2:#2a4a63; --card:#ffffff; --hl:#f3e7c9;
+  --shadow:0 1px 2px rgba(28,26,23,.06),0 8px 24px -12px rgba(28,26,23,.18);
+  --safe-b: env(safe-area-inset-bottom, 0px); --safe-t: env(safe-area-inset-top, 0px);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#14161a; --ink:#e8e3da; --muted:#9a9388; --rule:#2b2f36; --accent:#e0705f; --accent2:#8fb5d0; --card:#1b1e23; --hl:#3a3322;
+         --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px -12px rgba(0,0,0,.6);}
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.65 "Fraunces",Georgia,serif;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit}
+a{color:var(--accent2)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 40px}
+body.playing .wrap{padding-bottom:160px}
+header.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--rule);padding-top:var(--safe-t)}
+.top-in{max-width:720px;margin:0 auto;padding:12px 20px 11px}
+.brandrow{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.brand{font-weight:700;font-size:19px;letter-spacing:-.01em;background:none;border:0;padding:0;cursor:pointer;font-family:"Fraunces",Georgia,serif}
+.brand span{color:var(--accent)}
+.pill{font:600 11.5px/1 "Inter",system-ui;color:var(--muted);border:1px solid var(--rule);border-radius:999px;padding:6px 10px;background:var(--card);cursor:pointer;white-space:nowrap}
+.pill.ok{color:var(--accent2);border-color:var(--accent2)}
+.crumbs{font:500 12.5px/1.3 "Inter",system-ui;color:var(--muted);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.crumbs:empty{display:none}
+.crumbs a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.crumbs b{color:var(--ink);font-weight:600}
+#subhead:empty{display:none}
+#search{width:100%;margin-top:10px;padding:11px 14px;border:1px solid var(--rule);border-radius:10px;background:var(--card);color:var(--ink);font:400 15px/1.3 "Inter",system-ui;outline:none}
+#search:focus{border-color:var(--accent2)}
+.tabs{display:flex;gap:6px;margin-top:10px}
+.tab{flex:1;padding:8px 6px;border:1px solid var(--rule);border-radius:9px;background:transparent;color:var(--muted);font:600 13px/1 "Inter",system-ui;cursor:pointer}
+.tab.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.seg{display:flex;margin-top:10px;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:3px}
+.seg button{flex:1;border:0;background:transparent;border-radius:9px;padding:10px 6px;font:600 14.5px/1 "Inter",system-ui;color:var(--muted);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--paper)}
+.seg button small{display:block;font:500 11px/1.2 "Inter",system-ui;margin-top:4px;opacity:.75}
+.resume{display:none;margin:18px 0 0;padding:13px 15px;border:1px solid var(--accent2);border-radius:12px;background:var(--card);font:500 14px/1.4 "Inter",system-ui;cursor:pointer;width:100%;text-align:left}
+.resume.on{display:flex;align-items:center;gap:10px}
+.resume b{color:var(--accent2)}
+.playall{display:block;width:100%;margin:16px 0 0;padding:12px;border-radius:11px;border:0;background:var(--accent);color:#fff;font:600 14px/1 "Inter",system-ui;cursor:pointer}
+.playall.blue{background:var(--accent2)}
+h2.sec{font:600 13px/1 "Inter",system-ui;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:30px 0 14px}
+.lead{font:400 14.5px/1.55 "Inter",system-ui;color:var(--muted);margin:16px 0 0}
+.card{display:flex;gap:12px;align-items:stretch;width:100%;background:var(--card);border:1px solid var(--rule);border-radius:13px;margin-bottom:9px;box-shadow:var(--shadow);overflow:hidden}
+.card .open{flex:1;min-width:0;text-align:left;background:none;border:0;padding:14px 4px 14px 16px;cursor:pointer;text-decoration:none;color:inherit;display:block}
+.card .tag{font:600 11px/1 "Inter",system-ui;letter-spacing:.09em;color:var(--accent);text-transform:uppercase}
+.card.oral .tag{color:var(--accent2)}
+.card .ttl{font-weight:600;font-size:17px;margin-top:5px;letter-spacing:-.01em;line-height:1.3}
+.card .sub{font:400 12.5px/1.45 "Inter",system-ui;color:var(--muted);margin-top:4px}
+.card .play{flex:0 0 64px;border:0;border-left:1px solid var(--rule);background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--accent)}
+.card.oral .play{color:var(--accent2)}
+.card .play svg{width:22px;height:22px}
+.card .play small{font:500 11px/1 "Inter",system-ui;color:var(--muted)}
+.card .go{flex:0 0 44px;display:flex;align-items:center;justify-content:center;color:var(--muted);font:600 20px/1 "Inter",system-ui}
+.card.now{border-color:var(--accent)}
+.card.oral.now{border-color:var(--accent2)}
+.card.now .play{background:color-mix(in srgb,var(--accent) 10%,transparent)}
+.card.seen .ttl::after{content:" ✓";color:var(--accent2);font-size:14px}
+.card .cached{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent2);margin-left:6px;vertical-align:middle}
+.card.big .open{padding:18px 6px 18px 18px}
+.card.big .ttl{font-size:21px}
+.card.dim{box-shadow:none;background:transparent;border-style:dashed;opacity:.8}
+.card.dim .open{cursor:default}
+.card.dim .ttl{font-size:15.5px;color:var(--muted);font-weight:500}
+article{display:none}
+article.on{display:block;animation:fade .18s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1}}
+.backbar{display:flex;align-items:center;gap:10px;margin:18px 0 6px;flex-wrap:wrap}
+.btn{border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:9px;padding:9px 13px;font:600 13px/1 "Inter",system-ui;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.pri{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn.listen{background:var(--accent);border-color:var(--accent);color:#fff;display:inline-flex;align-items:center;gap:8px;padding:11px 15px;font-size:14px}
+.btn.listen.blue{background:var(--accent2);border-color:var(--accent2)}
+.btn.listen svg,.btn.ghost svg{width:16px;height:16px}
+.btn.ghost{display:inline-flex;align-items:center;gap:8px;padding:11px 14px;font-size:14px}
+article h1{font-size:27px;line-height:1.22;letter-spacing:-.02em;margin:6px 0 4px}
+article h1 small{display:block;font-size:16px;font-weight:400;font-style:italic;color:var(--muted);letter-spacing:0;margin-top:2px}
+.kicker{font:600 11px/1 "Inter",system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.kicker.blue{color:var(--accent2)}
+article h2{font-size:15px;font-family:"Inter",system-ui;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--accent2);margin:30px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+article h3{font-size:18px;margin:22px 0 6px;letter-spacing:-.01em}
+article h4{font-size:16px;margin:18px 0 4px;color:var(--muted)}
+article p{margin:10px 0}
+blockquote{margin:14px 0;padding:11px 16px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 9px 9px 0;font-style:italic}
+ul,ol{padding-left:22px;margin:10px 0}
+li{margin:5px 0}
+hr{border:0;border-top:1px solid var(--rule);margin:26px 0}
+code{font:500 13px/1 ui-monospace,Menlo,monospace;background:var(--card);padding:1px 5px;border-radius:5px;border:1px solid var(--rule)}
+.tw{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch}
+table{border-collapse:collapse;width:100%;font:400 14.5px/1.45 "Inter",system-ui;min-width:420px}
+th,td{border:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--card);font-weight:600;color:var(--accent2)}
+.nav{display:flex;gap:9px;margin:32px 0 10px}
+.nav .btn{flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hint{font:400 13px/1.5 "Inter",system-ui;color:var(--muted);margin:10px 0 0}
+.empty{color:var(--muted);font:400 15px "Inter",system-ui;padding:28px 0}
+.xlink{display:flex;gap:10px;align-items:center;margin:18px 0;padding:12px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--card);font:500 14px/1.4 "Inter",system-ui;color:var(--ink);text-decoration:none}
+.xlink b{color:var(--accent2)}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--rule);font:400 12.5px/1.6 "Inter",system-ui;color:var(--muted)}
+
+/* ---------- page de lecture linéaire ---------- */
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:10px 0 4px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;border:1px solid var(--rule);background:var(--card);border-radius:999px;padding:7px 12px;font:600 12.5px/1 "Inter",system-ui;cursor:pointer;color:var(--ink)}
+.chip small{font-weight:500;color:var(--muted);margin-left:5px;font-variant-numeric:tabular-nums}
+.chip.on{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.chip.on small{color:#fff;opacity:.8}
+.box{margin:18px 0 6px;padding:14px 16px;border:1px solid var(--rule);border-left:3px solid var(--accent2);border-radius:0 12px 12px 0;background:var(--card);font:400 14.5px/1.55 "Inter",system-ui}
+.box h3{font:600 11px/1 "Inter",system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);margin:4px 0 6px}
+.box h3:not(:first-child){margin-top:14px}
+.box p{margin:0}
+.box ol{margin:4px 0 0;padding-left:20px}
+.box .warn{color:var(--muted);font-size:13px;margin-top:12px}
+.poemhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:30px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+.poemhead h2{margin:0;padding:0;border:0}
+.switch{font:600 12px/1 "Inter",system-ui;color:var(--muted);display:flex;align-items:center;gap:7px;cursor:pointer;user-select:none}
+.switch input{width:34px;height:20px;appearance:none;-webkit-appearance:none;background:var(--rule);border-radius:99px;position:relative;cursor:pointer;margin:0;transition:background .15s}
+.switch input::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s;box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.switch input:checked{background:var(--accent2)}
+.switch input:checked::after{left:16px}
+.legend{font:400 12.5px/1.6 "Inter",system-ui;color:var(--muted);margin:6px 0 12px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.legend.off{display:none}
+.poem{margin:8px 0 6px}
+.poem .ptitle{font-weight:600;font-size:18px;margin:0 0 2px}
+.poem .psub{font-style:italic;color:var(--muted);margin:0 0 10px;font-size:15px}
+.st{margin:0 0 14px}
+.v{display:flex;gap:10px;align-items:baseline;padding:3px 8px 3px 0;border-radius:8px;cursor:pointer;transition:background .2s}
+.v .vn{flex:0 0 26px;text-align:right;font:500 11px/1 "Inter",system-ui;color:var(--muted);font-variant-numeric:tabular-nums}
+.v .vt{flex:1;font-size:16.5px;line-height:1.5;padding-left:1.2em;text-indent:-1.2em}
+.v.now{background:var(--hl)}
+.v.now .vn{color:var(--accent2);font-weight:700}
+.em{color:var(--accent);font-weight:700;text-decoration:underline dotted;text-underline-offset:3px}
+.di{color:var(--accent2);font-style:normal;font-weight:700;padding:0 1px}
+.li{color:var(--accent2);font-style:normal;font-weight:700}
+.en{color:var(--accent2);font-style:normal;font-family:"Inter",system-ui;font-size:13px}
+.rj{text-decoration:underline wavy var(--accent2);text-underline-offset:4px;text-decoration-thickness:1px}
+.expl section{margin:0}
+.expl h2{display:flex;align-items:center;gap:9px}
+.expl h2 .sp{flex:0 0 auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--accent2);background:transparent;color:var(--accent2);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.expl h2 .sp svg{width:13px;height:13px}
+.expl h2 em{font-style:normal;text-transform:none;letter-spacing:0;color:var(--muted);font-weight:500}
+.para{padding:2px 6px;margin:8px -6px;border-radius:8px;transition:background .2s}
+.para.now{background:var(--hl)}
+.para q{quotes:"« " " »";font-style:italic}
+.para b{font-weight:600;color:var(--accent2)}
+
+/* ---------- liste ---------- */
+.todo{display:flex;gap:12px;align-items:flex-start;padding:12px 2px;border-bottom:1px solid var(--rule);font:400 15px/1.45 "Inter",system-ui}
+.todo input{flex:0 0 auto;width:20px;height:20px;margin:1px 0 0;accent-color:var(--accent2)}
+.todo.done .tx{color:var(--muted);text-decoration:line-through}
+.todo a{display:inline-block;margin-top:4px;font-size:13px}
+.prog{height:6px;border-radius:99px;background:var(--rule);overflow:hidden;margin:12px 0 6px}
+.prog i{display:block;height:100%;background:var(--accent2);width:0;transition:width .2s}
+
+/* ---------- lecteur ---------- */
+#player{position:fixed;left:0;right:0;bottom:0;z-index:60;background:color-mix(in srgb,var(--card) 96%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--rule);box-shadow:0 -8px 30px -12px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .25s ease;padding-bottom:var(--safe-b)}
+body.playing #player{transform:none}
+.pl-in{max-width:720px;margin:0 auto;padding:10px 16px 12px}
+.pl-title{display:flex;align-items:baseline;gap:8px;cursor:pointer;min-width:0}
+.pl-title .n{font:600 11px/1 "Inter",system-ui;color:var(--accent);letter-spacing:.06em;flex:0 0 auto}
+.pl-title .t{font:600 14.5px/1.3 "Inter",system-ui;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pl-title .c{font:500 12px/1.3 "Inter",system-ui;color:var(--accent2);white-space:nowrap;flex:0 0 auto}
+.pl-seek{display:flex;align-items:center;gap:9px;margin:8px 0 6px;font:500 11.5px/1 "Inter",system-ui;color:var(--muted);font-variant-numeric:tabular-nums}
+.pl-seek input{flex:1;accent-color:var(--accent);height:22px;margin:0}
+.pl-ctl{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.ic{border:0;background:transparent;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink)}
+.ic svg{width:24px;height:24px}
+.ic.big{width:54px;height:54px;background:var(--accent);color:#fff}
+.ic.big svg{width:26px;height:26px}
+.ic.txt{width:auto;padding:0 10px;border-radius:9px;border:1px solid var(--rule);height:34px;font:600 12.5px/1 "Inter",system-ui}
+
+/* ---------- panneau hors-ligne ---------- */
+#off{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.4);display:none;align-items:flex-end;justify-content:center}
+#off.on{display:flex}
+.sheet{background:var(--paper);width:100%;max-width:720px;border-radius:18px 18px 0 0;padding:22px 22px calc(26px + var(--safe-b));font:400 15px/1.55 "Inter",system-ui;max-height:90vh;overflow:auto}
+.sheet h3{font:600 18px/1.3 "Fraunces",serif;margin:0 0 8px}
+.offrow{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.offrow div{flex:1;min-width:0}
+.offrow b{display:block;font-weight:600}
+.offrow small{color:var(--muted)}
+.bar{height:8px;border-radius:99px;background:var(--rule);overflow:hidden;margin:16px 0 8px}
+.bar i{display:block;height:100%;width:0;background:var(--accent2);transition:width .2s}
+.sheet .row{display:flex;gap:9px;margin-top:16px}
+.sheet .row .btn{flex:1;padding:12px}
+.sheet small{color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <div class="brandrow">
+      <button class="brand" data-go="#/">Bac de <span>français</span></button>
+      <button class="pill" id="offpill">Hors-ligne…</button>
+    </div>
+    <nav class="crumbs" id="crumbs"></nav>
+    <div id="subhead"></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="home"></div>
+  <article id="view"></article>
+  <footer id="foot"></footer>
+</div>
+
+<div id="player" aria-label="Lecteur audio">
+  <div class="pl-in">
+    <div class="pl-title" id="pltitle"><span class="n" id="pln"></span><span class="t" id="plt"></span><span class="c" id="plc"></span></div>
+    <div class="pl-seek"><span id="cur">0:00</span><input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Position"><span id="dur">0:00</span></div>
+    <div class="pl-ctl">
+      <button class="ic txt" id="rate" aria-label="Vitesse">1×</button>
+      <button class="ic" id="prev" aria-label="Précédent"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></button>
+      <button class="ic" id="back15" aria-label="Reculer de 15 secondes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><text x="12" y="15.5" font-size="7.5" text-anchor="middle" fill="currentColor" stroke="none" font-family="Inter,system-ui" font-weight="700">15</text></svg></button>
+      <button class="ic big" id="pp" aria-label="Lecture"><svg id="ppico" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+      <button class="ic" id="fwd15" aria-label="Avancer de 15 secondes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/><text x="12" y="15.5" font-size="7.5" text-anchor="middle" fill="currentColor" stroke="none" font-family="Inter,system-ui" font-weight="700">15</text></svg></button>
+      <button class="ic" id="next" aria-label="Suivant"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></button>
+      <button class="ic txt" id="close" aria-label="Fermer le lecteur">✕</button>
+    </div>
+  </div>
+</div>
+<audio id="au" preload="none"></audio>
+
+<div id="off" role="dialog" aria-modal="true">
+  <div class="sheet">
+    <h3>Écouter sans réseau</h3>
+    <div>Télécharge les audios une fois (en wifi de préférence) : ensuite l'app et l'audio marchent partout, même sans réseau.</div>
+    <div id="offrows"></div>
+    <div class="bar"><i id="offbar"></i></div>
+    <small id="offstat"></small>
+    <div class="row">
+      <button class="btn" id="offclose">Fermer</button>
+      <button class="btn pri" id="offall">Tout télécharger</button>
+    </div>
+    <p class="hint" id="installhint"></p>
+  </div>
+</div>
+
+<script>
+/*__BUILD__*/
+const $=s=>document.querySelector(s);
+const home=$('#home'), view=$('#view'), foot=$('#foot'), au=$('#au');
+const store={
+  get(k,d){ try{ const v=localStorage.getItem(k); return v===null?d:JSON.parse(v); }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=s=>{ s=Math.max(0,Math.floor(s||0)); const m=Math.floor(s/60), r=s%60; return m+':'+String(r).padStart(2,'0'); };
+const fmtH=s=>{ const m=Math.round(s/60); return m>=60? Math.floor(m/60)+' h '+String(m%60).padStart(2,'0') : m+' min'; };
+const PLAY='<path d="M8 5v14l11-7z"/>', PAUSE='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>';
+const ICO_PLAY='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
+const AUDIO_CACHE='bacfr-audio-v1';
+
+let CAT=null, TRK={}, QUEUE={}, cur=null, stopAt=null, cachedSet=new Set();
+const DATA={};
+async function getJSON(url){
+  if(DATA[url]) return DATA[url];
+  const r=await fetch(url); if(!r.ok) throw new Error(url+' '+r.status);
+  return DATA[url]=await r.json();
+}
+let seen=store.get('cdd-seen',{}), seenLL=store.get('bf-seen-oral',{});
+
+/* ---------- pistes ---------- */
+function buildTracks(){
+  TRK={}; QUEUE={};
+  for(const [g,list] of Object.entries(CAT.pistes)){
+    QUEUE[g]=[];
+    for(const p of list){
+      const key=g+':'+p.id;
+      TRK[key]=Object.assign({key,group:g},p);
+      QUEUE[g].push(key);
+    }
+  }
+}
+const isOral=k=>k&&k.startsWith('oral');
+function chapAt(tr,t){ if(!tr||!tr.chapitres) return -1; let i=-1; tr.chapitres.forEach((c,j)=>{ if(c.t<=t+0.5) i=j; }); return i; }
+
+/* ---------- en-tête ---------- */
+function crumbs(parts){
+  $('#crumbs').innerHTML=parts.map((p,i)=> i===parts.length-1 ? '<b>'+p[0]+'</b>' : '<a href="'+p[1]+'">'+p[0]+'</a><span>›</span>').join(' ');
+}
+function subhead(h){ $('#subhead').innerHTML=h||''; }
+function showHome(){ view.classList.remove('on'); view.innerHTML=''; home.style.display=''; foot.style.display=''; }
+function showView(){ home.style.display='none'; foot.style.display='none'; view.classList.add('on'); }
+
+/* ---------- accueil ---------- */
+function cardTrack(key, extraSub){
+  const t=TRK[key]; if(!t) return '';
+  const oral=isOral(key);
+  const isSeen= oral? seenLL[t.id] : seen[t.id];
+  return '<div class="card'+(oral?' oral':'')+(isSeen?' seen':'')+(key===cur?' now':'')+'" data-k="'+key+'">'
+    +'<a class="open" href="'+t.href+'">'
+    +'<div class="tag">'+esc(t.tag)+(cachedSet.has(t.audio)?'<span class="cached" title="Disponible hors-ligne"></span>':'')+'</div>'
+    +'<div class="ttl">'+(t.titreHTML||esc(t.titre))+'</div>'
+    +((extraSub||t.sub)?'<div class="sub">'+(extraSub||t.sub)+'</div>':'')
+    +'</a>'
+    +'<button class="play" data-play="'+key+'" aria-label="Écouter">'+ICO_PLAY+'<small>'+fmt(t.dur)+'</small></button>'
+    +'</div>';
+}
+function renderHome(tab){
+  tab = tab || store.get('bf-tab','oral'); store.set('bf-tab',tab);
+  showHome(); crumbs([]); document.title='Bac de français — Révisions';
+  const e=CAT.ecrit, o=CAT.oral;
+  subhead('<div class="seg"><button data-go="#/ecrit" class="'+(tab==='ecrit'?'on':'')+'">Écrit<small>dissertation</small></button>'
+         +'<button data-go="#/oral" class="'+(tab==='oral'?'on':'')+'">Oral<small>lectures linéaires</small></button></div>');
+  let h='<button class="resume" id="resume"></button>';
+  if(CAT.liste){ const st=store.get('bf-liste',{}); const n=CAT.liste.filter(x=>st[x.id]).length;
+    h+='<a class="xlink" href="#/liste"><span>☑</span><span><b>Ma liste de révision</b> · '+n+' / '+CAT.liste.length+' faits</span></a>'; }
+  if(tab==='ecrit'){
+    h+='<p class="lead">'+e.intro+'</p><h2 class="sec">Œuvres au programme</h2>';
+    for(const w of e.oeuvres){
+      if(w.statut==='ok'){
+        h+='<div class="card big"><a class="open" href="#/ecrit/'+w.id+'"><div class="tag">'+esc(w.objet)+'</div>'
+          +'<div class="ttl"><em>'+esc(w.titre)+'</em> · '+esc(w.auteur)+'</div><div class="sub">'+w.sous+'</div></a><span class="go">›</span></div>';
+      } else {
+        h+='<div class="card dim"><div class="open"><div class="tag">'+esc(w.objet)+'</div><div class="ttl">'+esc(w.titre||'À ajouter')+'</div></div></div>';
+      }
+    }
+  } else {
+    const ks=QUEUE.oral||[]; const tot=ks.reduce((a,k)=>a+TRK[k].dur,0);
+    h+='<p class="lead">'+o.intro+'</p>';
+    h+='<button class="playall blue" data-playall="oral">▶ Écouter les '+ks.length+' explications · '+fmtH(tot)+'</button>';
+    for(const g of o.groupes){
+      h+='<h2 class="sec">'+esc(g.titre)+'</h2>';
+      for(const id of g.textes) h+=cardTrack('oral:'+id);
+    }
+    for(const p of (o.a_venir||[])) h+='<div class="card dim"><div class="open"><div class="tag">'+esc(p.tag)+'</div><div class="ttl">'+esc(p.titre)+'</div></div></div>';
+  }
+  home.innerHTML=h; showResume(); foot.innerHTML=CAT.pied||'';
+}
+
+/* ---------- classeur (écrit) ---------- */
+let filter='tout', q='';
+function matches(f){
+  if(filter!=='tout' && f.kind!==filter) return false;
+  if(!q) return true;
+  return (f.title+' '+f.tag+' '+f.sub+' '+f.plain).toLowerCase().includes(q.toLowerCase());
+}
+async function renderWork(wid){
+  const w=CAT.ecrit.oeuvres.find(x=>x.id===wid); if(!w) return go('#/ecrit');
+  const D=await getJSON(w.data);
+  crumbs([['Écrit','#/ecrit'],[w.titre]]); document.title=w.titre+' — Écrit';
+  if(!$('#search')) subhead('<input id="search" type="search" placeholder="Poème, procédé, citation…" autocomplete="off" value="'+esc(q)+'">'
+    +'<div class="tabs"><button class="tab'+(filter==='tout'?' on':'')+'" data-f="tout">Tout</button><button class="tab'+(filter==='transversal'?' on':'')+'" data-f="transversal">Transversal</button><button class="tab'+(filter==='poeme'?' on':'')+'" data-f="poeme">Les 22 poèmes</button></div>');
+  showHome();
+  const items=D.fiches.filter(matches);
+  let h='<button class="resume" id="resume"></button>';
+  if(!q) h+='<button class="playall" data-playall="'+wid+'">▶ Tout écouter dans l\'ordre · '+fmtH((QUEUE[wid]||[]).reduce((a,k)=>a+TRK[k].dur,0))+'</button>';
+  for(const [k,label] of [['transversal','Fiches transversales'],['poeme','Les 22 poèmes']]){
+    const g=items.filter(f=>f.kind===k); if(!g.length) continue;
+    h+='<h2 class="sec">'+label+'</h2>'+g.map(f=>cardTrack(wid+':'+f.id)).join('');
+  }
+  home.innerHTML= items.length? h : '<div class="empty">Rien pour « '+esc(q)+' ».</div>';
+  foot.innerHTML=w.pied||''; showResume();
+}
+async function renderFiche(wid,id){
+  const w=CAT.ecrit.oeuvres.find(x=>x.id===wid); const D=await getJSON(w.data);
+  const i=D.fiches.findIndex(f=>f.id===id), f=D.fiches[i]; if(!f) return go('#/ecrit/'+wid);
+  seen[f.id]=1; store.set('cdd-seen',seen);
+  const prev=D.fiches[i-1], next=D.fiches[i+1], key=wid+':'+f.id;
+  crumbs([['Écrit','#/ecrit'],[w.titre,'#/ecrit/'+wid],[f.tag.replace(/<[^>]+>/g,'')]]); subhead('');
+  document.title=f.plainTitle;
+  const ll=(CAT.liens||{})[f.id];
+  view.innerHTML=(f.tag?'<div class="kicker">'+f.tag+'</div>':'')
+    +'<h1>'+f.title+'</h1>'+(f.sub?'<p class="hint">'+f.sub+'</p>':'')
+    +'<p><button class="btn listen" data-play="'+key+'">'+ICO_PLAY+' Écouter cette fiche · '+fmt(TRK[key]?TRK[key].dur:f.dur)+'</button></p>'
+    +(ll?'<a class="xlink" href="#/oral/'+ll+'"><span>🎙</span><span>Ce poème est aussi une de tes <b>lectures linéaires</b> : texte annoté pour la diction, explication et audio →</span></a>':'')
+    +f.body
+    +'<div class="nav">'+(prev?'<a class="btn" href="#/ecrit/'+wid+'/'+prev.id+'">← '+prev.title+'</a>':'')
+    +(next?'<a class="btn pri" href="#/ecrit/'+wid+'/'+next.id+'">'+next.title+' →</a>':'')+'</div>';
+  showView(); window.scrollTo(0,0);
+}
+
+/* ---------- lecture linéaire (oral) ---------- */
+let LLcur=null;
+function poemHTML(d,dic){
+  const p=d.poeme; let h='';
+  h+='<p class="ptitle">'+esc(d.titre)+'</p>'+(d.sous_titre?'<p class="psub">'+esc(d.sous_titre)+'</p>':'');
+  for(const st of p.strophes){
+    h+='<div class="st">'+st.map(v=>'<div class="v" data-n="'+v.n+'" data-t="'+v.t+'"><span class="vn">'+v.n+'</span><span class="vt">'+(dic?v.h:esc(v.p))+'</span></div>').join('')+'</div>';
+  }
+  return h;
+}
+async function renderLL(id){
+  const key='oral:'+id, t=TRK[key]; if(!t) return go('#/oral');
+  const d=await getJSON(t.data); LLcur={id,key,d,vs:d.poeme.strophes.flat()};
+  seenLL[id]=1; store.set('bf-seen-oral',seenLL);
+  crumbs([['Oral','#/oral'],[d.titre]]); subhead(''); document.title=d.titre+' — Lecture linéaire';
+  const dic=store.get('bf-diction',true);
+  const lec=d.lecture.fin-d.lecture.debut;
+  const words=d.mots||0, est=words/140;
+  const fiche=(CAT.liens_inv||{})[id];
+  let h='<div class="kicker blue">Lecture linéaire '+d.num+' · '+esc(d.auteur)+'</div>'
+    +'<h1>'+esc(d.titre)+(d.sous_titre?'<small>'+esc(d.sous_titre)+'</small>':'')+'</h1>'
+    +'<p class="hint"><em>'+esc(d.oeuvre)+'</em> ('+esc(d.annee)+')'+(d.extrait?' · '+esc(d.extrait):'')+'</p>'
+    +'<div class="actions"><button class="btn listen blue" data-play="'+key+'">'+ICO_PLAY+' Écouter l\'explication · '+fmt(t.dur)+'</button>'
+    +'<button class="btn ghost" data-lecture="1">'+ICO_PLAY+' La lecture seule · '+fmt(lec)+'</button></div>'
+    +'<div class="chips" id="chips">'+d.chapitres.map((c,i)=>'<button class="chip" data-seek="'+c.t+'" data-ci="'+i+'">'+esc(c.court)+'<small>'+fmt(c.t)+'</small></button>').join('')+'</div>'
+    +'<div class="box"><h3>Problématique</h3><p>'+esc(d.essentiel.problematique)+'</p>'
+    +'<h3>Mouvements</h3><ol>'+d.essentiel.mouvements.map(m=>'<li>'+esc(m)+'</li>').join('')+'</ol>'
+    +(words?'<p class="warn">Ton texte : '+words.toLocaleString('fr-FR')+' mots ≈ '+Math.round(est)+' min à l\'oral (à 140 mots/min), lecture du poème en plus. L\'épreuve donne 12 min pour lecture, explication et question de grammaire.</p>':'')
+    +'</div>'
+    +(fiche?'<a class="xlink" href="#/ecrit/'+fiche[0]+'/'+fiche[1]+'"><span>📒</span><span>La <b>fiche du poème</b> dans le classeur de l\'écrit →</span></a>':'')
+    +'<div class="poemhead"><h2>Le texte</h2><label class="switch"><input type="checkbox" id="dic"'+(dic?' checked':'')+'> Diction</label></div>'
+    +'<div class="legend'+(dic?'':' off')+'" id="legend"><span><b class="em">e</b> e muet à prononcer</span><span>ri<i class="di">·</i>euse diérèse</span><span>vous<i class="li">‿</i>irez liaison</span><span><i class="en">↪</i> enjambement : suspendre sans s\'arrêter</span><span><u class="rj">rejet</u> à détacher</span><span>Touche un vers pour l\'écouter.</span></div>'
+    +'<div class="poem" id="poem">'+poemHTML(d,dic)+'</div>'
+    +'<div class="expl">';
+  for(const s of d.sections){
+    h+='<section><h2><button class="sp" data-seek="'+s.t+'" aria-label="Écouter cette partie">'+ICO_PLAY+'</button><span>'+esc(s.titre)+(s.sous?' <em>· '+esc(s.sous)+'</em>':'')+'</span></h2>';
+    h+=s.paras.map(p=>'<p class="para" data-t="'+p.t+'">'+p.h+'</p>').join('');
+    if(s.poeme) h+='<p class="hint">↑ Le texte est lu à ce moment-là (voir plus haut).</p>';
+    h+='</section>';
+  }
+  h+='</div>';
+  const ks=QUEUE.oral, j=ks.indexOf(key), pv=TRK[ks[j-1]], nx=TRK[ks[j+1]];
+  h+='<div class="nav">'+(pv?'<a class="btn" href="'+pv.href+'">← '+esc(pv.titre)+'</a>':'')+(nx?'<a class="btn pri" href="'+nx.href+'">'+esc(nx.titre)+' →</a>':'')+'</div>';
+  view.innerHTML=h; showView(); window.scrollTo(0,0); highlight(true);
+}
+let lastV=null, lastP=null, lastC=null;
+function highlight(force){
+  if(!LLcur || !view.classList.contains('on') || !$('#poem')) return;
+  const mine= cur===LLcur.key, t= mine? au.currentTime : -1, d=LLcur.d;
+  let vi=null;
+  if(mine && t>=d.lecture.debut-0.2 && t<=d.lecture.fin+0.2){ for(const v of LLcur.vs){ if(v.t<=t+0.08) vi=v.n; } }
+  if(vi!==lastV || force){ document.querySelectorAll('.v.now').forEach(e=>e.classList.remove('now')); if(vi!==null){ const e=document.querySelector('.v[data-n="'+vi+'"]'); if(e) e.classList.add('now'); } lastV=vi; }
+  let pi=null;
+  if(mine && !(t>=d.lecture.debut-0.2 && t<=d.lecture.fin+0.2)){ document.querySelectorAll('.para').forEach((e,k)=>{ if(+e.dataset.t<=t+0.1) pi=k; }); }
+  if(pi!==lastP || force){ document.querySelectorAll('.para.now').forEach(e=>e.classList.remove('now')); if(pi!==null){ const e=document.querySelectorAll('.para')[pi]; if(e) e.classList.add('now'); } lastP=pi; }
+  const ci= mine? chapAt(TRK[cur],t) : -1;
+  if(ci!==lastC || force){ document.querySelectorAll('.chip').forEach(e=>e.classList.toggle('on', +e.dataset.ci===ci)); lastC=ci; }
+}
+
+/* ---------- liste de révision ---------- */
+function renderListe(){
+  crumbs([['Accueil','#/'],['Ma liste de révision']]); subhead(''); document.title='Ma liste de révision';
+  const st=store.get('bf-liste',{}); const L=CAT.liste||[]; const n=L.filter(x=>st[x.id]).length;
+  let h='<div class="kicker">Préparation du bac</div><h1>Ma liste de révision</h1>'
+    +'<div class="prog"><i style="width:'+(L.length?n/L.length*100:0)+'%"></i></div><p class="hint">'+n+' / '+L.length+' faits · les cases restent cochées sur ce téléphone.</p>';
+  for(const x of L){
+    h+='<label class="todo'+(st[x.id]?' done':'')+'"><input type="checkbox" data-todo="'+x.id+'"'+(st[x.id]?' checked':'')+'><span><span class="tx">'+esc(x.txt)+'</span>'
+      +(x.lien?'<br><a href="'+x.lien+'">'+esc(x.lien_txt||'Ouvrir')+' →</a>':'')+(x.note?'<br><small class="hint">'+esc(x.note)+'</small>':'')+'</span></label>';
+  }
+  view.innerHTML=h; showView(); window.scrollTo(0,0);
+}
+
+/* ---------- routeur ---------- */
+const scrollMem={};
+function go(h){ if(location.hash!==h) location.hash=h; else route(); }
+async function route(){
+  LLcur=null;
+  const raw=location.hash.replace(/^#/,'');
+  if(raw && !raw.startsWith('/')){ // anciens liens (#id-de-fiche)
+    const k=Object.keys(TRK).find(x=>x.endsWith(':'+raw)); if(k){ location.replace('#'+TRK[k].href.slice(1)); return; }
+  }
+  const p=raw.split('/').filter(Boolean);
+  try{
+    if(!p.length) renderHome();
+    else if(p[0]==='ecrit' && p.length===1) renderHome('ecrit');
+    else if(p[0]==='oral' && p.length===1) renderHome('oral');
+    else if(p[0]==='ecrit' && p.length===2) await renderWork(p[1]);
+    else if(p[0]==='ecrit' && p.length>=3) await renderFiche(p[1],p[2]);
+    else if(p[0]==='oral' && p.length>=2) await renderLL(p[1]);
+    else if(p[0]==='liste') renderListe();
+    else renderHome();
+  }catch(e){ view.innerHTML='<p class="empty">Contenu indisponible hors-ligne. Ouvre cette page une fois avec du réseau, ou télécharge tout depuis « Hors-ligne ».</p>'; showView(); }
+  if(!view.classList.contains('on')){ const y=scrollMem[location.hash]; window.scrollTo(0,y||0); }
+}
+window.addEventListener('scroll',()=>{ if(!view.classList.contains('on')) scrollMem[location.hash]=window.scrollY; },{passive:true});
+window.addEventListener('hashchange',route);
+
+/* ---------- audio ---------- */
+function setMeta(){
+  const t=TRK[cur]; if(!t || !('mediaSession' in navigator)) return;
+  const ci=chapAt(t,au.currentTime||0);
+  try{
+    navigator.mediaSession.metadata=new MediaMetadata({
+      title: t.titre + (ci>=0? ' — '+t.chapitres[ci].court : ''), artist:'Bac de français', album:t.album||'',
+      artwork:[{src:'icon-192.png',sizes:'192x192',type:'image/png'},{src:'icon-512.png',sizes:'512x512',type:'image/png'}]
+    });
+  }catch(e){}
+}
+function load(key,autoplay,at){
+  const t=TRK[key]; if(!t) return;
+  if(cur!==key){
+    cur=key; stopAt=null;
+    au.src=t.audio;
+    au.playbackRate=store.get('bf-rate',store.get('cdd-rate',1));
+    $('#pln').textContent=t.label; $('#plt').textContent=t.titre; $('#plc').textContent='';
+    document.body.classList.add('playing'); lastC=null; setMeta();
+    document.querySelectorAll('.card').forEach(c=>c.classList.toggle('now',c.dataset.k===key));
+    if(at) au.addEventListener('loadedmetadata',()=>{ try{ au.currentTime=at; }catch(e){} },{once:true});
+  } else if(at!==undefined){ try{ au.currentTime=at; }catch(e){} }
+  if(autoplay) au.play().catch(()=>{});
+}
+function seekTo(t){ try{ au.currentTime=t; }catch(e){} }
+function playFrom(key,t,end){ load(key,true,t); if(cur===key) seekTo(t); stopAt=end||null; au.play().catch(()=>{}); }
+function toggle(){ if(!cur){ const f=(QUEUE.oral||[])[0]||Object.keys(TRK)[0]; load(f,true); return; } au.paused?au.play().catch(()=>{}):au.pause(); }
+function step(dir){
+  const t=TRK[cur]; if(!t) return;
+  if(t.chapitres){
+    const now=au.currentTime||0, ch=t.chapitres, i=Math.max(0,chapAt(t,now));
+    if(dir>0 && i<ch.length-1){ seekTo(ch[i+1].t); return; }
+    if(dir<0){ if(now-ch[i].t>3){ seekTo(ch[i].t); return; } if(i>0){ seekTo(ch[i-1].t); return; } }
+  }
+  const qq=QUEUE[t.group], k=qq.indexOf(cur)+dir;
+  if(k>=0 && k<qq.length) load(qq[k],true);
+}
+function skip(s){ try{ au.currentTime=Math.max(0,Math.min((au.duration||0),au.currentTime+s)); }catch(e){} }
+const RATES=[1,1.15,1.3,1.5,0.9];
+function cycleRate(){
+  const r=store.get('bf-rate',store.get('cdd-rate',1)); const n=RATES[(RATES.indexOf(r)+1)%RATES.length]||1;
+  au.playbackRate=n; store.set('bf-rate',n); $('#rate').textContent=(n+'').replace('.',',')+'×';
+}
+$('#rate').textContent=(store.get('bf-rate',store.get('cdd-rate',1))+'').replace('.',',')+'×';
+au.addEventListener('play',()=>{ $('#ppico').innerHTML=PAUSE; $('#pp').setAttribute('aria-label','Pause'); if('mediaSession' in navigator) navigator.mediaSession.playbackState='playing'; });
+au.addEventListener('pause',()=>{ $('#ppico').innerHTML=PLAY; $('#pp').setAttribute('aria-label','Lecture'); if('mediaSession' in navigator) navigator.mediaSession.playbackState='paused'; save(); });
+au.addEventListener('ended',()=>{ const t=TRK[cur]; if(!t) return; const qq=QUEUE[t.group], k=qq.indexOf(cur); if(k<qq.length-1) load(qq[k+1],true); });
+au.addEventListener('loadedmetadata',()=>{ $('#dur').textContent=fmt(au.duration); });
+au.addEventListener('error',()=>{ if(cur) $('#plc').textContent= navigator.onLine ? '⚠ audio indisponible' : '⚠ pas téléchargé (bouton Hors-ligne)'; });
+let lastSave=0, seeking=false;
+au.addEventListener('timeupdate',()=>{
+  const d=au.duration||0, t=au.currentTime||0;
+  if(stopAt && t>=stopAt){ au.pause(); stopAt=null; }
+  if(!seeking){ $('#seek').value=d?(t/d*100):0; }
+  $('#cur').textContent=fmt(t);
+  const tr=TRK[cur];
+  if(tr && tr.chapitres){ const ci=chapAt(tr,t); const lab=ci>=0?tr.chapitres[ci].court:''; if($('#plc').textContent!==lab){ $('#plc').textContent=lab; setMeta(); } }
+  if(Date.now()-lastSave>4000){ save(); lastSave=Date.now(); }
+  if('mediaSession' in navigator && d && navigator.mediaSession.setPositionState){
+    try{ navigator.mediaSession.setPositionState({duration:d,position:Math.min(t,d),playbackRate:au.playbackRate}); }catch(e){}
+  }
+  highlight(false);
+});
+function save(){ if(cur) store.set('bf-pos',{k:cur,t:au.currentTime||0}); }
+$('#seek').addEventListener('input',()=>{ seeking=true; const d=au.duration||0; $('#cur').textContent=fmt($('#seek').value/100*d); });
+$('#seek').addEventListener('change',()=>{ const d=au.duration||0; try{ au.currentTime=$('#seek').value/100*d; }catch(e){} seeking=false; stopAt=null; });
+if('mediaSession' in navigator){
+  const ms=navigator.mediaSession, h=(a,fn)=>{ try{ ms.setActionHandler(a,fn); }catch(e){} };
+  h('play',()=>au.play()); h('pause',()=>au.pause());
+  h('previoustrack',()=>step(-1)); h('nexttrack',()=>step(1));
+  h('seekbackward',()=>skip(-15)); h('seekforward',()=>skip(15));
+  h('seekto',e=>{ try{ au.currentTime=e.seekTime; }catch(x){} });
+}
+
+/* ---------- reprise ---------- */
+function savedPos(){
+  let p=store.get('bf-pos',null);
+  if(!p){ const o=store.get('cdd-pos',null); const dq=QUEUE.douai||[]; if(o && dq[o.i]) p={k:dq[o.i],t:o.t}; }
+  return p && TRK[p.k] ? p : null;
+}
+function showResume(){
+  const p=savedPos(), r=$('#resume'); if(!r) return;
+  if(p && !cur && p.t>5){ r.innerHTML='<span>↻</span><span>Reprendre <b>'+esc(TRK[p.k].titre)+'</b> à '+fmt(p.t)+'</span>'; r.classList.add('on'); }
+  else r.classList.remove('on');
+}
+
+/* ---------- clics ---------- */
+document.addEventListener('click',e=>{
+  const g=e.target.closest('[data-go]'); if(g){ go(g.dataset.go); return; }
+  const pl=e.target.closest('[data-play]'); if(pl){ const k=pl.dataset.play; (k===cur)?toggle():load(k,true); return; }
+  const pa=e.target.closest('[data-playall]'); if(pa){ const qq=QUEUE[pa.dataset.playall]; if(qq&&qq.length) load(qq[0],true); return; }
+  const sk=e.target.closest('[data-seek]'); if(sk && LLcur){ playFrom(LLcur.key,+sk.dataset.seek); return; }
+  const le=e.target.closest('[data-lecture]'); if(le && LLcur){ playFrom(LLcur.key,LLcur.d.lecture.debut,LLcur.d.lecture.fin); return; }
+  const v=e.target.closest('.v'); if(v && LLcur){ const vs=LLcur.vs, i=vs.findIndex(x=>x.n===+v.dataset.n); if(i>=0){ const end=(i+1<vs.length)?vs[i+1].t-0.05:LLcur.d.lecture.fin; playFrom(LLcur.key,vs[i].t,end); } return; }
+  if(e.target.id==='resume' || e.target.closest('#resume')){ const p=savedPos(); if(p){ load(p.k,true,p.t); $('#resume').classList.remove('on'); } return; }
+  const t=e.target.closest('.tab'); if(t){ filter=t.dataset.f; document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t)); route(); return; }
+});
+document.addEventListener('change',e=>{
+  if(e.target.id==='dic' && LLcur){ const on=e.target.checked; store.set('bf-diction',on); $('#poem').innerHTML=poemHTML(LLcur.d,on); $('#legend').classList.toggle('off',!on); highlight(true); }
+  if(e.target.dataset.todo){ const st=store.get('bf-liste',{}); st[e.target.dataset.todo]=e.target.checked; store.set('bf-liste',st); e.target.closest('.todo').classList.toggle('done',e.target.checked);
+    const L=CAT.liste||[], n=L.filter(x=>st[x.id]).length; const b=document.querySelector('.prog i'); if(b) b.style.width=(n/L.length*100)+'%'; const hi=document.querySelector('#view .hint'); if(hi) hi.textContent=n+' / '+L.length+' faits · les cases restent cochées sur ce téléphone.'; }
+});
+document.addEventListener('input',e=>{ if(e.target.id==='search'){ q=e.target.value.trim(); renderWork(location.hash.split('/')[2]||'douai'); } });
+$('#pp').addEventListener('click',toggle);
+$('#prev').addEventListener('click',()=>step(-1));
+$('#next').addEventListener('click',()=>step(1));
+$('#back15').addEventListener('click',()=>skip(-15));
+$('#fwd15').addEventListener('click',()=>skip(15));
+$('#rate').addEventListener('click',cycleRate);
+$('#close').addEventListener('click',()=>{ au.pause(); document.body.classList.remove('playing'); });
+$('#pltitle').addEventListener('click',()=>{ if(cur) go(TRK[cur].href); });
+document.addEventListener('keydown',e=>{
+  if(e.target.tagName==='INPUT') return;
+  if(e.code==='Space'){ e.preventDefault(); toggle(); }
+  if(e.key==='ArrowRight') skip(15); if(e.key==='ArrowLeft') skip(-15);
+});
+
+/* ---------- hors-ligne ---------- */
+function groupsInfo(){ return Object.entries(CAT.pistes).map(([g,l])=>({g,l,label:CAT.groupes[g].label,mo:CAT.groupes[g].mo})); }
+async function refreshCached(){
+  if(!('caches' in window)) return;
+  try{
+    const c=await caches.open(AUDIO_CACHE); const keys=await c.keys();
+    const here=new URL('.',location.href).pathname;
+    cachedSet=new Set(keys.map(k=>decodeURIComponent(new URL(k.url).pathname).replace(here,'')));
+    const all=Object.values(TRK), n=all.filter(t=>cachedSet.has(t.audio)).length;
+    const pill=$('#offpill');
+    pill.textContent= n===all.length ? '✓ Hors-ligne' : (n? 'Hors-ligne '+n+'/'+all.length : '↓ Hors-ligne');
+    pill.classList.toggle('ok', n===all.length);
+    $('#offrows').innerHTML=groupsInfo().map(x=>{ const k=x.l.filter(p=>cachedSet.has(p.audio)).length;
+      return '<div class="offrow"><div><b>'+esc(x.label)+'</b><small>'+k+' / '+x.l.length+' pistes · environ '+x.mo+' Mo</small></div><button class="btn" data-dl="'+x.g+'">'+(k===x.l.length?'✓':'Télécharger')+'</button></div>'; }).join('');
+    $('#offstat').textContent=n+' / '+all.length+' pistes disponibles sans réseau';
+    $('#offbar').style.width=(all.length?n/all.length*100:0)+'%';
+    document.querySelectorAll('.card[data-k]').forEach(el=>{ const t=TRK[el.dataset.k]; const tag=el.querySelector('.tag'); if(t&&tag&&cachedSet.has(t.audio)&&!tag.querySelector('.cached')) tag.insertAdjacentHTML('beforeend','<span class="cached"></span>'); });
+  }catch(e){}
+}
+let busy=false;
+async function download(groups){
+  if(busy) return; if(!('caches' in window)){ $('#offstat').textContent="Ce navigateur ne permet pas le stockage hors-ligne."; return; }
+  busy=true; const c=await caches.open(AUDIO_CACHE);
+  const list=groups.flatMap(g=>CAT.pistes[g]); let done=0, fail=0;
+  for(const p of list){
+    try{ if(!(await c.match(p.audio))){ const r=await fetch(p.audio,{cache:'no-store'}); if(!r.ok) throw 0; await c.put(p.audio,r); } done++; }catch(e){ fail++; }
+    $('#offbar').style.width=((done+fail)/list.length*100)+'%';
+    $('#offstat').textContent=(done+fail)+' / '+list.length+' — '+p.titre;
+  }
+  try{ const s=await caches.open(BUILD.shell); await s.addAll(BUILD.files); }catch(e){}
+  busy=false; await refreshCached();
+  $('#offstat').textContent= fail? fail+' piste(s) en échec : réessaie avec du réseau.' : 'Terminé ✓ Tout marche sans réseau.';
+}
+document.addEventListener('click',e=>{ const b=e.target.closest('[data-dl]'); if(b) download([b.dataset.dl]); });
+$('#offall').addEventListener('click',()=>download(Object.keys(CAT.pistes)));
+$('#offpill').addEventListener('click',()=>{ $('#off').classList.add('on'); refreshCached(); });
+$('#offclose').addEventListener('click',()=>$('#off').classList.remove('on'));
+$('#off').addEventListener('click',e=>{ if(e.target.id==='off') $('#off').classList.remove('on'); });
+const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+$('#installhint').textContent= standalone ? '' : (ios
+  ? "Pour l'installer comme une app : bouton Partager de Safari → « Sur l'écran d'accueil »."
+  : "Pour l'installer comme une app : menu du navigateur → « Installer l'application » ou « Ajouter à l'écran d'accueil ».");
+
+/* Récupère les audios déjà téléchargés par l'ancienne app « cahiers-de-douai » (même site), si le téléphone les a encore. */
+async function migrateOld(){
+  if(!('caches' in window)) return;
+  try{
+    if(!(await caches.has('cdd-v1'))) return;
+    const old=await caches.open('cdd-v1'), dst=await caches.open(AUDIO_CACHE), keys=await old.keys();
+    const byFile={}; for(const t of Object.values(TRK)) byFile[t.audio.split('/').pop()]=t.audio;
+    for(const k of keys){ const f=decodeURIComponent(new URL(k.url).pathname.split('/').pop()); if(byFile[f] && !(await dst.match(byFile[f]))){ const r=await old.match(k); if(r && r.ok) await dst.put(byFile[f],r); } }
+    await caches.delete('cdd-v1');
+  }catch(e){}
+}
+
+/* ---------- démarrage ---------- */
+(async function(){
+  try{ CAT=await getJSON('data/catalogue.json'); }
+  catch(e){ home.innerHTML='<p class="empty">Impossible de charger le contenu. Vérifie la connexion puis recharge la page.</p>'; return; }
+  buildTracks();
+  await migrateOld();
+  if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').then(refreshCached).catch(refreshCached); } else refreshCached();
+  route();
+})();
+</script>
+</body>
+</html>

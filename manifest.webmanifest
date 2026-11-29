@@ -1,7 +1,7 @@
 {
-  "name": "Cahiers de Douai — Révisions",
-  "short_name": "Douai",
-  "description": "33 fiches et 33 pistes audio sur le Cahier de Douai de Rimbaud, parcours « Émancipations créatrices ».",
+  "name": "Bac de français — Révisions",
+  "short_name": "Bac français",
+  "description": "Écrit (Cahier de Douai : fiches et audios) et oral (lectures linéaires lues et expliquées).",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
