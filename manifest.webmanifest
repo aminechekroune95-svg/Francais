@@ -1,0 +1,16 @@
+{
+  "name": "Cahiers de Douai — Révisions",
+  "short_name": "Douai",
+  "description": "33 fiches et 33 pistes audio sur le Cahier de Douai de Rimbaud, parcours « Émancipations créatrices ».",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf8f2",
+  "theme_color": "#8c2f23",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
