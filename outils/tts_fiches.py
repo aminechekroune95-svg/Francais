@@ -22,10 +22,10 @@ async def main(src, dst, title, track):
     parts = [np.zeros(int(.3 * SR), np.float32)]
     for i, c in enumerate(clips):
         parts.append(dec(c)); parts.append(np.zeros(int((1.0 if i == 0 else .7) * SR), np.float32))
-    a = np.concatenate(parts); raw = '/tmp/fiche.f32'; a.tofile(raw)
+    a = np.concatenate(parts); raw = dst + '.f32'; a.tofile(raw)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', raw, '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11',
                     '-ar', str(SR), '-ac', '1', '-c:a', 'libmp3lame', '-b:a', '56k', '-id3v2_version', '3', '-metadata', f'title={title}',
                     '-metadata', 'artist=Bac de français', '-metadata', f'track={track}', dst], check=True)
-    print(dst, f"{len(a)/SR/60:.1f} min")
+    os.remove(raw); print(dst, f"{len(a)/SR/60:.1f} min")
 args = sys.argv[1:]
 asyncio.run(main(*args))

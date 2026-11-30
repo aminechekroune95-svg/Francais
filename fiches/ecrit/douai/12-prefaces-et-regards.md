@@ -1,79 +1,76 @@
 # FICHE 13 — PRÉFACES ET REGARDS : comment on a lu Rimbaud
-*Verlaine, Mallarmé, Claudel, René Char : quatre regards qui ont fabriqué le « mythe Rimbaud », et ce qu'ils t'apportent pour la dissertation.*
+*Verlaine, Mallarmé, Claudel, René Char : quatre regards qui ont façonné le « mythe Rimbaud », et l'usage qu'en peut faire la dissertation.*
 
-## Ce qu'est une préface, et pourquoi elle compte ici
+## La préface, et pourquoi elle importe ici
 
-Une préface **présente** une œuvre, la **défend** et **oriente sa lecture**. Pour Rimbaud, c'est décisif : il n'a publié lui-même qu'*Une saison en enfer* (1873). Le reste a été publié par d'autres, souvent sans lui, et accompagné de textes de présentation. **Ces préfaces ont construit son image avant même qu'on lise ses poèmes** : l'enfant génial, le maudit, le voyant, le mystique, le révolté qui part.
+Une préface présente une œuvre, la défend et en oriente la lecture. Dans le cas de Rimbaud, son rôle est décisif : le poète n'a lui-même publié qu'*Une saison en enfer*, en 1873. Tout le reste a paru par les soins d'autrui, souvent à son insu, et accompagné de textes de présentation. Ces préfaces ont construit son image avant même que l'on ait lu ses poèmes : l'enfant de génie, le maudit, le voyant, le mystique, le révolté qui s'en va.
 
-Le *Cahier de Douai* en est l'exemple parfait : Rimbaud ne l'a jamais publié, il a même demandé qu'on le brûle (lettre du 10 juin 1871). On le lit aujourd'hui à travers le regard de ceux qui l'ont fait connaître.
+Le *Cahier de Douai* en offre l'exemple le plus net : Rimbaud ne l'a jamais publié, il a même demandé qu'on le brûle dans sa lettre du 10 juin 1871. Nous le lisons aujourd'hui à travers le regard de ceux qui l'ont fait connaître.
 
-**Dans une dissertation**, un regard critique sert à trois endroits : l'**amorce**, l'**appui d'un argument** (« comme l'écrit Verlaine… »), l'**ouverture**. Toujours : nom, titre, date, citation exacte et courte — puis **tu discutes** la formule au lieu de la laisser penser à ta place.
+Dans une dissertation, un regard critique trouve sa place en trois lieux : l'amorce, l'appui d'un argument — « comme l'écrit Verlaine… » —, et l'ouverture. On donnera toujours le nom, le titre, la date et une citation exacte et brève ; puis l'on discutera la formule, au lieu de la laisser penser à sa place.
 
 ---
 
-## 1. Verlaine, *Les Poètes maudits* (1883-1884)
+## Verlaine, *Les Poètes maudits*, 1883-1884
 
-**Le texte** : une série d'articles parus dans la revue *Lutèce* en 1883, puis une plaquette en 1884, sur trois poètes « maudits » : Corbière, Rimbaud, Mallarmé. Verlaine y cite *Voyelles*, *Les Assis*, *Les Effarés*, *Les Chercheuses de poux*, *Oraison du soir* et *Le Bateau ivre* — c'est la **première publication** de plusieurs d'entre eux.
+Il s'agit d'une suite d'articles parus dans la revue *Lutèce* en 1883, puis réunis en plaquette en 1884, consacrés à trois poètes « maudits » : Corbière, Rimbaud et Mallarmé. Verlaine y cite *Voyelles*, *Les Assis*, *Les Effarés*, *Les Chercheuses de poux*, *Oraison du soir* et *Le Bateau ivre* ; plusieurs de ces poèmes y paraissent pour la première fois.
 
-**L'image construite** : le **poète maudit**, génie incompris, en marge de la société. Dans un portrait de 1888, Verlaine résume : Rimbaud est « un très grand poète, absolument original, d'une saveur unique ». Il lui attache aussi un surnom resté célèbre : **« l'homme aux semelles de vent »**.
+L'image qui en résulte est celle du poète maudit, génie méconnu et tenu en marge de la société. Dans un portrait de 1888, Verlaine voit en Rimbaud « un très grand poète, absolument original, d'une saveur unique ». On lui doit aussi le surnom demeuré célèbre de « l'homme aux semelles de vent ».
 
-**Pour toi** : *Les Effarés* est un poème du *Cahier de Douai*. Verlaine montre que le recueil contient déjà la voix singulière de Rimbaud : bon appui pour la thèse « dès 1870, l'émancipation est là ».
+Or *Les Effarés* appartiennent au *Cahier de Douai*. Verlaine atteste ainsi que le recueil fait déjà entendre la voix singulière de Rimbaud, ce qui appuie solidement la thèse d'une émancipation présente dès 1870.
 
-## 2. Verlaine, préface des *Illuminations* (1886)
+## Verlaine, notice des *Illuminations*, 1886
 
-**Le contexte** : les poèmes en prose des *Illuminations* paraissent en 1886 dans la revue *La Vogue*, puis en volume, **sans l'accord de Rimbaud**, qui vit alors en Afrique — la revue le présente même comme « feu Arthur Rimbaud ». Verlaine signe la notice.
+Les poèmes en prose des *Illuminations* paraissent en 1886 dans la revue *La Vogue*, puis en volume, sans l'aveu de Rimbaud, qui vit alors en Afrique ; la revue va jusqu'à le présenter comme « feu Arthur Rimbaud ». Verlaine signe la notice.
 
 > « Le livre que nous offrons au public fut écrit de 1873 à 1875, parmi des voyages tant en Belgique qu'en Angleterre et dans toute l'Allemagne. »
 
 > « Le mot Illuminations est anglais et veut dire gravures coloriées, — coloured plates »
 
-Il y décrit aussi de courtes pièces, « prose exquise ou vers délicieusement faux exprès ».
+Il y évoque aussi de courtes pièces, « prose exquise ou vers délicieusement faux exprès ».
 
-**Pour toi** : « vers délicieusement faux exprès » est la formule parfaite de l'émancipation **formelle** aboutie. Elle permet de mesurer l'écart avec le *Cahier de Douai*, encore écrit en sonnets et en alexandrins réguliers : en 1870, Rimbaud bouscule le vers de l'intérieur ; en 1873-1875, il le quitte.
+Cette dernière formule désigne l'émancipation formelle parvenue à son terme. Elle permet de mesurer l'écart avec le *Cahier de Douai*, écrit encore en sonnets et en alexandrins : en 1870, Rimbaud ébranle le vers de l'intérieur ; entre 1873 et 1875, il le quitte.
 
-**Nuance utile** : en 1895, dans sa préface aux *Poésies complètes*, Verlaine écrit qu'il aurait préféré un volume « allégé » de certains poèmes de jeunesse. Même son premier admirateur juge inégaux les vers de 1870 : argument pour une partie « œuvre de jeunesse » dans un plan dialectique.
+Une nuance mérite d'être retenue. En 1895, dans sa préface aux *Poésies complètes*, Verlaine confie qu'il aurait préféré un volume « allégé » de certaines pièces de jeunesse. Le premier admirateur de Rimbaud juge donc lui-même inégaux les vers de 1870 : l'argument nourrira utilement, dans un plan dialectique, la partie consacrée à l'œuvre de jeunesse.
 
-## 3. Mallarmé, « Arthur Rimbaud » (1896)
+## Mallarmé, « Arthur Rimbaud », 1896
 
-**Le texte** : une lettre-portrait publiée en 1896 dans une revue de Chicago, *The Chap Book*, reprise dans *Divagations* (1897).
+C'est une lettre-portrait publiée en 1896 dans une revue de Chicago, *The Chap-Book*, puis reprise dans *Divagations* en 1897. Rimbaud y apparaît comme un « passant considérable », une « aventure unique dans l'histoire de l'art ».
 
-**Les formules** : Rimbaud est un **« passant considérable »**, une **« aventure unique dans l'histoire de l'art »**.
+Le « passant » dit la brièveté de l'œuvre : Rimbaud cesse d'écrire vers vingt ans. Le *Cahier de Douai* devient alors le point de départ d'une trajectoire fulgurante, ce qui en fait une ouverture de choix.
 
-**Pour toi** : le « passant » dit la **brièveté** de l'œuvre — Rimbaud cesse d'écrire vers vingt ans. Le *Cahier de Douai* devient le **point de départ** d'une trajectoire fulgurante : bonne ouverture.
-
-## 4. Claudel, préface des *Œuvres* (1912)
+## Claudel, préface des *Œuvres*, 1912
 
 > « Arthur Rimbaud fut un mystique à l'état sauvage, une source perdue qui ressort d'un sol saturé. »
 
-**L'image construite** : un chercheur d'absolu, presque un croyant qui s'ignore. Claudel distingue dans l'œuvre « trois périodes, trois manières ».
+Claudel construit l'image d'un chercheur d'absolu, presque d'un croyant qui s'ignore, et distingue dans l'œuvre « trois périodes, trois manières ».
 
-**Pour toi — à discuter** : cette lecture spirituelle **récupère** Rimbaud. Le *Cahier de Douai* est violemment anticlérical (*Le Mal*, *Le Châtiment de Tartufe*) et sensuel (*Soleil et Chair*, *Première soirée*). Montrer qu'une préface peut **trahir** une œuvre autant que la servir : excellente sous-partie critique.
+Cette lecture se discute, car elle annexe Rimbaud. Le *Cahier de Douai* est violemment anticlérical dans *Le Mal* et *Le Châtiment de Tartufe*, et sensuel dans *Soleil et Chair* et *Première soirée*. Montrer qu'une préface peut trahir une œuvre autant qu'elle la sert fournit une sous-partie critique d'excellente tenue.
 
-## 5. René Char, « Tu as bien fait de partir, Arthur Rimbaud ! » (1948) et la préface de 1957
+## René Char, « Tu as bien fait de partir, Arthur Rimbaud ! », 1948, et la préface de 1957
 
-**Le texte** : un poème en prose de *Fureur et mystère* (1948). Char, poète et ancien résistant, y célèbre le **départ** de Rimbaud — de Charleville, de Paris, de la poésie même — comme un acte de liberté. Le poème se termine ainsi :
+Ce poème en prose appartient à *Fureur et mystère*, publié en 1948. Char, poète et ancien résistant, y célèbre le départ de Rimbaud — de Charleville, de Paris, de la poésie même — comme un acte de liberté. Le poème s'achève ainsi :
 
 > « Nous sommes quelques-uns à croire sans preuve le bonheur possible avec toi. »
 
-En 1957, Char présente aussi une édition des *Œuvres* de Rimbaud, et l'on retrouve une préface de René Char en tête de l'édition de poche **Folio** des *Poésies* : si c'est ton édition, lis-la, c'est une mine d'amorces.
+En 1957, Char présente aussi une édition des *Œuvres* de Rimbaud, et l'on retrouve une préface de sa main en tête de l'édition de poche des *Poésies* dans la collection Folio. Si c'est l'édition dont on dispose, sa lecture est une mine d'amorces.
 
-**Pour toi** : Char fait de Rimbaud un **modèle d'émancipation** pour le XXᵉ siècle. *Ma Bohème*, *Au Cabaret-Vert* et *Sensation* (« Par les soirs bleus d'été, j'irai dans les sentiers ») sont déjà des poèmes du départ : parfait pour une amorce ou une ouverture sur la postérité du recueil.
+Char fait de Rimbaud un modèle d'émancipation pour le XXᵉ siècle. Or *Ma Bohème*, *Au Cabaret-Vert* et *Sensation* — « Par les soirs bleus d'été, j'irai dans les sentiers » — sont déjà des poèmes du départ : la référence convient à une amorce comme à une ouverture sur la postérité du recueil.
 
 ---
 
-## Tableau de révision
+## Récapitulation
 
-| Qui | Quand | L'image de Rimbaud | Où l'utiliser |
-|---|---|---|---|
-| Verlaine, *Les Poètes maudits* | 1883-1884 | le poète maudit, génial et incompris | amorce ; appui « dès 1870 » |
-| Verlaine, préface des *Illuminations* | 1886 | l'inventeur de formes (« vers délicieusement faux exprès ») | comparer avec la forme encore régulière du *Cahier* |
-| Mallarmé, « Arthur Rimbaud » | 1896 | le « passant considérable » | ouverture sur la brièveté de l'œuvre |
-| Claudel, préface des *Œuvres* | 1912 | le « mystique à l'état sauvage » | sous-partie critique : une lecture qui récupère |
-| René Char | 1948 et 1957 | le révolté qui a eu raison de partir | amorce ou ouverture sur la liberté |
+Verlaine, dans *Les Poètes maudits*, en 1883 et 1884, fixe l'image du poète maudit, génial et méconnu : elle sert l'amorce, et appuie l'idée d'une voix déjà singulière en 1870.
 
-## Méthode : citer un regard critique sans se faire écraser
+Verlaine encore, dans la notice des *Illuminations*, en 1886, salue l'inventeur de formes, celui des « vers délicieusement faux exprès » : on la mettra en regard de la forme encore régulière du *Cahier*.
 
-1. **Annonce** : « Comme l'écrit Verlaine dans *Les Poètes maudits* (1884)… »
-2. **Cite court** : une formule, pas un paragraphe.
-3. **Discute** : « La formule est juste pour… ; elle l'est moins pour… »
-4. **Reviens au texte** : un vers précis du *Cahier de Douai*, analysé.
+Mallarmé, en 1896, fait de Rimbaud un « passant considérable » : la formule ouvre sur la brièveté de l'œuvre.
+
+Claudel, en 1912, voit en lui un « mystique à l'état sauvage » : la lecture nourrit une sous-partie critique sur les interprétations qui récupèrent l'œuvre.
+
+René Char, en 1948 et en 1957, célèbre le révolté qui eut raison de partir : il convient à une amorce ou à une ouverture sur la liberté.
+
+## L'art de citer un regard critique sans s'y soumettre
+
+On commence par annoncer la source : « Comme l'écrit Verlaine dans *Les Poètes maudits*, en 1884… ». On cite ensuite brièvement, une formule et non un paragraphe. On discute alors la formule : elle est juste à tel égard, elle l'est moins à tel autre. On revient enfin au texte, par un vers précis du *Cahier de Douai*, que l'on analyse.

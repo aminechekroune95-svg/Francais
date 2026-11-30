@@ -1,59 +1,40 @@
 # FICHE 5 — LE PARCOURS : « Émancipations créatrices »
+*Définir les termes, distinguer les trois émancipations du recueil, et mesurer ce qu'elles ont d'inachevé.*
 
-## Définir les deux mots (à faire en introduction de dissertation)
+## Les deux mots du parcours
 
-**Émancipation** : du latin *emancipare*, affranchir un fils de l'autorité paternelle. Le mot suppose donc **une tutelle préalable** et un **acte** qui en libère. S'émanciper, ce n'est pas être libre : c'est **se rendre** libre, par un geste, contre quelque chose.
+**Émancipation** vient du latin *emancipare*, qui désigne l'acte par lequel un père affranchit son fils de son autorité. Le mot suppose donc une tutelle préalable et un geste qui en délivre. S'émanciper, ce n'est pas être libre : c'est se rendre libre, par un acte, contre quelque chose.
 
-**Créatrices** : l'adjectif est à double détente, et c'est là qu'est tout le sujet.
-- Les émancipations sont créatrices **parce qu'elles produisent une œuvre** : se libérer donne de quoi écrire.
-- Elles sont créatrices **parce qu'elles se font par la création** : c'est l'acte d'écrire qui émancipe, pas seulement la fugue.
+**Créatrices** est un adjectif à double portée, et c'est en lui que réside le sujet tout entier. Les émancipations sont créatrices parce qu'elles produisent une œuvre — se libérer donne matière à écrire ; elles le sont aussi parce qu'elles s'accomplissent par la création — c'est l'acte d'écrire qui émancipe, et non la seule fugue.
 
-Le pluriel compte aussi : **« émancipations »**, au pluriel. Le programme n'annonce pas une libération unique mais plusieurs, qui ne vont pas forcément dans le même sens et peuvent se contredire.
+Le pluriel a son importance : le programme n'annonce pas une libération unique, mais plusieurs, qui ne vont pas nécessairement dans le même sens et peuvent même se contredire.
 
 ## Les trois émancipations du recueil
 
-### 1. L'émancipation existentielle et intime
-S'arracher à la mère, à la province, à l'école, au corps d'enfant.
-- La fugue comme geste fondateur : *Ma Bohème*, *Sensation*, *Au Cabaret-Vert*, *Rêvé pour l'hiver*
-- L'éveil du désir : *Première soirée*, *Roman*, *Les Reparties de Nina*, *La Maline*
-- La nature comme substitut maternel bienveillant, opposée à la mère réelle : « heureux comme avec une femme » (*Sensation*)
+### L'émancipation existentielle et intime
 
-### 2. L'émancipation politique et sociale
-Refuser l'ordre établi — l'Empire, l'Église, la bourgeoisie.
-- Contre l'Empire : *Rages de Césars*, *L'Éclatante Victoire de Sarrebrück*, *Le Mal*
-- Contre la guerre : *Le Dormeur du val*
-- Pour la République révolutionnaire : *Morts de Quatre-vingt-douze*, *Le Forgeron*
-- Contre l'Église : *Le Châtiment de Tartufe*, *Soleil et Chair*
-- Contre la bourgeoisie de province : *À la Musique*
-- Avec les pauvres : *Les Effarés*
+Il s'agit de s'arracher à la mère, à la province, à l'école, au corps de l'enfance. La fugue en est le geste fondateur, dans *Ma Bohème*, *Sensation*, *Au Cabaret-Vert* ou *Rêvé pour l'hiver*. L'éveil du désir s'y joint, dans *Première soirée*, *Roman*, *Les Reparties de Nina* et *La Maline*. La nature, enfin, y devient une mère de substitution, bienveillante, opposée à la mère réelle : on va par elle, écrit Rimbaud dans *Sensation*, « heureux comme avec une femme ».
 
-### 3. L'émancipation esthétique
-Se libérer des modèles poétiques — et c'est la plus difficile, donc la plus payante en dissertation.
-- Contre l'idéal parnassien de Beauté : *Vénus Anadyomène*, contre-blason frontal
-- Contre le lyrisme romantique : les chutes ironiques de *Roman* et des *Reparties de Nina*
-- Contre la noblesse du vocabulaire poétique : le prosaïsme d'*Au Cabaret-Vert*, les onomatopées de *Ma Bohème*
-- Contre la régularité métrique : l'hétérométrie du *Bal des pendus* et des *Effarés*, la dislocation de l'alexandrin dans *Ma Bohème*
+### L'émancipation politique et sociale
 
-## La nuance qui fait la différence (ta troisième partie)
+Il s'agit de refuser l'ordre établi : l'Empire, avec *Rages de Césars*, *L'Éclatante Victoire de Sarrebrück* et *Le Mal* ; la guerre, avec *Le Dormeur du val* ; l'Église, avec *Le Châtiment de Tartufe* et *Soleil et Chair* ; la bourgeoisie de province, avec *À la musique*. À ce refus répond une fidélité : à la République révolutionnaire, dans *Morts de Quatre-vingt-douze* et *Le Forgeron*, et aux pauvres, dans *Les Effarés*.
 
-**L'émancipation des Cahiers de Douai est inachevée, et le recueil le sait.**
+### L'émancipation esthétique
 
-Trois preuves à utiliser :
+Il s'agit de se libérer des modèles poétiques, et c'est la plus délicate à démontrer, donc la plus féconde en dissertation. Rimbaud s'en prend à l'idéal parnassien de beauté dans *Vénus Anadyomène*, contre-blason frontal ; au lyrisme romantique, par les chutes ironiques de *Roman* et des *Reparties de Nina* ; à la noblesse du vocabulaire poétique, par le prosaïsme d'*Au Cabaret-Vert* et les onomatopées de *Ma Bohème* ; à la régularité métrique, enfin, par l'hétérométrie du *Bal des pendus* et des *Effarés*, et par la dislocation de l'alexandrin dans *Ma Bohème*.
 
-1. **La forme reste celle de l'institution.** Rimbaud écrit en alexandrins, en sonnets réguliers, avec des rimes suivies. Il convoque Vénus, Ophélie, la Muse, la lyre. La rupture radicale — le vers libre, le poème en prose — ne viendra qu'avec les *Illuminations*. Ici, il subvertit de l'intérieur.
+## La nuance décisive : une émancipation inachevée
 
-2. **Le geste est une candidature, pas une rupture.** En mai 1870, il écrit à Banville pour entrer au *Parnasse contemporain*. En septembre-octobre, il recopie ses poèmes pour un éditeur. Il veut être reconnu par le milieu qu'il moque.
+L'émancipation du *Cahier de Douai* demeure inachevée, et le recueil en porte la conscience. Trois preuves l'établissent.
 
-3. **Il les reniera.** La lettre du 10 juin 1871 — « brûlez tous les vers que je fus assez sot pour vous donner » — est la preuve que l'auteur lui-même jugera cette émancipation insuffisante.
+La forme, d'abord, reste celle de l'institution. Rimbaud écrit en alexandrins, en sonnets réguliers ; il convoque Vénus, Ophélie, la Muse, la lyre. La rupture radicale — le poème en prose, le vers libéré — ne viendra qu'avec les *Illuminations*. Ici, il subvertit de l'intérieur.
 
-**Formule utilisable** : *l'émancipation, dans les Cahiers de Douai, n'est pas un état conquis mais un mouvement en train de se faire ; elle s'accomplit avec les instruments mêmes de ce dont elle se libère.*
+Le geste, ensuite, est une candidature et non une rupture. En mai 1870, il écrit à Banville pour entrer au *Parnasse contemporain* ; à l'automne, il recopie ses poèmes à l'intention d'un éditeur. Il veut être reconnu par le milieu même qu'il raille.
 
-## Comment problématiser selon le sujet
+Il les reniera, enfin. La lettre du 10 juin 1871, où il demande qu'on brûle « tous les vers que je fus assez sot pour vous donner lors de mon séjour à Douai », atteste que l'auteur lui-même jugera cette émancipation insuffisante.
 
-| Si le sujet insiste sur… | Angle à prendre |
-|---|---|
-| la liberté, la fugue, le voyage | montrer que l'errance physique est d'abord une **méthode de création** : le vagabond collecte des sensations qui deviennent des vers |
-| la révolte, l'engagement | montrer que la révolte est **esthétique autant que politique**, et qu'elle passe par le détournement d'images plutôt que par le discours |
-| la jeunesse, l'adolescence | montrer que l'autodérision (« On n'est pas sérieux, quand on a dix-sept ans ») est une **distance critique**, non une faiblesse |
-| la nature | montrer qu'elle est tour à tour refuge, muse, nourriture spirituelle **et** témoin indifférent de la mort (*Le Dormeur du val*) |
-| la forme, la tradition | montrer la **tension** entre maîtrise classique et subversion, et conclure sur l'émancipation comme processus |
+D'où cette formule, qui peut couronner une troisième partie : l'émancipation, dans le *Cahier de Douai*, n'est pas un état conquis mais un mouvement en train de s'accomplir ; elle se réalise avec les instruments mêmes de ce dont elle se libère.
+
+## Orienter la problématique selon le sujet
+
+Si le sujet insiste sur la liberté, la fugue ou le voyage, on montrera que l'errance physique est d'abord une méthode de création : le vagabond recueille des sensations qui deviennent des vers. S'il insiste sur la révolte ou l'engagement, on montrera que la révolte est esthétique autant que politique, et qu'elle procède par détournement d'images plutôt que par discours. S'il porte sur la jeunesse, on fera voir que l'autodérision — « On n'est pas sérieux, quand on a dix-sept ans » — est une distance critique, non une faiblesse. S'il porte sur la nature, on la montrera tour à tour refuge, muse, nourriture, et témoin indifférent de la mort. S'il porte enfin sur la forme et la tradition, on mettra en lumière la tension entre maîtrise classique et subversion, pour conclure sur l'émancipation comme processus.

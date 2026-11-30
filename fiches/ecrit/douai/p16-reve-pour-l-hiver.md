@@ -1,35 +1,55 @@
 # POÈME 16 — RÊVÉ POUR L'HIVER
-*Seconde liasse · sonnet à versification irrégulière (alexandrins + hexasyllabes) · « En wagon, le 7 octobre 1870 »*
-*Dédicace : « À *** Elle »*
+*Seconde liasse · sonnet irrégulier mêlant alexandrins, octosyllabes et hexasyllabes · « En wagon, le 7 octobre 1870 »*
+*Dédicace : « À ∗∗∗ Elle »*
 
-## En une phrase
-Un wagon rose, des coussins bleus, une jeune fille, un baiser qui se cherche : une rêverie amoureuse écrite dans un train, en pleine fugue.
+## L'argument
 
-## À savoir
-La mention autographe **« En wagon, le 7 octobre 1870 »** est précieuse : c'est le seul poème du recueil qui porte son lieu d'écriture, et ce lieu est un **moyen de transport**. La deuxième fugue vers la Belgique commence.
-La dédicace « À *** Elle » est énigmatique : l'astérisque dit qu'il n'y a pas de destinataire réelle, ou qu'elle est inventée. La femme est un rêve, comme le wagon.
+Un wagon rose, des coussins bleus, une jeune fille, un baiser qui se dérobe : une rêverie amoureuse écrite dans un train, au cœur de la fugue.
 
-## Le mouvement
-**Quatrains** — le décor promis : le wagon rose, les coussins bleus, des « nids de baisers » dans chaque coin, l'hiver dehors.
-**Tercets** — le jeu : une « bête » (une araignée) descendra ; elle fermera les yeux pour ne pas la voir ; lui la cherchera sur sa joue, prétexte au baiser.
+## Genèse et contexte
 
-## Procédés à citer
-- **Le sonnet irrégulier** : alexandrins et **hexasyllabes** mêlés. Un sonnet régulier est l'orthodoxie même ; y introduire des vers courts est une infraction délibérée. À citer dans toute partie sur l'émancipation formelle.
-- **Le futur** : comme dans *Sensation*, le poème **projette** une scène. Elle n'a pas lieu, elle est rêvée — le titre le dit.
-- **Les couleurs tendres et enfantines** : rose, bleu. Un imaginaire de chambre d'enfant appliqué à une scène amoureuse.
-- **La métaphore du « nid »** : intimité, chaleur, refuge, par opposition à l'hiver et à la guerre dehors.
-- **Le mouvement du train**, qui donne au poème son balancement et le relie au motif de l'errance.
-- **La légèreté du prétexte final** : l'araignée est une ruse. Le désir passe par un jeu, non par une déclaration.
+La mention « En wagon, le 7 octobre 1870 » est précieuse. Rares sont les poèmes du recueil qui indiquent leur lieu d'écriture, comme *Morts de Quatre-vingt-douze*, daté de Mazas ; et ce lieu est ici un moyen de transport. La seconde fugue, vers la Belgique, commence.
 
-## Citations
-> « L'hiver, nous irons dans un petit wagon rose / Avec des coussins bleus. »
-> « Un nid de baisers fous repose / Dans chaque coin moelleux. »
+La dédicace, « À ∗∗∗ Elle », demeure énigmatique : les astérisques taisent un nom, ou suggèrent qu'il n'y en a pas. La femme est un rêve, comme le wagon.
 
-## Ce que ce poème prouve en dissertation
-- **L'émancipation par le mouvement** : le train, comme la marche, est un lieu de création. Le poème est écrit **en déplacement**, et c'est le déplacement qui l'autorise.
-- **L'émancipation formelle discrète mais réelle** : l'irrégularité métrique n'est pas une maladresse, c'est un choix. Bon contre-argument si l'on prétend que Rimbaud reste entièrement classique dans les Cahiers.
-- **Le contrepoint indispensable aux poèmes de guerre** : la seconde liasse est écrite pendant que la France s'effondre, et elle s'ouvre sur un wagon rose. Cette **insouciance délibérée** est elle-même une forme de refus — refus du devoir patriotique, du sérieux, du deuil obligatoire.
-- **La douceur comme émancipation** : s'autoriser la tendresse quand tout le monde exige la gravité.
+## Le mouvement du poème
 
-## Rapprochements
-*Première soirée*, *La Maline*, *Les Reparties de Nina* (le même registre amoureux léger) ; *Le Dormeur du val*, écrit dans les mêmes jours — le contraste entre les deux est saisissant.
+Le premier quatrain promet le décor : un petit wagon rose, des coussins bleus, des nids de baisers dans chaque coin.
+
+Le second évoque le dehors : la jeune femme fermera les yeux pour ne point voir, par la vitre, grimacer « les ombres des soirs », ces « démons noirs » et ces « loups noirs ».
+
+Les tercets inventent un jeu : un petit baiser, « comme une folle araignée », lui courra par le cou ; elle dira « Cherche ! », et ils prendront tout leur temps à trouver « cette bête / Qui voyage beaucoup ».
+
+## Les procédés remarquables
+
+**Le sonnet irrégulier.** Des hexasyllabes et des octosyllabes se mêlent aux alexandrins. Le sonnet régulier étant l'orthodoxie même, y introduire des vers courts constitue une infraction délibérée, à citer dans toute partie consacrée à l'émancipation formelle.
+
+**Le futur.** Comme dans *Sensation*, le poème projette une scène : elle n'a pas lieu, elle est rêvée, ainsi que le titre l'annonce.
+
+**Les couleurs tendres.** Le rose et le bleu composent un imaginaire de chambre d'enfant appliqué à une scène amoureuse.
+
+**La métaphore du nid.** Intimité, chaleur, refuge s'opposent à l'hiver et à la guerre du dehors.
+
+**L'antithèse du dedans et du dehors.** Aux coussins moelleux répondent les ombres hargneuses qui grimacent derrière la vitre.
+
+**La comparaison ludique.** Le baiser devient une « folle araignée » et une « bête / Qui voyage beaucoup » : le désir passe par un jeu, non par une déclaration.
+
+## Vers à retenir
+
+> « L'hiver, nous irons dans un petit wagon rose / Avec des coussins bleus. / Nous serons bien. Un nid de baisers fous repose / Dans chaque coin moelleux. »
+
+> « Un petit baiser, comme une folle araignée, / Te courra par le cou… »
+
+## Portée pour la dissertation
+
+**L'émancipation par le mouvement.** Le train, comme la marche, est un lieu de création : le poème s'écrit en déplacement, et c'est le déplacement qui l'autorise.
+
+**Une émancipation formelle discrète, mais réelle.** L'irrégularité métrique n'est pas une maladresse : c'est un choix. L'argument répond utilement à qui soutiendrait que Rimbaud demeure entièrement classique dans le *Cahier*.
+
+**Le contrepoint aux poèmes de guerre.** La seconde liasse est écrite tandis que la France s'effondre, et elle s'ouvre sur un wagon rose. Cette insouciance délibérée est elle-même une forme de refus : refus du devoir patriotique, du sérieux, du deuil obligé.
+
+**La douceur comme émancipation.** S'autoriser la tendresse quand tous exigent la gravité.
+
+## Échos et rapprochements
+
+*Première soirée*, *La Maline* et *Les Reparties de Nina* partagent ce registre amoureux léger. *Le Dormeur du val*, copié dans la même liasse, offre un contraste saisissant.

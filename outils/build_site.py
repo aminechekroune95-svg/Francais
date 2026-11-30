@@ -17,11 +17,11 @@ def strip(h): return re.sub(r'<[^>]+>', '', h)
 
 # ---------- écrit : Cahier de Douai ----------
 douai = json.load(open('data/ecrit/douai.json', encoding='utf-8'))
-F = [f for f in douai['fiches'] if f.get('src') != 'md']   # les fiches issues du Markdown sont reconstruites à chaque fois
+F = []   # toutes les fiches sont reconstruites depuis le Markdown (fiches/ecrit/douai/*.md, audio « NN-…-<id>.mp3 »)
 douai['fiches'] = F
-# fiches Markdown ajoutées depuis (dans fiches/ecrit/douai/, avec leur audio « NN-<id>.mp3 ») : on les intègre
+TITRES = json.load(open('outils/titres.json', encoding='utf-8'))
 sys.path.insert(0, 'outils'); from md import md2html, inline
-connus = {f['id'] for f in F}
+connus = set()
 for fn in sorted(os.listdir('fiches/ecrit/douai')):
     fid = fn[:-3]
     if not fn.endswith('.md') or fid in connus: continue
@@ -32,8 +32,7 @@ for fn in sorted(os.listdir('fiches/ecrit/douai')):
     if m: rest = rest[m.end():]
     body = md2html(rest)
     aud = next(a for a in os.listdir('audio/ecrit/douai') if a.endswith('-' + fid + '.mp3'))
-    court = {'11-lettres-de-rimbaud': 'Les lettres de Rimbaud', '12-prefaces-et-regards': 'Préfaces et regards'}.get(fid, strip(inline(ttl)).split(' : ')[0].capitalize())
-    entry = dict(id=fid, tag=inline(tag), title=inline(ttl), plainTitle=tag.capitalize().replace('Fiche', 'Fiche') + ' · ' + court,
+    entry = dict(id=fid, tag=inline(tag), title=inline(ttl), plainTitle=TITRES[fid],
                  sub=inline(sub), kind='poeme' if fid.startswith('p') else 'transversal', body=body, audio=aud, dur=0,
                  plain=re.sub(r'<[^>]+>', ' ', body).lower(), src='md')
     pos = next((i for i, f in enumerate(F) if f['kind'] == 'poeme'), len(F)) if entry['kind'] == 'transversal' else len(F)
@@ -90,7 +89,7 @@ for fn in sorted(os.listdir('fiches/oral')):
     first, rest = raw.split('\n', 1)
     m = re.match(r'\s*\*(.+?)\*\s*\n', rest); sub = m.group(1).strip() if m else ''
     if m: rest = rest[m.end():]
-    pid = 'presentation-douai'; audio = 'audio/oral/05-presentation-douai.mp3'
+    pid = 'presentation-douai'; audio = 'audio/oral/' + next(a for a in sorted(os.listdir('audio/oral')) if a.endswith('-' + pid + '.mp3'))
     page = dict(id=pid, kicker='Oral · 2ᵉ partie · œuvre choisie', titre=first.lstrip('# ').split('—', 1)[1].strip(),
                 sub=inline(sub), body=md2html(rest), audio=audio, dur=dur(audio))
     json.dump(page, open(f'data/oral/p2-{pid}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

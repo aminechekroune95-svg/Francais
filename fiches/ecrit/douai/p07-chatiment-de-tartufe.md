@@ -1,34 +1,52 @@
 # POÈME 7 — LE CHÂTIMENT DE TARTUFE
-*Première liasse · sonnet d'alexandrins · septembre 1870*
+*Première liasse · sonnet d'alexandrins · 1870*
 
-## En une phrase
-Un faux dévot est déshabillé en pleine rue par un inconnu, et se retrouve nu : la satire anticléricale en quatorze vers.
+## L'argument
 
-## À savoir
-Le nom renvoie au **Tartuffe de Molière** (1664), figure canonique de l'hypocrite religieux — pièce elle-même censurée à sa création pour son anticléricalisme. Rimbaud hérite donc d'une tradition de contestation vieille de deux siècles.
-Le poème forme **diptyque avec *Rages de Césars*** : deux puissances, l'Église et l'Empire, démasquées l'une après l'autre.
+Un faux dévot est dépouillé de sa robe en pleine rue par un inconnu, et se retrouve nu : la satire anticléricale tient en quatorze vers.
 
-## Le mouvement
-**Quatrains** — portrait du dévot : il attise un « cœur amoureux » sous sa robe noire, bave sa foi, marche en récitant ses prières. Un « Méchant » le saisit et lui arrache sa robe.
-**Tercets** — le châtiment : Tartufe pâlit, continue de prier, et se retrouve nu.
+## Genèse et contexte
 
-## Procédés à citer
-- **L'oxymore structurel** : « son cœur amoureux » sous « sa chaste robe noire ». Tout le poème tient dans ce décalage entre l'habit et le corps.
-- **Le gérondif répété** « Tisonnant, tisonnant » : l'insistance suggère un désir attisé, non éteint.
-- **Le lexique dégradant** : « bavant », « bouche édentée », « peau moite ». Le sacré est rabattu sur l'organique.
-- **Le mélange des registres** : le latin liturgique (« Oremus ») voisine avec l'interjection vulgaire (« Peuh ! »). En poétique classique, ce mélange est interdit.
-- **La chute** : le dernier vers révèle la nudité — l'hypocrite est littéralement mis à nu.
-- **Les majuscules ironiques** : « un Méchant », « Saint Tartufe ».
+Le nom renvoie au *Tartuffe* de Molière, en 1664, figure canonique de l'hypocrite religieux, et pièce elle-même interdite à sa création. Rimbaud, qui écrit le nom avec un seul f, hérite ainsi d'une tradition de contestation vieille de deux siècles.
 
-## Citations
+Le poème forme diptyque avec *Rages de Césars* : deux puissances, l'Église et l'Empire, y sont démasquées tour à tour.
+
+## Le mouvement du poème
+
+Les quatrains brossent le portrait du dévot, qui attise un « cœur amoureux » sous sa « chaste robe noire » et s'en va, jaune, « bavant la foi de sa bouche édentée ». Un « Méchant » le saisit alors par l'oreille et lui arrache sa robe.
+
+Les tercets disent le châtiment : Tartufe pâlit, se confesse, prie avec un râle ; l'homme emporte ses rabats, et le dévot demeure nu.
+
+## Les procédés remarquables
+
+**L'antithèse structurelle.** Le « cœur amoureux » palpite sous la « chaste robe noire » : tout le poème tient dans ce décalage entre l'habit et le corps.
+
+**Le participe présent redoublé.** « Tisonnant, tisonnant » : l'insistance suggère un désir attisé, et non éteint.
+
+**Le lexique dégradant.** « Bavant », « bouche édentée », « peau moite » : le sacré est rabattu sur l'organique.
+
+**Le mélange des registres.** Le latin liturgique, avec « Oremus », voisine avec l'interjection triviale, « Peuh ! ». La poétique classique proscrivait un tel mélange.
+
+**La chute.** Le dernier vers révèle la nudité : l'hypocrite est, au sens propre, mis à nu.
+
+**Les majuscules ironiques.** « Un Méchant », « Saint Tartufe » : la typographie sanctifie par dérision.
+
+## Vers à retenir
+
 > « Tisonnant, tisonnant son cœur amoureux sous / Sa chaste robe noire »
+
 > « — Peuh ! Tartufe était nu du haut jusques en bas ! »
 
-## Ce que ce poème prouve en dissertation
-- **L'émancipation religieuse**, menée par la satire plutôt que par l'argument. Rimbaud ne discute pas la foi : il déshabille un corps.
-- **L'émancipation esthétique** : le sonnet, forme noble, est chargé d'un vocabulaire cru et d'une scène de farce. Le contenant dément le contenu — exactement le procédé de *Vénus Anadyomène* et d'*Au Cabaret-Vert*.
-- **Contre l'autorité en général** : l'Église et l'Empire sont deux faces du même ordre. Associer ce poème à *Rages de Césars* permet de montrer que la révolte de Rimbaud est systémique, pas ponctuelle.
-- **Biographie, en une phrase seulement** : Vitalie Cuif, la mère, est une catholique rigide. Mais ne réduis pas le poème à cela.
+## Portée pour la dissertation
 
-## Rapprochements
-Molière, *Tartuffe* ; *Soleil et Chair* (paganisme contre christianisme) ; *Rages de Césars* ; *Le Mal* (Dieu qui s'endort dans le luxe liturgique pendant le carnage).
+**L'émancipation religieuse, conduite par la satire plutôt que par l'argument.** Rimbaud ne discute pas la foi : il déshabille un corps.
+
+**L'émancipation esthétique.** Le sonnet, forme noble, est chargé d'un vocabulaire cru et d'une scène de farce. Le contenant dément le contenu, selon le procédé même de *Vénus Anadyomène* et d'*Au Cabaret-Vert*.
+
+**La contestation de l'autorité en général.** L'Église et l'Empire sont les deux faces d'un même ordre. Rapprocher ce poème de *Rages de Césars* permet de montrer que la révolte de Rimbaud est systématique, et non ponctuelle.
+
+**La biographie, en une phrase seulement.** La mère du poète, Vitalie Cuif, était d'une piété rigide ; mais on se gardera de réduire le poème à cette circonstance.
+
+## Échos et rapprochements
+
+Molière et son *Tartuffe* ; *Soleil et Chair*, qui oppose le paganisme au christianisme ; *Rages de Césars* ; *Le Mal*, où Dieu s'endort dans le luxe liturgique pendant le carnage.

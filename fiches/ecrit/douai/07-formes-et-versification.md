@@ -1,88 +1,56 @@
 # FICHE 8 — LA FORME : l'émancipation par la versification
+*Ce que fait le vers : longueurs, hétérométrie, sonnet détourné, dislocation de l'alexandrin, lexique, rime et chute.*
 
-## Pourquoi cette fiche vaut des points
+## Pourquoi la forme décide de la note
 
-La majorité des copies parlent des **thèmes** de Rimbaud. Celles qui montent au-dessus de 15 parlent de **ce que fait le vers**. Cette fiche te donne les munitions pour l'axe esthétique, qui est le cœur du parcours « émancipations créatrices ».
+La plupart des copies s'en tiennent aux thèmes de Rimbaud. Celles qui s'élèvent au-dessus de la moyenne analysent ce que fait le vers. C'est là le cœur du parcours, puisque l'émancipation esthétique se lit d'abord dans la forme.
 
-## 1. La variété des longueurs : un laboratoire
+## Une variété de longueurs : le laboratoire
 
-Du plus court au plus long :
-- **8 vers** : *Sensation* (2 quatrains)
-- **14 vers** : les onze sonnets
-- **32 vers** : *Roman*, *Première soirée*
-- **36 vers** : *À la Musique*
-- **178 vers** : *Le Forgeron*
-- **4 sections** : *Soleil et Chair*
+Les poèmes vont de huit vers, avec *Sensation*, aux quatorze vers des douze sonnets, aux trente-deux de *Roman* et de *Première soirée*, aux trente-six d'*À la musique*, jusqu'aux cent soixante-dix-huit du *Forgeron* et aux quatre sections de *Soleil et Chair*. Rimbaud essaie tout. Un recueil composé posséderait une unité de format ; cette hétérogénéité est au contraire la signature d'un apprentissage, d'une émancipation qui se cherche une forme.
 
-**Ce que ça prouve** : Rimbaud essaie tout. Un recueil composé aurait une unité de format ; ici l'hétérogénéité est la signature d'un apprentissage en cours — d'une **émancipation en train de se chercher une forme**.
+## L'hétérométrie
 
-## 2. L'hétérométrie
+On nomme hétérométrie le mélange, dans un même poème ou une même strophe, de vers de longueurs différentes. Dans *Bal des pendus*, l'irrégularité métrique mime la danse désarticulée des suppliciés. Dans *Les Effarés*, chaque tercet unit deux octosyllabes à un vers de quatre syllabes, et ce vers bref, à la fin de chaque strophe, produit l'effet d'un souffle coupé, comme celui des enfants accroupis devant le soupirail. Dans *Les Reparties de Nina*, l'alternance de vers longs et courts donne au dialogue amoureux une allure de chanson. *Rêvé pour l'hiver*, enfin, mêle aux alexandrins des octosyllabes et des hexasyllabes : un sonnet irrégulier est déjà une infraction.
 
-**Définition à citer** : mélange, dans une même strophe ou un même poème, de vers de longueurs différentes.
+Chez Rimbaud, l'hétérométrie n'est jamais décorative ; elle est imitative, et la forme accomplit ce que le sens énonce.
 
-- ***Bal des pendus*** : quatrains d'alexandrins encadrés d'octosyllabes. L'irrégularité métrique **mime** la danse désarticulée des pendus.
-- ***Les Effarés*** : tercets de deux octosyllabes + un tétrasyllabe. Le vers court final, à chaque strophe, fait l'effet d'un souffle coupé — comme celui des enfants accroupis devant le soupirail.
-- ***Les Reparties de Nina*** : octosyllabes et tétrasyllabes alternés, qui donnent au dialogue amoureux une allure de chanson.
-- ***Rêvé pour l'hiver*** : sonnet mêlant alexandrins et hexasyllabes. Un sonnet irrégulier, c'est déjà une infraction.
+## Le sonnet détourné
 
-**La formule** : chez Rimbaud l'hétérométrie n'est jamais décorative, elle est **imitative** — la forme fait ce que le sens dit.
+Douze poèmes sur vingt-deux sont des sonnets, c'est-à-dire la forme la plus réglée de la tradition française. Rimbaud ne l'abandonne pas : il la charge de contenus illégitimes — un ulcère dans *Vénus Anadyomène*, du jambon et une chope de bière dans *Au Cabaret-Vert*, une gravure de propagande vendue trente-cinq centimes dans *L'Éclatante Victoire de Sarrebrück*, un cadavre dans *Le Dormeur du val*. Le contraste entre la noblesse du contenant et la trivialité du contenu constitue la subversion même, plus efficace qu'un abandon du sonnet.
 
-## 3. Le sonnet détourné
+Deux sonnets, *Le Mal* et *Morts de Quatre-vingt-douze*, sont en outre construits en une seule phrase : la syntaxe tendue sur quatorze vers produit une accélération, et la chute tombe comme un couperet.
 
-Onze poèmes sur vingt-deux sont des sonnets : la forme la plus réglée de la tradition française. Rimbaud ne l'abandonne pas, il la **charge de contenus illégitimes** :
-- un ulcère anal (*Vénus Anadyomène*)
-- du jambon à l'ail et une chope de bière (*Au Cabaret-Vert*)
-- une gravure de propagande vendue 35 centimes (*L'Éclatante Victoire de Sarrebrück*)
-- un cadavre de dix-huit ans (*Le Dormeur du val*)
+## La dislocation de l'alexandrin
 
-**L'argument** : le contraste entre la noblesse du contenant et la trivialité du contenu **est** la subversion. C'est plus efficace que d'abandonner le sonnet.
+Dans *Ma Bohème*, le quatrième vers — « Oh ! là ! là ! que d'amours splendides j'ai rêvées ! » — commence par une suite d'interjections monosyllabiques qui désarticule le rythme attendu. L'alexandrin demeure, mais sa dignité a volé en éclats.
 
-Deux sonnets sont de plus construits **en une seule phrase** (*Le Mal*, *Morts de Quatre-vingt-douze*) : la syntaxe tendue sur quatorze vers produit une accélération et fait tomber la chute comme un couperet.
+Ailleurs, enjambements et rejets deviennent expressifs. Dans *Ma Bohème*, « j'égrenais dans ma course / Des rimes » : le rejet isole le mot *rimes* et montre la poésie naissant de la marche. Dans *Le Dormeur du val*, le monosyllabe « Dort », rejeté au septième vers après deux alexandrins pleins, inscrit dans le mètre l'immobilité du soldat ; au dernier vers, « Tranquille. » est rejeté à son tour, avant les deux trous rouges. Dans *Au Cabaret-Vert*, « j'allongeai les jambes sous la table / Verte » : le débordement du vers accompagne le geste d'aise.
 
-## 4. La dislocation de l'alexandrin
+## Le lexique : l'irruption du prosaïque
 
-Dans ***Ma Bohème***, le vers 4 — « Oh ! là là ! que d'amours splendides j'ai rêvées ! » — est une suite de monosyllabes et d'interjections qui désarticule le rythme attendu. L'alexandrin est encore là, mais sa dignité a sauté.
+La poésie du XIXᵉ siècle possède un vocabulaire autorisé ; Rimbaud y fait entrer ce qui n'y avait pas droit de cité. Le familier et le trivial d'abord : « tétons énormes », « culotte », « bottines », « jambon ». L'enfantin ensuite : « colorié », que la diérèse étire en quatre syllabes, ou « frou-frou ». L'onomatopée, en principe proscrite, avec le « frou-frou » des étoiles dans *Ma Bohème*. L'interjection parlée, avec « Oh ! là ! là ! » ou le « Hop ! » du *Bal des pendus*. Le déictique oral enfin, comme « Celle-là », précédé d'un tiret dans *Au Cabaret-Vert*, qui fait entrer la voix dans le sonnet.
 
-Ailleurs : **enjambements et rejets expressifs**.
-- *Ma Bohème* : « Petit-Poucet rêveur, j'égrenais dans ma course / **Des rimes** » — le rejet isole le mot *rimes* et montre la poésie en train de se faire pendant la marche.
-- *Le Dormeur du val* : « **Dort** » au vers 7, un monosyllabe rejeté après deux alexandrins pleins — l'immobilité du soldat s'inscrit dans la métrique. Puis au vers 14 : « **Tranquille.** Il a deux trous rouges au côté droit. »
-- *Au Cabaret-Vert* : « j'allongeai les jambes sous la table / **Verte** » — le débordement du vers accompagne le geste d'aise.
+## La rime insolite
 
-## 5. Le lexique : l'intrusion du prosaïque
+*Ma Bohème* fait rimer « fantastiques » avec « élastiques », un mot du registre noble avec un objet du quotidien le plus prosaïque. La rime, qui devrait produire l'harmonie, engendre ici un décalage comique.
 
-La poésie du XIXe siècle a un vocabulaire autorisé. Rimbaud y introduit ce qui n'a pas le droit d'y entrer :
-- **le familier et le trivial** : « tétons énormes », « culotte », « bottines », « jambon »
-- **l'enfantin** : « colorié » (mis en valeur par la diérèse : *co-lo-ri-é*), « frou-frou »
-- **l'onomatopée**, en principe proscrite en poésie : le « frou-frou » des étoiles dans *Ma Bohème*
-- **l'interjection parlée** : « Oh ! là là ! », « Hop ! » (*Bal des pendus*)
-- **le déictique oral** : « — Celle-là » (*Au Cabaret-Vert*), tiret et parole directe qui font entrer la voix dans le sonnet
+## La chute
 
-## 6. La rime insolite
+La chute est la signature du recueil : le poème installe un univers, puis le dernier vers le fait basculer. Dans *Le Dormeur du val*, « Il a deux trous rouges au côté droit. » oblige à relire tout le sonnet. Dans *Les Reparties de Nina*, la réplique « — Et mon bureau ? » anéantit d'un coup le lyrisme pastoral. Dans *Roman*, le poème revient ironiquement sur lui-même. Dans *Ma Bohème*, enfin, le « pied près de mon cœur » joue sur le double sens du mot, partie du corps et unité du vers.
 
-*Ma Bohème* rime **« fantastiques »** avec **« élastiques »** — un mot du registre noble avec un objet du quotidien le plus prosaïque. La rime, qui doit normalement produire de l'harmonie, produit ici un décalage comique.
+La chute est un geste de reprise en main : Rimbaud se donne le droit d'instaurer un code pour le briser. C'est la définition même d'une émancipation créatrice : user de la règle pour goûter le plaisir de la rompre.
 
-## 7. La chute
+## Lexique des procédés
 
-C'est la signature du recueil. Un poème installe un univers, puis le dernier vers le fait basculer :
-- *Le Dormeur du val* : « Il a deux trous rouges au côté droit. » → tout le poème doit être relu
-- *Les Reparties de Nina* : « — Et mon bureau ? » → le lyrisme pastoral est anéanti par une réplique prosaïque
-- *Roman* : le retour ironique sur soi
-- *Ma Bohème* : « Un pied près de mon cœur » → le jeu sur le double sens de *pied* (partie du corps / unité métrique)
-
-**Ce que ça dit de l'émancipation** : la chute est un **geste de reprise de contrôle**. Rimbaud se donne le droit d'installer un code puis de le casser. C'est exactement la définition d'une émancipation créatrice : utiliser la règle pour avoir le plaisir de la briser.
-
-## Lexique à employer sans se tromper
-
-| Terme | Définition courte |
-|---|---|
-| **Enjambement** | la phrase déborde du vers sur le suivant |
-| **Rejet** | un court élément de la phrase est renvoyé au début du vers suivant |
-| **Contre-rejet** | un court élément est annoncé à la fin du vers précédent |
-| **Hétérométrie** | mélange de vers de longueurs différentes |
-| **Diérèse** | on prononce en deux syllabes ce qui n'en fait qu'une d'ordinaire (*co-lo-ri-é*) |
-| **Synérèse** | l'inverse : deux voyelles fusionnent en une syllabe |
-| **Anastrophe** | inversion de l'ordre attendu des mots |
-| **Prosopopée** | faire parler un absent, un mort, une abstraction |
-| **Contre-blason** | poème qui décrit une partie du corps pour la dénigrer (l'inverse du blason) |
-| **Métonymie** | désigner une chose par une autre qui lui est liée (« souliers blessés » pour les pieds) |
-| **Synesthésie** | correspondance entre sensations de sens différents |
+- **Enjambement** : la phrase déborde d'un vers sur le suivant.
+- **Rejet** : un élément bref de la phrase est renvoyé au début du vers suivant.
+- **Contre-rejet** : un élément bref est annoncé à la fin du vers précédent.
+- **Hétérométrie** : mélange de vers de longueurs différentes.
+- **Diérèse** : on prononce en deux syllabes deux voyelles qui n'en forment d'ordinaire qu'une, comme dans « co-lo-ri-é ».
+- **Synérèse** : à l'inverse, deux voyelles se fondent en une seule syllabe.
+- **Anastrophe** : inversion de l'ordre attendu des mots.
+- **Prosopopée** : on fait parler un absent, un mort ou une abstraction.
+- **Contre-blason** : poème qui décrit une partie du corps pour la dénigrer.
+- **Métonymie** : on désigne une chose par une autre qui lui est liée, comme les « souliers blessés » pour les pieds.
+- **Synesthésie** : correspondance entre des sensations relevant de sens différents.

@@ -1,7 +1,7 @@
 // Service worker — Bac de français.
 // Rôle : enregistrer l'interface de l'app sur le téléphone (elle s'ouvre alors sans réseau)
 // et servir les audios téléchargés. Il ne touche qu'à ses propres caches (préfixe « bacfr- »).
-const V = 'c19176d75e';
+const V = 'db1275b043';
 const SHELL = 'bacfr-shell-' + V, AUDIO = 'bacfr-audio-v1', FONTS = 'bacfr-fonts-v1';
 const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json", "./data/oral/p2-presentation-douai.json"];
 const FONT_CSS = "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600&display=swap";

@@ -1,31 +1,46 @@
 # POÈME 2 — SENSATION
-*Première liasse · 2 quatrains d'alexandrins · mars ou avril 1870*
+*Première liasse · deux quatrains d'alexandrins · mars ou avril 1870*
 
-## En une phrase
-Huit vers qui contiennent tout le programme du recueil : partir, marcher, sentir, se taire, et être heureux.
+## L'argument
 
-## À savoir
-C'est l'un des trois poèmes que Rimbaud envoie à **Théodore de Banville le 24 mai 1870** pour entrer dans le second *Parnasse contemporain*. Petite difficulté de datation à signaler si c'est utile : le manuscrit Demeny porte « Mars 1870 », l'envoi à Banville « 20 avril 1870 ».
+Huit vers suffisent à contenir tout le programme du recueil : partir, marcher, sentir, se taire, et être heureux.
 
-## Le mouvement
-**Quatrain 1** — le projet : marcher le soir dans les blés, sentir la fraîcheur sous les pieds, laisser le vent sur la tête nue. Le corps est entièrement ouvert aux sensations.
-**Quatrain 2** — le renoncement et l'élan : ne pas parler, ne pas penser, mais laisser monter « l'amour infini », puis partir « loin, bien loin ».
+## Genèse et contexte
 
-## Procédés à citer
-- **Le futur simple** (« j'irai », « je sentirai », « je laisserai ») : ce n'est pas un souvenir, c'est un **programme**. Le poème projette une vie, il ne la raconte pas.
-- **Le parallélisme négatif** « Je ne parlerai pas, je ne penserai rien » : l'émancipation commence par la suspension du langage et de l'intellect — le contraire exact de l'école.
-- **Les synesthésies** : la vue (« soirs bleus »), le toucher (« picoté », « fraîcheur à mes pieds »), le mouvement du vent. Le poème fait sentir avant de faire comprendre.
-- **La comparaison finale**, « comme un bohémien », qui définit une identité : le poète sera un errant.
-- **L'apposition « — heureux comme avec une femme »**, précédée d'un tiret : la nature n'est pas un décor, elle est un objet de désir.
+*Sensation* est l'un des trois poèmes que Rimbaud adresse à Théodore de Banville le 24 mai 1870, dans l'espoir d'entrer au second *Parnasse contemporain*. La datation offre une légère difficulté, que l'on peut signaler avec profit : le manuscrit remis à Demeny porte « Mars 1870 », tandis que la copie envoyée à Banville est datée du 20 avril 1870.
 
-## Citations
+## Le mouvement du poème
+
+Le premier quatrain énonce un projet : marcher le soir dans les sentiers, sentir sous ses pieds la fraîcheur de l'herbe, offrir au vent sa tête nue. Le corps s'ouvre tout entier aux sensations.
+
+Le second quatrain joint le renoncement à l'élan : ne point parler, ne rien penser, mais laisser monter en soi « l'amour infini », puis s'en aller « loin, bien loin ».
+
+## Les procédés remarquables
+
+**Le futur simple.** « J'irai », « je sentirai », « je laisserai » : le poème ne raconte pas un souvenir, il forme un programme. Il projette une vie au lieu de la relater.
+
+**Le parallélisme négatif.** « Je ne parlerai pas, je ne penserai rien » : l'émancipation commence par la suspension du langage et de l'intellect, c'est-à-dire par l'exact contraire de l'école.
+
+**Les correspondances sensorielles.** La vue, avec les « soirs bleus » ; le toucher, avec le corps « picoté par les blés » et la fraîcheur aux pieds ; le souffle du vent. Le poème fait sentir avant de faire comprendre.
+
+**La comparaison.** « Comme un bohémien » définit une identité : le poète sera un errant.
+
+**L'apposition finale.** Isolée par un tiret, « heureux comme avec une femme » fait de la Nature non plus un décor, mais l'objet même du désir.
+
+## Vers à retenir
+
 > « Par les soirs bleus d'été, j'irai dans les sentiers, / Picoté par les blés, fouler l'herbe menue »
+
 > « Et j'irai loin, bien loin, comme un bohémien, / Par la Nature, — heureux comme avec une femme. »
 
-## Ce que ce poème prouve en dissertation
-- **C'est le poème-programme du parcours.** Huit vers suffisent à poser les trois composantes de l'émancipation rimbaldienne : le départ (fuir la maison), le corps (sentir), et la substitution (la Nature prend la place de la femme et de la mère).
-- **La création naît de la marche**, pas de la bibliothèque. Idée à relier directement à *Ma Bohème*.
-- **Attention à la nuance** : le poème est au futur. L'émancipation y est **désirée**, pas encore accomplie — bon argument pour une troisième partie sur le caractère inachevé du mouvement.
+## Portée pour la dissertation
 
-## Rapprochements
-*Ma Bohème* (le même bohémien, mais au passé et accompli) ; *Au Cabaret-Vert* ; chez Hélène Dorion, *Mes forêts*, la nature comme lieu de l'intime.
+**Le poème-programme du parcours.** Huit vers posent les trois composantes de l'émancipation rimbaldienne : le départ, qui est fuite de la maison ; le corps, qui est sensation ; la substitution enfin, par laquelle la Nature prend la place de la femme et de la mère.
+
+**Une création qui naît de la marche.** La poésie procède ici du chemin, non de la bibliothèque. L'idée se relie directement à *Ma Bohème*.
+
+**Une nuance décisive.** Le poème est au futur : l'émancipation y est désirée, non encore accomplie. L'argument nourrit utilement une troisième partie consacrée à l'inachèvement du mouvement. Le sujet proposé à l'examen en 2024 reposait d'ailleurs tout entier sur ce futur : « j'irai loin, bien loin ».
+
+## Échos et rapprochements
+
+*Ma Bohème* reprend le même bohémien, mais à l'imparfait, une fois l'errance vécue ; *Au Cabaret-Vert* en offre l'accomplissement heureux. Chez Hélène Dorion, *Mes forêts* fait de même de la nature le lieu de l'intime.

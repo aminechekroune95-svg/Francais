@@ -1,36 +1,56 @@
 # POÈME 12 — ROMAN
-*Première liasse · 8 quatrains d'alexandrins, en 4 parties numérotées · 1870*
+*Première liasse · huit quatrains d'alexandrins répartis en quatre parties numérotées · 1870*
 
-## En une phrase
-Le récit ironique d'un premier amour de dix-sept ans, raconté à la deuxième personne, et refermé par le vers-refrain le plus célèbre du recueil.
+## L'argument
 
-## À savoir
-Rimbaud a **seize ans** quand il écrit « dix-sept ans » : il se vieillit d'un an et parle de son propre âge comme d'un âge déjà passé. L'autodérision est préméditée.
-Le titre, *Roman*, annonce un genre narratif — et le poème raconte effectivement une petite intrigue en quatre actes. Mais aussi : « roman » au sens de « histoire sentimentale sans importance ».
+Le récit ironique d'un premier amour de dix-sept ans, conté à la deuxième personne, que referme le vers-refrain le plus célèbre du recueil.
 
-## Le mouvement
-**I.** Le décor : un soir de juin, les tilleuls, les bocks et la limonade, l'air doux ; on quitte le café, on marche.
-**II.** La rencontre : une demoiselle passe sous la lumière, dans le col de son père.
-**III.** L'amour : « Vous êtes amoureux », on écrit des sonnets — elle les trouve risibles.
-**IV.** Le retour : on rentre au café, on redemande des bocks, et le refrain revient.
+## Genèse et contexte
 
-## Procédés à citer
-- **Le vers-refrain** « On n'est pas sérieux, quand on a dix-sept ans », placé en ouverture et repris à la fin : la structure circulaire montre qu'il ne s'est **rien** passé.
-- **Le pronom « on » puis « vous »** : Rimbaud ne dit pas « je ». La distance pronominale est la distance ironique. Il se regarde de l'extérieur comme un personnage.
-- **Le détail prosaïque** : « bocks », « limonade », « cafés tapageurs ». Le décor amoureux est un café de province, pas un jardin idéal.
-- **L'autodérision littéraire** : « Vos sonnets La font rire. » Le poète se moque **de sa propre poésie** — et le poème qui dit cela est, lui, en alexandrins impeccables.
-- **La majuscule ironique** à « La » : la jeune fille devient une entité absolue, ce qui souligne la disproportion entre le sentiment et son objet.
+Rimbaud a quinze ans lorsqu'il écrit « dix-sept ans » : il se vieillit et parle de cet âge comme d'un âge déjà révolu. L'autodérision est préméditée.
 
-## Citations
+Le titre annonce un genre narratif, et le poème conte en effet une petite intrigue en quatre temps. Mais le mot s'entend aussi au sens d'une aventure sentimentale sans conséquence : « se faire un roman ».
+
+## Le mouvement du poème
+
+La première partie quitte les cafés pour la promenade : un beau soir de juin, on délaisse les bocks et la limonade, on va sous les tilleuls verts.
+
+La deuxième dit l'ivresse de la nuit d'été : « La sève est du champagne et vous monte à la tête ».
+
+La troisième amène la rencontre : sous un pâle réverbère passe une demoiselle « aux petits airs charmants », à l'ombre du faux col effrayant de son père.
+
+La quatrième conte l'amour et sa fin : on est amoureux, on écrit des sonnets qui la font rire, on reçoit une lettre, puis l'on rentre aux cafés éclatants, et le refrain revient.
+
+## Les procédés remarquables
+
+**Le vers-refrain.** « On n'est pas sérieux, quand on a dix-sept ans » ouvre le poème et revient à la fin, prolongé d'un vers nouveau. La structure circulaire montre qu'au fond, il ne s'est rien passé.
+
+**Le jeu des pronoms.** « On », puis « vous » : Rimbaud ne dit jamais « je ». La distance pronominale est une distance ironique ; il se regarde du dehors, comme un personnage.
+
+**Le détail prosaïque.** « Bocks », « limonade », « cafés tapageurs » : le décor amoureux est un café de province, non un jardin idéal.
+
+**Le néologisme.** « Le cœur fou Robinsonne à travers les romans » : le nom de Robinson devient un verbe, et l'aventure se fait rêverie de lecteur.
+
+**L'autodérision littéraire.** « Vos sonnets La font rire » : le poète se moque de sa propre poésie, dans un poème écrit en alexandrins impeccables. Dans les éditions qui suivent le manuscrit, le pronom porte une majuscule, comme s'il s'agissait d'une divinité ; on vérifiera ce détail dans son édition.
+
+## Vers à retenir
+
 > « On n'est pas sérieux, quand on a dix-sept ans. »
+
 > « — Un beau soir, foin des bocks et de la limonade, / Des cafés tapageurs aux lustres éclatants ! »
-> « Vous êtes amoureux. Vos sonnets La font rire. »
 
-## Ce que ce poème prouve en dissertation
-- **L'ironie comme instrument d'émancipation.** Se moquer de soi, c'est refuser de se prendre pour le poète romantique souffrant. Rimbaud se libère **aussi du rôle de poète**.
-- **« Vos sonnets La font rire » est la citation la plus utile du recueil pour parler de la poésie elle-même** : Rimbaud dit que les vers d'amour sont ridicules, dans un poème en vers. La contradiction est assumée, elle est le sujet.
-- **L'adolescence revendiquée** : le recueil ne prétend pas à la maturité. Ne pas être sérieux est un droit, et une méthode.
-- **Argument de structure circulaire** : l'émancipation échoue dans ce poème — on revient au café. Utile pour montrer que le recueil ne raconte pas une libération triomphale.
+> « Vos sonnets La font rire. »
 
-## Rapprochements
-*Les Reparties de Nina* (même chute du lyrisme) ; *Première soirée* ; *Ma Bohème* (« Oh ! là là ! » — la même autodérision, mais cette fois la marche réussit là où le café échouait).
+## Portée pour la dissertation
+
+**L'ironie comme instrument d'émancipation.** Se moquer de soi, c'est refuser de se prendre pour le poète romantique qui souffre. Rimbaud se libère aussi du rôle de poète.
+
+**Une citation essentielle pour parler de la poésie elle-même.** Rimbaud écrit, dans un poème en vers, que les vers d'amour sont risibles : la contradiction est assumée, elle est le sujet même.
+
+**L'adolescence revendiquée.** Le recueil ne prétend pas à la maturité : ne pas être sérieux est un droit, et une méthode.
+
+**Un argument tiré de la structure circulaire.** Dans ce poème, l'émancipation échoue : on revient au café. L'argument montre que le recueil ne raconte pas une libération triomphale.
+
+## Échos et rapprochements
+
+*Les Reparties de Nina* ménagent la même chute du lyrisme ; *Première soirée*, le même badinage. *Ma Bohème*, avec son « Oh ! là ! là ! », pratique la même autodérision — mais la marche y réussit là où le café échouait.

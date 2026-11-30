@@ -1,19 +1,19 @@
 # FICHE 12 — LES LETTRES DE RIMBAUD : de « Muse et Liberté » au « brûlez »
-*Un an de lettres, de mai 1870 à juin 1871 : la meilleure réserve d'amorces et d'ouvertures pour la dissertation.*
+*Une année de correspondance, de mai 1870 à août 1871 : la réserve la plus sûre d'amorces et d'ouvertures.*
 
-## Pourquoi elles comptent
+## Ce que les lettres apportent
 
-Dans les 22 poèmes du *Cahier de Douai*, Rimbaud ne dit jamais ce qu'il pense de la poésie. Ses lettres, si. Elles permettent de **dater l'émancipation** : avant le recueil (mai 1870), pendant (été-automne 1870), après (mai-juin 1871).
+Dans les vingt-deux poèmes du *Cahier de Douai*, Rimbaud ne dit jamais ce qu'il pense de la poésie ; ses lettres, au contraire, le disent sans détour. Elles permettent de dater l'émancipation : avant le recueil, au printemps 1870 ; pendant, à l'été et à l'automne de la même année ; après, au printemps 1871.
 
-**Règle d'usage** : une lettre se cite dans l'**amorce**, une **transition** ou l'**ouverture**. Le corps du devoir reste sur les poèmes.
+Leur usage obéit à une règle simple : une lettre se cite dans l'amorce, dans une transition ou dans l'ouverture, tandis que le développement demeure fondé sur les poèmes.
 
-**Le piège des dates** : le recueil est recopié en **septembre-octobre 1870** ; les lettres dites du voyant datent de **mai 1871**, sept mois plus tard. Elles n'expliquent pas le recueil : elles montrent où il mène.
+Il faut enfin se garder d'un anachronisme fréquent. Les poèmes sont recopiés en septembre et en octobre 1870 ; les lettres dites du voyant datent de mai 1871, sept mois plus tard. Elles n'expliquent pas le recueil : elles montrent où il mène.
 
 ---
 
-## 1. 24 mai 1870, à Théodore de Banville — la lettre où il supplie un poète
+## Le 24 mai 1870, à Théodore de Banville : la supplique
 
-**Le contexte** : Rimbaud a quinze ans et demi, élève brillant du collège de Charleville. Banville est un maître du Parnasse. Rimbaud lui envoie trois poèmes — *Sensation*, *Ophélie* et *Credo in unam* (futur *Soleil et Chair*) — et lui demande une place dans le prochain *Parnasse contemporain*.
+Rimbaud a quinze ans et demi ; il est l'élève le plus brillant du collège de Charleville. Banville est l'un des maîtres du Parnasse. Le jeune homme lui adresse trois poèmes — *Sensation*, *Ophélie* et *Credo in unam*, qui deviendra *Soleil et Chair* — et sollicite une place dans le prochain volume du *Parnasse contemporain*.
 
 > « Nous sommes aux mois d'amour ; j'ai presque dix-sept ans, l'âge des espérances et des chimères, comme on dit »
 
@@ -21,65 +21,70 @@ Dans les 22 poèmes du *Cahier de Douai*, Rimbaud ne dit jamais ce qu'il pense d
 
 > « je jure, cher maître, d'adorer toujours les deux déesses, Muse et Liberté. »
 
-**À remarquer** :
-- Il **se vieillit** d'un an et demi : il veut entrer dans le cercle des adultes.
-- *Anch'io* (« moi aussi ») reprend le mot prêté au peintre Corrège devant un tableau de Raphaël : « moi aussi, je suis peintre ». Le geste est une **candidature**, pas une révolte.
-- **« Muse et Liberté »** : les deux déesses tiennent dans une même phrase ce que ton parcours met en tension — l'**héritage** (la Muse, la tradition) et l'**émancipation** (la Liberté). C'est la formule idéale pour une amorce.
+Trois traits retiendront l'attention. Rimbaud se vieillit d'un an et demi, impatient d'entrer dans le cercle des adultes. *Anch'io*, « moi aussi », reprend le mot prêté au Corrège devant un tableau de Raphaël : « moi aussi, je suis peintre » ; le geste est une candidature, non une révolte. Enfin, les « deux déesses » réunissent dans une même phrase ce que le parcours met en tension : la Muse, qui figure l'héritage et la tradition, et la Liberté, qui figure l'émancipation. Aucune formule ne se prête mieux à une amorce.
 
-**La suite** : Banville répond poliment ; aucun poème de Rimbaud ne paraît dans le *Parnasse contemporain*.
+Banville répondit, comme Rimbaud le rappellera un an plus tard ; mais aucun de ses poèmes ne parut dans le *Parnasse contemporain*.
 
-## 2. Août-novembre 1870, à Georges Izambard — l'étouffement et la fugue
+## D'août à novembre 1870, à Georges Izambard : l'étouffement et la fugue
 
-- **25 août 1870** : Rimbaud raille l'enthousiasme guerrier de Charleville, qu'il appelle le « patrouillotisme ». Même cible que *Le Mal*, *Rages de Césars* ou *Morts de Quatre-vingt-douze*.
-- **5 septembre 1870**, de la prison de Mazas, après sa première fugue : « Ce que vous me conseilliez de ne pas faire, je l'ai fait : je suis allé à Paris, quittant la maison maternelle ! »
-- **2 novembre 1870**, de retour à Charleville : « Je meurs, je me décompose dans la platitude, dans la mauvaiseté, dans la grisaille. »
+Le 25 août 1870, Rimbaud raille l'enthousiasme guerrier de sa ville natale, qu'il baptise d'un néologisme cinglant : le « patrouillotisme ». La cible est celle du *Mal*, de *Rages de Césars* et de *Morts de Quatre-vingt-douze*.
 
-**À retenir** : ces lettres encadrent exactement l'automne du *Cahier de Douai*. Elles éclairent *Ma Bohème*, *Au Cabaret-Vert* et *À la musique* : la fugue et la marche répondent à l'étouffement de la ville natale.
+Le 5 septembre, de la prison de Mazas où l'a conduit sa première fugue, il écrit : « Ce que vous me conseilliez de ne pas faire, je l'ai fait : je suis allé à Paris, quittant la maison maternelle ! »
 
-## 3. 13 et 15 mai 1871 — les lettres dites « du voyant »
+Le 2 novembre, ramené à Charleville, il se plaint : « Je meurs, je me décompose dans la platitude, dans la mauvaiseté, dans la grisaille. »
 
-**13 mai 1871, à Izambard** :
+Ces lettres encadrent exactement l'automne du *Cahier de Douai*. Elles éclairent *Ma Bohème*, *Au Cabaret-Vert* et *À la musique* : la fugue et la marche répondent à l'étouffement de la ville natale.
+
+## Les 13 et 15 mai 1871 : les lettres dites du voyant
+
+Le 13 mai, à Izambard :
+
 > « C'est faux de dire : Je pense. On devrait dire : On me pense. »
 
 > « JE est un autre. »
 
-**15 mai 1871, à Paul Demeny** :
+Le 15 mai, à Paul Demeny :
+
 > « Le Poète se fait voyant par un long, immense et raisonné dérèglement de tous les sens. »
 
 > « demandons aux poètes du nouveau, — idées et formes »
 
-Dans la même lettre, Lamartine est « étranglé par la forme vieille » ; Banville, Gautier et Leconte de Lisle sont rangés parmi les « seconds romantiques » ; Baudelaire est « le premier voyant, roi des poètes, un vrai Dieu ».
+Dans cette même lettre, Lamartine est dit « étranglé par la forme vieille » ; Gautier, Leconte de Lisle et Banville sont rangés parmi les « seconds romantiques » ; Baudelaire est salué comme « le premier voyant, roi des poètes, un vrai Dieu ».
 
-**À retenir** : l'émancipation devient un **programme** — du moi (« JE est un autre »), de la forme (« formes nouvelles ») et des sens (« dérèglement » *raisonné* : une méthode, pas une ivresse). Banville n'est plus le maître qu'on supplie : un nom parmi d'autres dans une liste.
+L'émancipation se fait alors programme : émancipation du moi, avec « JE est un autre » ; de la forme, avec l'exigence de formes nouvelles ; des sens enfin, par un dérèglement que l'adjectif « raisonné » désigne comme une méthode et non comme une ivresse. Banville n'est plus le maître que l'on supplie, mais un nom parmi d'autres dans une généalogie que domine Baudelaire.
 
-## 4. 10 juin 1871, à Demeny — « brûlez »
+## Le 10 juin 1871, à Demeny : « brûlez »
 
 > « brûlez tous les vers que je fus assez sot pour vous donner lors de mon séjour à Douai »
 
-**À retenir** : ce sont **nos 22 poèmes** qui sont visés. Demeny ne brûle rien, heureusement. **Argument** : l'émancipation n'est pas un état mais une **dynamique** — Rimbaud s'émancipe jusque de ses propres poèmes.
+Ce sont précisément les vingt-deux poèmes étudiés qui sont visés. Demeny ne brûla rien, et la postérité lui en sait gré. L'argument qu'on en tire est décisif : l'émancipation n'est pas un état mais une dynamique, puisque Rimbaud s'émancipe jusque de ses propres poèmes.
 
-## 5. Été 1871, de nouveau à Banville — la parodie
+## Le 15 août 1871, de nouveau à Banville : la parodie
 
-Un an après la supplique, Rimbaud renvoie à Banville un poème, *Ce qu'on dit au poète à propos de fleurs*, signé « Alcide Bava » : il s'y moque des fleurs de la poésie parnassienne. La lettre rappelle l'envoi de *Credo in unam* et lance : « Ai-je progressé ? »
+Un an après la supplique, Rimbaud adresse à Banville *Ce qu'on dit au poète à propos de fleurs*, signé « Alcide Bava » : il y tourne en dérision les fleurs convenues de la poésie parnassienne. La lettre rappelle l'envoi de *Credo in unam* et pose une question faussement candide : « Ai-je progressé ? »
 
-**À retenir** : de « cher maître » à la parodie, en un an. C'est la mesure exacte du chemin parcouru.
+Du « cher maître » à la parodie, il n'aura fallu qu'une année : c'est la mesure exacte du chemin parcouru.
 
 ---
 
-## Amorces prêtes à l'emploi
+## Quatre amorces
 
-Choisis-en une et adapte-la au sujet. Une amorce = deux ou trois phrases, puis tu enchaînes sur l'œuvre.
+Une amorce tient en deux ou trois phrases, avant d'en venir à l'œuvre ; on choisira celle qui convient au sujet et on l'ajustera à son libellé.
 
-1. **Sujet sur l'émancipation ou l'héritage** : « En mai 1870, un lycéen de Charleville jure au poète Théodore de Banville "d'adorer toujours les deux déesses, Muse et Liberté". Quelques mois plus tard, les vingt-deux poèmes du *Cahier de Douai* montrent que ces deux déesses ne s'entendent pas toujours. »
-2. **Sujet sur l'adolescence ou la révolte** : « "J'ai presque dix-sept ans", écrit Rimbaud à Banville : il en a quinze et demi. Ce petit mensonge dit l'impatience de grandir qui traverse tout le *Cahier de Douai*. »
-3. **Sujet sur l'ambition, la reconnaissance, le statut de poète** : « Avant d'être le poète de la rupture, Rimbaud fut un candidat : au printemps 1870, il supplie Banville de faire à son *Credo in unam* "une petite place entre les Parnassiens". »
-4. **Ouverture de conclusion** : « Sept mois après Douai, Rimbaud demandera à Demeny de brûler ces poèmes et proclamera que "JE est un autre" : l'émancipation du *Cahier* n'était qu'un premier pas. »
+**Pour un sujet sur l'émancipation ou sur l'héritage.** « En mai 1870, un lycéen de Charleville jure au poète Théodore de Banville "d'adorer toujours les deux déesses, Muse et Liberté". Quelques mois plus tard, les vingt-deux poèmes du *Cahier de Douai* révèlent que ces deux déesses ne s'accordent pas toujours. »
 
-## Pièges
+**Pour un sujet sur l'adolescence ou la révolte.** « "J'ai presque dix-sept ans", écrit Rimbaud à Banville ; il en a quinze et demi. Ce mensonge véniel trahit l'impatience de grandir qui traverse tout le *Cahier de Douai*. »
 
-| Erreur | Version juste |
-|---|---|
-| « Dans la lettre du voyant, il demande de brûler ses poèmes » | La demande de brûler date du **10 juin 1871**, après les lettres du voyant |
-| « Le *Cahier de Douai* applique la théorie du voyant » | La théorie est **postérieure** de sept mois |
-| Confondre les deux lettres du voyant | **13 mai** à Izambard, courte ; **15 mai** à Demeny, longue et théorique (le « raisonné dérèglement de tous les sens »). « JE est un autre » figure dans les deux |
-| « Rimbaud a seize ans dans la lettre à Banville » | Il a **quinze ans et demi** et prétend en avoir presque dix-sept |
+**Pour un sujet sur l'ambition, la reconnaissance ou le statut du poète.** « Avant d'être le poète de la rupture, Rimbaud fut un candidat : au printemps 1870, il supplie Banville d'accorder à son *Credo in unam* "une petite place entre les Parnassiens". »
+
+**Pour l'ouverture de la conclusion.** « Sept mois après Douai, Rimbaud demandera à Demeny de brûler ces poèmes et proclamera que "JE est un autre" : l'émancipation du *Cahier* n'était qu'un premier pas. »
+
+## Les confusions à éviter
+
+On n'écrira pas que Rimbaud demande, dans la lettre du voyant, que l'on brûle ses poèmes : cette demande date du 10 juin 1871, près d'un mois après les lettres du voyant.
+
+On n'écrira pas davantage que le *Cahier de Douai* applique la théorie du voyant, qui lui est postérieure de sept mois.
+
+On distinguera les deux lettres du voyant : celle du 13 mai, adressée à Izambard, est brève ; celle du 15 mai, adressée à Demeny, est longue et théorique, et c'est elle qui contient le « raisonné dérèglement de tous les sens ». La formule « JE est un autre » figure dans l'une et dans l'autre.
+
+On se souviendra enfin que, dans la lettre à Banville, Rimbaud n'a pas seize ans, mais quinze et demi, et qu'il prétend en avoir presque dix-sept.

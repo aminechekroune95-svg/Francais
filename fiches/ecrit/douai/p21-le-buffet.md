@@ -1,37 +1,58 @@
 # POÈME 21 — LE BUFFET
 *Seconde liasse · sonnet d'alexandrins · octobre 1870*
 
-## En une phrase
-Un vieux meuble de chêne, plein de linges, de dentelles et de mèches de cheveux, devient le dépositaire d'une mémoire familiale qu'il voudrait raconter.
+## L'argument
 
-## À savoir
-C'est le poème le plus calme et le plus intime du recueil. Il détonne au milieu des sonnets de guerre et d'auberge — et c'est précisément pour cela qu'il est utile.
-Le sujet — **un objet du quotidien élevé au rang de sujet poétique** — annonce une veine qui traversera tout le XXe siècle, jusqu'à Ponge.
+Un vieux meuble de chêne, plein de linges, de dentelles et de mèches de cheveux, devient le dépositaire d'une mémoire familiale qu'il brûlerait de raconter.
 
-## Le mouvement
-**Quatrain 1** — le portrait du meuble : chêne sombre, très vieux, « cet air si bon des vieilles gens » ; ouvert, il verse des parfums.
-**Quatrain 2** — l'inventaire : un fouillis de vieux linges jaunes, de chiffons de femmes et d'enfants, de dentelles flétries, de fichus de grand-mère.
-**Tercet 1** — ce qu'on y trouverait : médaillons, mèches de cheveux blancs ou blonds, portraits, fleurs sèches.
-**Tercet 2** — l'apostrophe : « Ô buffet du vieux temps », tu sais des histoires, tu voudrais les conter, et tu bruis quand on ouvre tes portes noires.
+## Genèse et contexte
 
-## Procédés à citer
-- **La personnification progressive** : le buffet « a pris cet air si bon des vieilles gens », puis il « verse », puis il « sait », « voudrait conter », et enfin « bruit ». Le meuble devient un vieillard, puis un conteur.
-- **L'apostrophe finale** « Ô buffet du vieux temps » : le registre de l'invocation lyrique, normalement réservé aux dieux ou aux êtres aimés, est appliqué à un meuble.
-- **L'accumulation et l'inventaire** : le poème procède par listes. Le désordre du contenu (« un fouillis de vieilles vieilleries ») contraste avec l'ordre du sonnet.
-- **La redondance expressive** « vieilles vieilleries » : le pléonasme est volontaire, il épaissit le temps.
-- **Les synesthésies** : odeurs (parfums, linges odorants), couleurs (jaune, blanc, blond, noir), sons (« tu bruis »). Le meuble est perçu par tous les sens.
-- **Le conditionnel** « on trouverait » : le poème n'ouvre pas vraiment le buffet, il imagine ce qu'il contient. Le mystère est préservé.
-- **La métonymie du souvenir** : une mèche de cheveux, un portrait, une fleur sèche valent pour des vies entières.
+C'est le poème le plus calme et le plus intime du recueil. Il détonne parmi les sonnets de guerre et d'auberge, et c'est précisément ce qui le rend précieux.
 
-## Citations
+Son sujet, un objet du quotidien élevé à la dignité poétique, annonce une veine qui traversera tout le XXᵉ siècle, jusqu'à Francis Ponge.
+
+## Le mouvement du poème
+
+Le premier quatrain fait le portrait du meuble : un chêne sombre, très vieux, qui a pris « cet air si bon des vieilles gens » ; ouvert, il verse dans son ombre des parfums engageants, « comme un flot de vin vieux ».
+
+Le second dresse l'inventaire : un fouillis de vieilles vieilleries, de linges odorants et jaunes, de chiffons de femmes et d'enfants, de dentelles flétries, de fichus de grand-mère.
+
+Le premier tercet imagine ce que l'on y trouverait : des médaillons, des mèches de cheveux blancs ou blonds, des portraits, des fleurs sèches.
+
+Le second s'adresse au meuble : « Ô buffet du vieux temps », tu sais bien des histoires, tu voudrais les conter, et tu bruis lorsque s'ouvrent tes grandes portes noires.
+
+## Les procédés remarquables
+
+**La personnification progressive.** Le buffet « a pris cet air si bon des vieilles gens », puis il « verse », il « sait », il « voudrait conter », et enfin il « bruit » : le meuble devient un vieillard, puis un conteur.
+
+**L'apostrophe finale.** « Ô buffet du vieux temps » : le registre de l'invocation lyrique, d'ordinaire réservé aux dieux ou aux êtres aimés, s'applique à un meuble.
+
+**L'accumulation et l'inventaire.** Le poème procède par énumérations ; le désordre du contenu contraste avec l'ordre du sonnet.
+
+**La redondance expressive.** « Vieilles vieilleries » : le pléonasme est voulu, il épaissit le temps. « Conter tes contes » relève du même jeu étymologique.
+
+**Les correspondances sensorielles.** Les odeurs des parfums et des linges, les couleurs — jaune, blanc, blond, noir —, le son du meuble qui « bruit » : l'objet est perçu par tous les sens.
+
+**Le conditionnel.** « On trouverait » : le poème n'ouvre pas vraiment le buffet, il imagine ce qu'il renferme, et le mystère est préservé.
+
+**La métonymie du souvenir.** Une mèche de cheveux, un portrait, une fleur sèche valent pour des vies entières.
+
+## Vers à retenir
+
 > « C'est un large buffet sculpté ; le chêne sombre, / Très vieux, a pris cet air si bon des vieilles gens »
+
 > « — Ô buffet du vieux temps, tu sais bien des histoires, / Et tu voudrais conter tes contes »
 
-## Ce que ce poème prouve en dissertation
-- **L'émancipation des sujets poétiques.** Un meuble de famille n'a aucune dignité littéraire en 1870. Lui consacrer un sonnet est un geste aussi subversif, dans son ordre, que l'ulcère de *Vénus Anadyomène* — simplement, il est doux au lieu d'être violent.
-- **Le contrepoint affectif indispensable.** Si tu ne cites que les poèmes de révolte, tu construis un Rimbaud caricatural. *Le Buffet* et *Les Effarés* prouvent la tendresse.
-- **La poésie comme mémoire.** Le poème sauve ce que le meuble ne peut pas dire. C'est une définition possible de la création : donner une voix à ce qui n'en a pas.
-- **Lien avec le parcours** : s'émanciper, ce n'est pas seulement rompre ; c'est aussi **recueillir**. Nuance précieuse pour une troisième partie.
+## Portée pour la dissertation
 
-## Rapprochements
-Germain Nouveau, *Le Peigne* (l'objet quotidien comme sujet) ; Ponge, *La Rage de l'expression* et *Le Parti pris des choses* ; Baudelaire, « Je suis comme le roi d'un pays pluvieux » et le motif du meuble plein de souvenirs ; *Au Cabaret-Vert* (l'attention aux choses simples).
+**L'émancipation des sujets poétiques.** Un meuble de famille ne possède en 1870 aucune dignité littéraire. Lui consacrer un sonnet est un geste aussi subversif, dans son ordre, que l'ulcère de *Vénus Anadyomène* : il est seulement doux au lieu d'être violent.
+
+**Le contrepoint affectif.** Ne citer que les poèmes de révolte, c'est construire un Rimbaud caricatural ; *Le Buffet* et *Les Effarés* attestent sa tendresse.
+
+**La poésie comme mémoire.** Le poème sauve ce que le meuble ne peut dire. On tient là une définition possible de la création : donner une voix à ce qui n'en a pas.
+
+**Le lien avec le parcours.** S'émanciper, ce n'est pas seulement rompre, c'est aussi recueillir. La nuance est précieuse pour une troisième partie.
+
+## Échos et rapprochements
+
+*Le Peigne* de Germain Nouveau, vu en classe, fait lui aussi d'un objet du quotidien un sujet poétique ; Ponge, avec *Le Parti pris des choses* et *La Rage de l'expression*, portera cette veine à son accomplissement. Baudelaire, dans le *Spleen* qui commence par « J'ai plus de souvenirs que si j'avais mille ans », compare son cerveau à un gros meuble à tiroirs où s'entassent des vers, des billets doux et jusqu'à des mèches de cheveux. *Au Cabaret-Vert* partage la même attention aux choses simples.

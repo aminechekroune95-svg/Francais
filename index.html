@@ -301,7 +301,7 @@ body:not(.playing) #toast{bottom:calc(24px + var(--safe-b))}
 </div>
 
 <script>
-const BUILD={"v": "c19176d75e", "shell": "bacfr-shell-c19176d75e", "files": ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json", "./data/oral/p2-presentation-douai.json"]};
+const BUILD={"v": "db1275b043", "shell": "bacfr-shell-db1275b043", "files": ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./data/catalogue.json", "./data/ecrit/douai.json", "./data/oral/ma-boheme.json", "./data/oral/cabaret-vert.json", "./data/oral/dormeur-du-val.json", "./data/oral/une-charogne.json", "./data/oral/p2-presentation-douai.json"]};
 const $=s=>document.querySelector(s);
 const home=$('#home'), view=$('#view'), foot=$('#foot'), au=$('#au');
 const store={
@@ -430,7 +430,7 @@ async function renderFiche(wid,id){
   view.innerHTML=(f.tag?'<div class="kicker">'+f.tag+'</div>':'')
     +'<h1>'+f.title+'</h1>'+(f.sub?'<p class="hint">'+f.sub+'</p>':'')
     +'<p><button class="btn listen" data-play="'+key+'">'+ICO_PLAY+' Écouter cette fiche · '+fmt(TRK[key]?TRK[key].dur:f.dur)+'</button> <button class="btn ghost" data-qadd="'+key+'">＋ File d\'attente</button></p>'
-    +(ll?'<a class="xlink" href="#/oral/'+ll+'"><span>🎙</span><span>Ce poème est aussi une de tes <b>lectures linéaires</b> : texte annoté pour la diction, explication et audio →</span></a>':'')
+    +(ll?'<a class="xlink" href="#/oral/'+ll+'"><span>🎙</span><span>Ce poème fait aussi l’objet d’une <b>lecture linéaire</b> : texte annoté pour la diction, explication et audio →</span></a>':'')
     +f.body
     +'<div class="nav">'+(prev?'<a class="btn" href="#/ecrit/'+wid+'/'+prev.id+'">← '+prev.title+'</a>':'')
     +(next?'<a class="btn pri" href="#/ecrit/'+wid+'/'+next.id+'">'+next.title+' →</a>':'')+'</div>';

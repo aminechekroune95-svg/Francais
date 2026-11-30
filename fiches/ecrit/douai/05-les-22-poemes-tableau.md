@@ -1,60 +1,56 @@
-# FICHE 6 — LES 22 POÈMES : tableau de synthèse et cycles
+# FICHE 6 — LES VINGT-DEUX POÈMES : tableau d'ensemble et veines du recueil
+*Le corpus en un regard : forme, date et portée de chaque poème.*
 
-## Le tableau complet
+## Première liasse : quinze poèmes, remis le 26 septembre 1870
 
-### Première liasse — 15 poèmes, remis le 26 septembre 1870
-
-| # | Titre | Forme | Date | Ce qu'il sert à prouver |
+| N° | Poème | Forme | Date | Ce qu'il permet d'établir |
 |---|---|---|---|---|
-| 1 | **Première soirée** | 8 quatrains d'octosyllabes | avant-guerre (publié en août 1870 sous le titre *Trois baisers*) | éveil du désir, ironie sur le lyrisme amoureux |
-| 2 | **Sensation** | 2 quatrains d'alexandrins | mars ou avril 1870 | programme du recueil : marcher, sentir, être libre |
-| 3 | **Le Forgeron** | 178 alexandrins à rimes suivies | 1870 | poème politique long, héritage de Hugo, parole du peuple |
-| 4 | **Soleil et Chair** | alexandrins, 4 parties | avril 1870 (*Credo in unam*) | ambition parnassienne, paganisme contre christianisme |
-| 5 | **Ophélie** | 3 parties, quatrains d'alexandrins | mai 1870 | le plus parnassien du recueil : beauté, mythe, mort |
-| 6 | **Bal des pendus** | hétérométrique (alexandrins + octosyllabes) | 1870 | danse macabre, héritage de Villon, grotesque |
-| 7 | **Le Châtiment de Tartufe** | sonnet d'alexandrins | septembre 1870 | satire anticléricale, mélange des registres |
-| 8 | **Vénus Anadyomène** | sonnet d'alexandrins | juillet 1870 | **contre-blason** : la subversion esthétique la plus frontale |
-| 9 | **Les Reparties de Nina** | quatrains hétérométriques (octosyllabes + tétrasyllabes) | août 1870 | lyrisme pastoral saboté par une chute prosaïque |
-| 10 | **À la Musique** | 9 quatrains d'alexandrins | juin 1870 | satire sociale de la bourgeoisie, posture du poète en marge |
-| 11 | **Les Effarés** | 12 tercets hétérométriques | septembre 1870 | compassion sociale ; **le seul poème que Rimbaud voudra garder** |
-| 12 | **Roman** | 8 quatrains d'alexandrins | 1870 | autodérision adolescente, « On n'est pas sérieux… » |
-| 13 | **Morts de Quatre-vingt-douze…** | sonnet d'alexandrins, une seule phrase | daté « Mazas, 3 septembre 1870 » | poème politique : l'héritage républicain contre les bonapartistes |
-| 14 | **Le Mal** | sonnet d'alexandrins, une seule phrase | août 1870 | anti-guerre + anticléricalisme ; « le Roi qui raille » |
-| 15 | **Rages de Césars** | sonnet d'alexandrins | fin septembre 1870 | Napoléon III déchu après Sedan, « L'Homme pâle » |
+| 1 | *Première soirée* | huit quatrains d'octosyllabes | avant la guerre ; publié en août 1870 sous le titre *Trois baisers* | l'éveil du désir et l'ironie sur le lyrisme amoureux |
+| 2 | *Sensation* | deux quatrains d'alexandrins | mars ou avril 1870 | le programme du recueil : marcher, sentir, être libre |
+| 3 | *Le Forgeron* | cent soixante-dix-huit alexandrins à rimes suivies | 1870 | le grand poème politique, héritier de Hugo, où le peuple prend la parole |
+| 4 | *Soleil et Chair* | alexandrins, en quatre parties | avril 1870, d'abord intitulé *Credo in unam* | l'ambition parnassienne, le paganisme contre le christianisme |
+| 5 | *Ophélie* | trois parties en quatrains d'alexandrins | mai 1870 | le plus parnassien des poèmes : beauté, mythe et mort |
+| 6 | *Bal des pendus* | strophes hétérométriques | 1870, date incertaine | la danse macabre, l'héritage de Villon, le grotesque |
+| 7 | *Le Châtiment de Tartufe* | sonnet d'alexandrins | septembre 1870 | la satire anticléricale et le mélange des registres |
+| 8 | *Vénus Anadyomène* | sonnet d'alexandrins | juillet 1870 | le contre-blason, subversion esthétique la plus frontale |
+| 9 | *Les Reparties de Nina* | quatrains hétérométriques | août 1870 | un lyrisme pastoral ruiné par une chute prosaïque |
+| 10 | *À la musique* | neuf quatrains d'alexandrins | juin 1870 | la satire de la bourgeoisie, le poète en marge |
+| 11 | *Les Effarés* | douze tercets hétérométriques | septembre 1870 | la compassion sociale ; l'un des rares poèmes auxquels Rimbaud tiendra encore en 1871 |
+| 12 | *Roman* | huit quatrains d'alexandrins | 1870 | l'autodérision adolescente : « On n'est pas sérieux… » |
+| 13 | *Morts de Quatre-vingt-douze…* | sonnet d'alexandrins en une seule phrase | daté « Mazas, 3 septembre 1870 » | l'héritage républicain opposé aux bonapartistes |
+| 14 | *Le Mal* | sonnet d'alexandrins en une seule phrase | été 1870 | la guerre et l'Église renvoyées dos à dos, « près du Roi qui les raille » |
+| 15 | *Rages de Césars* | sonnet d'alexandrins | fin septembre 1870 | Napoléon III déchu après Sedan, « l'Homme pâle » |
 
-### Seconde liasse — 7 sonnets, mi-octobre 1870
+## Seconde liasse : sept sonnets, vers la mi-octobre 1870
 
-| # | Titre | Forme | Date | Ce qu'il sert à prouver |
+| N° | Poème | Forme | Date | Ce qu'il permet d'établir |
 |---|---|---|---|---|
-| 16 | **Rêvé pour l'hiver** | sonnet irrégulier (alexandrins + hexasyllabes) | « En wagon, le 7 octobre 1870 » | rêverie amoureuse, mouvement, irrégularité métrique assumée |
-| 17 | **Le Dormeur du val** | sonnet d'alexandrins | octobre 1870 | chef-d'œuvre anti-guerre, construction en zoom, chute |
-| 18 | **Au Cabaret-Vert** | sonnet d'alexandrins | octobre 1870 | bonheur prosaïque, trivialité poétisée |
-| 19 | **La Maline** | sonnet d'alexandrins | octobre 1870 | scène d'auberge, sensualité familière |
-| 20 | **L'Éclatante Victoire de Sarrebrück** | sonnet d'alexandrins | octobre 1870 | parodie d'une image de propagande |
-| 21 | **Le Buffet** | sonnet d'alexandrins | octobre 1870 | objet humble élevé au rang de sujet poétique, mélancolie |
-| 22 | **Ma Bohème (Fantaisie)** | sonnet d'alexandrins | octobre 1870 | manifeste du poète vagabond ; clôture le recueil |
+| 16 | *Rêvé pour l'hiver* | sonnet irrégulier, alexandrins, octosyllabes et hexasyllabes | « En wagon, le 7 octobre 1870 » | la rêverie amoureuse, le mouvement, l'irrégularité assumée |
+| 17 | *Le Dormeur du val* | sonnet d'alexandrins | octobre 1870 | le chef-d'œuvre contre la guerre : resserrement du regard et chute |
+| 18 | *Au Cabaret-Vert* | sonnet d'alexandrins | octobre 1870 | le bonheur prosaïque, la trivialité devenue poésie |
+| 19 | *La Maline* | sonnet d'alexandrins | octobre 1870 | la scène d'auberge, une sensualité familière |
+| 20 | *L'Éclatante Victoire de Sarrebrück* | sonnet d'alexandrins | octobre 1870 | la parodie d'une image de propagande |
+| 21 | *Le Buffet* | sonnet d'alexandrins | octobre 1870 | l'objet humble élevé au rang de sujet poétique |
+| 22 | *Ma Bohème (Fantaisie)* | sonnet d'alexandrins | octobre 1870 | le manifeste du poète vagabond, qui clôt le recueil |
 
-## Les cinq cycles thématiques
+## Les cinq veines du recueil
 
-Comme l'ordre est une reconstruction éditoriale, parle de **cycles** ou de **veines**, pas de « parties » voulues par l'auteur.
+Puisque l'ordre est une reconstruction éditoriale, mieux vaut parler de veines ou de cycles que de parties voulues par l'auteur.
 
-**1. L'éveil amoureux et sensuel** — *Première soirée*, *Sensation*, *Les Reparties de Nina*, *Roman*, *La Maline*, *Rêvé pour l'hiver*
-→ L'adolescence, le désir, l'autodérision.
+**L'éveil amoureux et sensuel** traverse *Première soirée*, *Sensation*, *Les Reparties de Nina*, *Roman*, *La Maline* et *Rêvé pour l'hiver* : l'adolescence, le désir, l'autodérision.
 
-**2. L'héritage mythologique et parnassien** — *Soleil et Chair*, *Ophélie*, *Vénus Anadyomène*
-→ Rimbaud imite ses maîtres, puis les retourne (*Vénus* est l'anti-*Ophélie*).
+**L'héritage mythologique et parnassien** s'affirme dans *Soleil et Chair* et *Ophélie*, puis se renverse dans *Vénus Anadyomène* : Rimbaud imite ses maîtres avant de les retourner, et Vénus devient l'anti-Ophélie.
 
-**3. La satire sociale et religieuse** — *À la Musique*, *Le Châtiment de Tartufe*, *Les Effarés*
-→ Contre la bourgeoisie, contre les dévots, avec les pauvres.
+**La satire sociale et religieuse** anime *À la musique* et *Le Châtiment de Tartufe*, tandis que *Les Effarés* lui donne son versant compatissant.
 
-**4. La guerre et la politique** — *Le Forgeron*, *Morts de Quatre-vingt-douze*, *Le Mal*, *Rages de Césars*, *L'Éclatante Victoire de Sarrebrück*, *Le Dormeur du val*
-→ L'actualité brûlante de 1870 et la mémoire de 1792.
+**La guerre et la politique** réunissent *Le Forgeron*, *Morts de Quatre-vingt-douze*, *Le Mal*, *Rages de Césars*, *L'Éclatante Victoire de Sarrebrück* et *Le Dormeur du val* : l'actualité brûlante de 1870 et la mémoire de 1792.
 
-**5. L'errance et la création** — *Au Cabaret-Vert*, *Le Buffet*, *Ma Bohème*
-→ La marche, la halte, la transformation du quotidien en poème.
+**L'errance et la création** s'accomplissent dans *Au Cabaret-Vert*, *Le Buffet* et *Ma Bohème* : la marche, la halte, la transfiguration du quotidien en poème.
 
-## Ce que le tableau te permet de dire
+## Ce que révèle le tableau
 
-- **La variété est un argument en soi.** Du distique de *Sensation* aux 178 vers du *Forgeron*, du sonnet régulier à l'hétérométrie, du mythe antique au jambon d'une auberge belge : cette hétérogénéité prouve qu'il s'agit d'un **laboratoire**, pas d'un recueil composé.
-- **Onze sonnets sur vingt-deux.** Exactement la moitié. La forme la plus codifiée de la tradition est aussi celle qu'il pratique le plus — et qu'il détourne le plus.
-- **La seconde liasse est entièrement composée de sonnets d'octobre**, écrits pendant ou après la fugue belge. C'est le bloc le plus homogène et le plus personnel du corpus.
+La diversité constitue un argument à part entière. Des huit vers de *Sensation* aux cent soixante-dix-huit du *Forgeron*, du sonnet régulier à l'hétérométrie, du mythe antique au jambon d'une auberge belge, cette hétérogénéité désigne un laboratoire plutôt qu'un recueil composé.
+
+Douze poèmes sur vingt-deux sont des sonnets : plus de la moitié. La forme la plus codifiée de la tradition est aussi celle que Rimbaud pratique le plus, et celle qu'il détourne le plus.
+
+La seconde liasse, enfin, se compose tout entière de sonnets d'octobre, écrits pendant ou après la fugue belge : c'est le bloc le plus homogène et le plus personnel du corpus.

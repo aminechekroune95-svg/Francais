@@ -1,62 +1,50 @@
-# FICHE 1 — MÉTHODE : la dissertation sur les *Cahiers de Douai*
+# FICHE 1 — MÉTHODE : l'art de la dissertation sur le *Cahier de Douai*
+*Ce que l'épreuve exige, la forme qu'elle impose, et les qualités qui distinguent une copie remarquable.*
 
-## Ce que l'épreuve demande exactement
+## La nature de l'épreuve
 
-À l'écrit de l'EAF (4 heures), tu choisis entre le commentaire et la dissertation. Si tu prends la dissertation, on te propose **trois sujets, un par œuvre au programme de ton objet d'étude** ; tu en traites **un seul**. Le sujet porte toujours sur **l'œuvre intégrale ET son parcours associé** — ici *Cahier de Douai* + « Émancipations créatrices ».
+L'épreuve écrite de l'examen anticipé dure quatre heures. Le candidat y choisit entre le commentaire et la dissertation ; s'il opte pour la seconde, trois sujets lui sont proposés, un par œuvre inscrite au programme de l'objet d'étude, et il n'en traite qu'un seul. Le sujet porte toujours sur l'œuvre intégrale **et** sur le parcours qui l'accompagne : ici, le *Cahier de Douai* et les « Émancipations créatrices ».
 
-Conséquence directe : un devoir qui parle de Rimbaud sans jamais mobiliser le mot « émancipation » est hors sujet, même s'il est brillant.
+Il en découle une exigence que l'on ne saurait négliger : un devoir qui parlerait de Rimbaud sans jamais interroger la notion d'émancipation, si brillant fût-il, resterait en marge du sujet.
 
-## La structure obligatoire
+## L'architecture du devoir
 
-**Introduction** (un seul paragraphe, 15-20 lignes) :
-1. *Amorce* — une phrase qui situe. Ni « De tout temps, les hommes… », ni une biographie. Le mieux : une idée sur la poésie ou sur l'année 1870.
-2. *Présentation de l'œuvre* — titre, auteur, date, nature du corpus (22 poèmes, 1870, confiés à Demeny).
-3. *Citation du sujet* entre guillemets, intégralement.
-4. *Analyse des termes du sujet* — 2 à 4 phrases. **C'est ici que se gagne la note.** Tu définis chaque mot important et tu montres qu'il est problématique.
-5. *Problématique* — une question qui reformule la tension du sujet.
-6. *Annonce du plan* — deux ou trois phrases, sans « Dans une première partie nous verrons ».
+**L'introduction**, d'un seul tenant, compte une quinzaine de lignes et s'ordonne en six temps.
+1. L'amorce, qui situe la réflexion. On proscrit les généralités creuses du type « De tout temps… » ; une idée sur la poésie, ou sur l'année 1870, ouvre plus dignement le propos.
+2. La présentation de l'œuvre : titre, auteur, date, nature du corpus — vingt-deux poèmes composés en 1870 et confiés à Paul Demeny.
+3. La citation intégrale du sujet, entre guillemets.
+4. L'analyse de ses termes, en quelques phrases. C'est là que se joue l'essentiel : chaque mot important est défini, et l'on montre en quoi il fait problème.
+5. La problématique, qui reformule sous forme de question la tension que recèle le sujet.
+6. L'annonce du plan, en deux ou trois phrases, sans la lourdeur d'un « dans une première partie, nous verrons ».
 
-**Développement** : 2 ou 3 parties, chacune de 2 ou 3 sous-parties.
-Une sous-partie = **un argument + un exemple précis et cité + une analyse du procédé**. Jamais un exemple sans analyse, jamais une analyse sans exemple.
-Chaque partie se termine par une **transition** (bilan + ouverture vers la suivante).
+**Le développement** comprend deux ou trois parties, chacune divisée en deux ou trois sous-parties. Chaque sous-partie unit un argument, un exemple précis et cité, et l'analyse du procédé qui le porte : jamais d'exemple sans analyse, jamais d'analyse sans exemple. Chaque partie s'achève par une transition, qui dresse le bilan du chemin parcouru et ouvre sur la suite.
 
-**Conclusion** : bilan de la démonstration (pas un résumé du plan), réponse nette à la problématique, puis **ouverture** — vers un autre poème de Rimbaud (*Le Bateau ivre*, les lettres du voyant), vers une autre œuvre, ou vers une question nouvelle.
+**La conclusion** n'est pas un résumé du plan, mais le bilan d'une démonstration : elle répond nettement à la problématique, puis s'ouvre sur un autre poème de Rimbaud, sur une autre œuvre ou sur une question nouvelle.
 
-## Les trois types de plan et quand les utiliser
+## Trois types de plan, selon la formulation du sujet
 
-| Formulation du sujet | Plan |
-|---|---|
-| « Dans quelle mesure… ? », « Peut-on dire que… ? », « Diriez-vous que… ? » | **Dialectique** : oui / mais / dépassement |
-| « Comment… ? », « De quelle manière… ? », « En quoi… ? » | **Analytique** : les différents aspects, du plus évident au plus subtil |
-| « Quels sont les enjeux de… ? », sujet-citation large | **Thématique** : trois angles complémentaires |
+Lorsque le sujet demande « Dans quelle mesure… ? », « Peut-on dire que… ? » ou « Diriez-vous que… ? », il appelle un plan **dialectique** : la thèse, ses limites, puis leur dépassement. Lorsqu'il demande « Comment… ? » ou « En quoi… ? », il appelle un plan **analytique**, qui déploie les aspects de la question du plus manifeste au plus subtil. Lorsqu'il s'agit d'un sujet-citation de large portée, un plan **thématique** en trois angles complémentaires convient.
 
-Pour les *Cahiers de Douai*, la **troisième partie d'un plan dialectique** est presque toujours la même idée, et c'est elle qui fait basculer la note : *l'émancipation n'est pas un état acquis mais un processus en cours ; Rimbaud s'affranchit avec les outils mêmes de ce dont il s'affranchit.*
+Pour le *Cahier de Douai*, la troisième partie d'un plan dialectique s'oriente presque toujours vers la même idée, et c'est elle qui élève la copie : l'émancipation n'y est pas un état acquis mais un mouvement en train de se faire, et Rimbaud s'affranchit au moyen des instruments mêmes dont il s'affranchit.
 
-## Les six erreurs qui plafonnent une copie
+## Les écueils qui bornent une copie
 
-1. **Paraphraser** : raconter le poème au lieu de l'analyser. Le correcteur veut savoir *comment* le texte produit un effet, pas *ce qu'il raconte*.
-2. **Réciter le cours** : plaquer la biographie ou le contexte sans les relier au sujet.
-3. **Citer de mémoire approximative** : une citation fausse coûte plus cher qu'une citation absente. N'écris que ce dont tu es sûr.
-4. **Toujours les mêmes trois poèmes** : si tu ne cites que *Le Dormeur du val*, *Ma Bohème* et *Sensation*, le correcteur voit que tu n'as pas lu le recueil. Vise **au moins 8 poèmes différents** dans le devoir, dont deux ou trois longs (*Le Forgeron*, *Soleil et Chair*, *Les Reparties de Nina*).
-5. **Ne parler que des thèmes** : la poésie est une forme. Mobilise le mètre, la rime, l'enjambement, le rejet, l'hétérométrie. Un devoir qui ne parle jamais de versification ne dépasse pas 12.
-6. **Oublier le parcours** : le mot « émancipation » et ses dérivés doivent structurer le devoir, pas apparaître une fois dans l'introduction.
+- **La paraphrase**, qui raconte le poème au lieu d'en analyser les effets : le correcteur veut savoir comment le texte agit, non ce qu'il dit.
+- **La récitation du cours**, qui plaque la biographie ou le contexte sans les rattacher au sujet.
+- **La citation approximative** : une citation fautive coûte davantage qu'une citation absente. On n'écrit entre guillemets que ce dont on est certain.
+- **L'étroitesse du corpus** : celui qui ne cite que *Le Dormeur du val*, *Ma Bohème* et *Sensation* trahit une lecture partielle. Il convient de convoquer au moins huit poèmes, dont deux ou trois des plus longs, comme *Le Forgeron*, *Soleil et Chair* ou *Les Reparties de Nina*.
+- **L'oubli de la forme** : la poésie est d'abord un travail du vers. Le mètre, la rime, l'enjambement, le rejet et l'hétérométrie doivent nourrir l'analyse.
+- **L'oubli du parcours** : la notion d'émancipation doit structurer le devoir entier, et non paraître une seule fois dans l'introduction.
 
-## Ce qui rapporte vraiment des points
+## Ce qui distingue une copie
 
-- **Relier un poème précis à un fait daté.** Exemple : *L'Éclatante Victoire de Sarrebrück* renvoie à l'escarmouche du 2 août 1870, et Rimbaud l'écrit en octobre, quand l'Empire est déjà tombé — la caricature vise donc un régime mort. Une seule analyse de ce type vaut mieux que dix généralités sur « la révolte de Rimbaud ».
-- **Citer un procédé avec son nom exact** : rejet, enjambement, hétérométrie, contre-blason, prosopopée, diérèse, anastrophe, oxymore.
-- **Signaler une incertitude** quand elle est pertinente : le titre est éditorial, l'ordre des poèmes est une reconstruction. Mentionné une fois, en une phrase, c'est un marqueur de maturité critique.
-- **Les transitions**. Elles coûtent trois lignes et montrent que le devoir progresse.
+- **Rattacher un poème précis à un fait daté.** *L'Éclatante Victoire de Sarrebrück* évoque l'escarmouche du 2 août 1870, mais Rimbaud l'écrit en octobre, lorsque l'Empire est déjà tombé : la caricature vise donc un régime défunt. Une seule analyse de cette nature vaut mieux que dix généralités sur la révolte du poète.
+- **Nommer exactement les procédés** : rejet, enjambement, hétérométrie, contre-blason, prosopopée, diérèse, anastrophe, oxymore.
+- **Signaler une incertitude** lorsqu'elle importe : le titre du recueil est éditorial, l'ordre des poèmes est une reconstruction. Mentionnée une fois, avec mesure, elle témoigne d'une véritable maturité critique.
+- **Soigner les transitions**, qui coûtent trois lignes et attestent que la pensée progresse.
 
-## Gestion des 4 heures
+## L'économie des quatre heures
 
-| Temps | Tâche |
-|---|---|
-| 0-10 min | Lire les trois sujets, choisir, souligner les mots du sujet |
-| 10-45 min | Brouillon : analyse des termes, problématique, plan détaillé avec les exemples **déjà choisis et notés** |
-| 45-60 min | Rédiger l'introduction au brouillon, intégralement |
-| 60-3h20 | Rédiger le développement directement au propre |
-| 3h20-3h40 | Rédiger la conclusion |
-| 3h40-4h | Relecture : orthographe, guillemets, majuscules aux titres, accords |
+Les dix premières minutes sont consacrées à la lecture des trois sujets, au choix et au relevé des termes décisifs. Jusqu'à la quarante-cinquième minute, on élabore au brouillon l'analyse du sujet, la problématique et un plan détaillé dont les exemples sont déjà choisis. Le quart d'heure suivant voit naître l'introduction, rédigée intégralement au brouillon. Le développement s'écrit ensuite directement au propre, jusqu'à trois heures vingt environ ; viennent alors la conclusion, puis, dans les vingt dernières minutes, une relecture attentive de l'orthographe, des guillemets, des majuscules aux titres et des accords.
 
-Le plan détaillé au brouillon n'est pas du temps perdu : c'est ce qui t'évite de découvrir à la troisième partie que tu n'as plus d'exemples.
+Le plan détaillé n'est pas du temps perdu : il prévient la mauvaise surprise de découvrir, au seuil de la troisième partie, que les exemples font défaut.
