@@ -1,0 +1,31 @@
+// Service worker : interface complète hors-ligne, et déchiffrement des audios à la volée.
+const V='e893fc64', SHELL='bacfr-shell-'+V, AUDIO='bacfr-audio-v1', FILES=["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png", "./d/06676ce26ef7f57af47d9b1b1254f4e2.bin", "./d/0dfecb40f4790183fc9c55a1a3fecd20.bin", "./d/176f24e16c05ddafa8883e81214c7746.bin", "./d/2597b7274e24d6d58cdfe0ba754d57d2.bin", "./d/343b1a76909ae8d48d484641106e51c3.bin", "./d/3f58ce78adba47db917dab44d05d26f0.bin", "./d/415691eee776711c7a78477e1b189e48.bin", "./d/4c906e8c3f374f17be72557136041028.bin", "./d/4dc185f18b878194b50403f11aedf2c5.bin", "./d/4f6454a0c1248ad1c4ab88cde68d9295.bin", "./d/56fec77fab6ba679d9ecdf5f42061e18.bin", "./d/5c47e1add62978864300d73a3df9478e.bin", "./d/687e7c46e1405519a05e51c5c0d5a00d.bin", "./d/6c59c04a261e2539178e69fb10139d61.bin", "./d/8f426a3f144199ca1e92601df45a9ab2.bin", "./d/93cbd2c59755bcd95bd09c8112ef24a7.bin", "./d/af053964a159ed1a637a6815c5a1672b.bin", "./d/b0551e668ce0a21be2d58db8271805ea.bin", "./d/d155eb74a5af37a152206a62fdafa944.bin", "./d/df21e7f81813f257f00791799c1c02a5.bin", "./d/fbf5dc5ee11bcce40e969f8ab21db95e.bin", "./d/fdbb1da61019f89af0736ed147de3ad6.bin", "./d/ff8c6606a752c9283a9bf95e93c46d52.bin", "./polices/atkinson-i.woff2", "./polices/atkinson.woff2", "./polices/bitter-i.woff2", "./polices/bitter.woff2", "./polices/figtree.woff2", "./polices/hanken.woff2", "./polices/jetbrains.woff2", "./polices/literata-i.woff2", "./polices/literata.woff2", "./polices/newsreader-i.woff2", "./polices/newsreader.woff2", "./polices/plexsans-400-normal.woff2", "./polices/plexsans-600-normal.woff2", "./polices/plexserif-400-italic.woff2", "./polices/plexserif-400-normal.woff2", "./polices/plexserif-600-normal.woff2", "./polices/schibsted.woff2", "./polices/spectral-400-italic.woff2", "./polices/spectral-400-normal.woff2", "./polices/spectral-600-normal.woff2", "./polices/stix-400-italic.woff2", "./polices/stix-400-normal.woff2", "./polices/stix-600-normal.woff2"];
+self.addEventListener('install',e=>e.waitUntil((async()=>{ const c=await caches.open(SHELL); await c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))); await self.skipWaiting(); })()));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('bacfr-')&&k!==SHELL&&k!==AUDIO).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+function cles(){ return new Promise(ok=>{ const r=indexedDB.open('bacfr',1); r.onupgradeneeded=()=>r.result.createObjectStore('k'); r.onerror=()=>ok(null); r.onsuccess=()=>{ const d=r.result, q=d.transaction('k').objectStore('k').get('cles'); q.onsuccess=()=>{ d.close(); ok(q.result||null); }; q.onerror=()=>{ d.close(); ok(null); }; }; }); }
+let memoire={nom:'',p:null};
+async function clair(nom){
+  const k=await cles(); if(!k) throw new Error('verrou');
+  const c=await caches.open(AUDIO), u=new URL('a/'+nom,self.registration.scope).href; let r=await c.match(u);
+  if(!r){ r=await fetch(u); if(!r.ok) throw new Error('reseau'); c.put(u,r.clone()).catch(()=>{}); }
+  const n=new Uint8Array(16); for(let i=0;i<8;i++) n[i]=parseInt(nom.substr(i*2,2),16);
+  return crypto.subtle.decrypt({name:'AES-CTR',counter:n,length:64},k.audio,await r.arrayBuffer());
+}
+async function audio(req,nom){
+  if(memoire.nom!==nom){ const p=clair(nom); memoire={nom,p}; p.catch(()=>{ if(memoire.p===p) memoire={nom:'',p:null}; }); }
+  let b; try{ b=await memoire.p; }catch(e){ return new Response('',{status:503}); }
+  const g=/bytes=(\d*)-(\d*)/.exec(req.headers.get('range')||''), T=b.byteLength;
+  if(!g) return new Response(b,{headers:{'Content-Type':'audio/mpeg','Content-Length':String(T),'Accept-Ranges':'bytes'}});
+  let s=g[1]?+g[1]:0, f=g[2]?+g[2]:T-1; if(!g[1]&&g[2]){ s=T-+g[2]; f=T-1; } f=Math.min(f,T-1);
+  return new Response(b.slice(s,f+1),{status:206,headers:{'Content-Type':'audio/mpeg','Content-Range':'bytes '+s+'-'+f+'/'+T,'Content-Length':String(f-s+1),'Accept-Ranges':'bytes'}});
+}
+async function coquille(req){
+  const c=await caches.open(SHELL); let h=await c.match(req,{ignoreSearch:true}); if(!h&&req.mode==='navigate') h=await c.match('./index.html'); if(h) return h;
+  try{ return await fetch(req); }catch(e){ return Response.error(); }
+}
+self.addEventListener('fetch',e=>{
+  const u=new URL(e.request.url); if(e.request.method!=='GET'||u.origin!==location.origin) return;
+  if(u.pathname.endsWith('/version.json')) return;
+  const m=/\/a\/([0-9a-f]{32}\.mp3)$/.exec(u.pathname); if(m){ if(u.search==='?brut') return; e.respondWith(audio(e.request,m[1])); return; }
+  e.respondWith(coquille(e.request));
+});
