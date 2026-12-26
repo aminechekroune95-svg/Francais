@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZSmCKIyqFHM4iGlwdskyEC6fM1Lb8VmiUEyamZxIPqI=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dXl8mfFfVqyKYAeykObxiUhXaCxHsGk0/g8yV+5/nHU=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -766,6 +766,7 @@ body.scrolled #btitle{cursor:pointer;pointer-events:auto;line-height:44px}
 .dm-mo .dx{margin:7px 0 4px;padding-left:12px;border-left:3px solid var(--rule);font-size:15.5px;line-height:1.45;color:var(--ink)}.dm-mo .dx small{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
 .dm-my{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--ink)}.dm-my span{color:var(--muted)}.dm-my a{color:var(--accent);text-decoration:none}
 .dm-lit .dm-mn{margin:10px 0 6px;font-size:14.5px;color:var(--muted)}.dm-lit .dm-ms{display:flex;gap:10px;margin:0 0 10px}.dm-lit .dm-ms>b{flex:0 0 14px;color:var(--muted);font-size:15px;line-height:1.6}.dm-lit .dm-ms>div{flex:1;min-width:0}.dm-lit .dm-ms p{margin:0;font-size:16px;line-height:1.5;color:var(--ink)}.dm-lit .dx{border-left-color:var(--accent)}
+.dlist,.dlist *,#view h1.big,.dm-mch a{overflow-wrap:anywhere;min-width:0}
 /* ==================== 20 thèmes ==================== */
 @media (prefers-color-scheme:dark){[data-t="studio"]{--bg:#0b0b0d;--ink:#f4f4f6;--muted:#98989f;--rule:rgba(120,120,128,.32);--card:#1b1b1e;--raise:#1f1f23;--accent:#ef8ba6;--onacc:#1a0a10;--fill:rgba(118,118,128,.25);--glassb:rgba(255,255,255,.12);--gsh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
 [data-t="nuit"]{--bg:#0d0e12;--ink:#ececf1;--muted:#8d90a0;--rule:rgba(140,145,170,.2);--card:#181a21;--raise:#1d2028;--accent:#b9bfe6;--onacc:#12142a;--fill:rgba(140,145,170,.17);--pl:#15171f;--c1:#232737;--c2:#d9dcec;--c3:#8f97cf}
@@ -986,7 +987,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "c7cb24f6", "cat": "d/95818d9c3569cc9cd3ace03967088a48.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "72162ff8", "cat": "d/95818d9c3569cc9cd3ace03967088a48.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
