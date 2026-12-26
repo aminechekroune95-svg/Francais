@@ -1,0 +1,4 @@
+Dictionnaire français : textes abrégés et réunis à partir de
+- Wiktionnaire, https://fr.wiktionary.org (extraction kaikki.org), licence CC BY-SA 4.0 ;
+- Littré, Dictionnaire de la langue française (1872-1877), édition XMLittré de François Gannaz, licence CC BY-SA 3.0.
+Les fichiers de ce dossier sont diffusés sous les mêmes licences. Format : JSON compressé en gzip.

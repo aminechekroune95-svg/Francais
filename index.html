@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-NqXjhfd9Oh44i34/yl1xPIqw4F5/NIh0snd5e8garjk=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZSmCKIyqFHM4iGlwdskyEC6fM1Lb8VmiUEyamZxIPqI=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -757,6 +757,15 @@ body.scrolled #btitle{cursor:pointer;pointer-events:auto;line-height:44px}
 .de .dl{display:inline-flex;align-items:center;min-height:34px;margin-top:2px;font-size:14px;font-weight:500;color:var(--accent);text-decoration:none}
 .dlet{padding:24px 0 2px;font:var(--hw) 24px/1 var(--fh);color:var(--accent)}
 .alph{display:flex;flex-wrap:wrap;gap:2px;margin:6px -8px 0}.alph button{min-width:38px;height:38px;border-radius:10px;font-size:16px;font-weight:600;color:var(--accent)}.alph button:active{background:var(--fill)}
+
+.dm-mr{display:block;padding:12px 0;border-bottom:var(--bw) solid var(--rule);color:inherit;text-decoration:none}.dm-mr:active{opacity:.6}
+.dm-mr b{display:block;font-size:17px;font-weight:600;color:var(--ink)}.dm-mr small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px;font-size:14px;line-height:1.4;color:var(--muted)}
+.dm-mch{display:flex;flex-wrap:wrap;gap:8px;padding:0 20px}.dm-mch a{display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border-radius:19px;background:var(--fill);color:var(--ink);font-size:15.5px;text-decoration:none}
+.dm-mo{padding:16px 0 18px;border-bottom:var(--bw) solid var(--rule)}.dm-mo h2{margin:0 0 8px;font:var(--hw) 19px/1.3 var(--fh);color:var(--ink)}.dm-mo h2 small{margin-left:8px;font:400 14.5px/1.3 var(--fu);color:var(--muted)}
+.dm-mo ol{margin:0;padding:0 0 0 24px}.dm-mo li{margin:0 0 12px;font-size:16.5px;line-height:1.5;color:var(--ink)}.dm-mo li::marker{color:var(--muted);font-weight:600}.dm-mo li i{font-size:14.5px;color:var(--accent);font-style:normal;font-weight:500}
+.dm-mo .dx{margin:7px 0 4px;padding-left:12px;border-left:3px solid var(--rule);font-size:15.5px;line-height:1.45;color:var(--ink)}.dm-mo .dx small{display:block;margin-top:2px;font-size:13.5px;color:var(--muted)}
+.dm-my{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--ink)}.dm-my span{color:var(--muted)}.dm-my a{color:var(--accent);text-decoration:none}
+.dm-lit .dm-mn{margin:10px 0 6px;font-size:14.5px;color:var(--muted)}.dm-lit .dm-ms{display:flex;gap:10px;margin:0 0 10px}.dm-lit .dm-ms>b{flex:0 0 14px;color:var(--muted);font-size:15px;line-height:1.6}.dm-lit .dm-ms>div{flex:1;min-width:0}.dm-lit .dm-ms p{margin:0;font-size:16px;line-height:1.5;color:var(--ink)}.dm-lit .dx{border-left-color:var(--accent)}
 /* ==================== 20 thèmes ==================== */
 @media (prefers-color-scheme:dark){[data-t="studio"]{--bg:#0b0b0d;--ink:#f4f4f6;--muted:#98989f;--rule:rgba(120,120,128,.32);--card:#1b1b1e;--raise:#1f1f23;--accent:#ef8ba6;--onacc:#1a0a10;--fill:rgba(118,118,128,.25);--glassb:rgba(255,255,255,.12);--gsh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
 [data-t="nuit"]{--bg:#0d0e12;--ink:#ececf1;--muted:#8d90a0;--rule:rgba(140,145,170,.2);--card:#181a21;--raise:#1d2028;--accent:#b9bfe6;--onacc:#12142a;--fill:rgba(140,145,170,.17);--pl:#15171f;--c1:#232737;--c2:#d9dcec;--c3:#8f97cf}
@@ -977,7 +986,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "4069def8", "cat": "d/701a4426285c9df86bf42e162f0b8afd.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "c7cb24f6", "cat": "d/95818d9c3569cc9cd3ace03967088a48.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1246,10 +1255,10 @@ const lien=(href,ic,t,s)=>'<a class="lib" href="'+href+'">'+ic+'<span>'+t+'</spa
 /* ---------- navigation ---------- */
 const ONGLETS=[['accueil','Accueil',I.home,'#/'],['ecrit','Écrit',I.ecrit,'#/ecrit'],['oral','Oral',I.oral,'#/oral'],['exos','Exercices',I.cartes,'#/exercices']];
 const pile=[]; const defil={}; const dernier={}; let ongletActif='accueil', cadreClic=null, sens='';
-const ongletDe=p=>!p[0]?'accueil':({ecrit:'ecrit',dico:'ecrit',oral:'oral',oral2:'oral',cartes:'exos',set:'exos',jouer:'exos',citations:'exos',atelier:'exos',plan:'accueil',exercices:'exos',reflexes:'exos',recherche:'recherche'})[p[0]]||'accueil';
+const ongletDe=p=>!p[0]?'accueil':({ecrit:'ecrit',dico:'ecrit',mot:'ecrit',oral:'oral',oral2:'oral',cartes:'exos',set:'exos',jouer:'exos',citations:'exos',atelier:'exos',plan:'accueil',exercices:'exos',reflexes:'exos',recherche:'recherche'})[p[0]]||'accueil';
 const parent=h=>{ const p=h.replace(/^#\/?/,'').split('/').filter(Boolean);
   if(!p.length) return ''; if(p[0]==='ecrit') return p[2]?'#/ecrit/'+p[1]:p[1]?'#/ecrit':''; if(p[0]==='oral') return p[1]?'#/oral':''; if(p[0]==='oral2') return '#/oral';
-  if(p[0]==='jouer'){ const q=(p[1]||'').split(':'); return q[0]==='f'&&TRK[q[1]+':'+q[2]]?TRK[q[1]+':'+q[2]].href:'#/cartes'; } if(p[0]==='set') return '#/cartes'; if(p[0]==='citations'||p[0]==='atelier') return p[1]?'#/'+p[0]:'#/exercices'; if(p[0]==='cartes'||p[0]==='reflexes') return p[1]?'#/reflexes':'#/exercices'; if(p[0]==='apparence'||p[0]==='installer'||(p[0]==='telecharges')) return '#/reglages'; if(p[0]==='dico') return '#/ecrit'; if(p[0]==='reglages'||p[0]==='liste'||p[0]==='plan') return '#/'; return ''; };
+  if(p[0]==='jouer'){ const q=(p[1]||'').split(':'); return q[0]==='f'&&TRK[q[1]+':'+q[2]]?TRK[q[1]+':'+q[2]].href:'#/cartes'; } if(p[0]==='set') return '#/cartes'; if(p[0]==='citations'||p[0]==='atelier') return p[1]?'#/'+p[0]:'#/exercices'; if(p[0]==='cartes'||p[0]==='reflexes') return p[1]?'#/reflexes':'#/exercices'; if(p[0]==='apparence'||p[0]==='installer'||(p[0]==='telecharges')) return '#/reglages'; if(p[0]==='mot') return '#/dico'; if(p[0]==='dico') return '#/ecrit'; if(p[0]==='reglages'||p[0]==='liste'||p[0]==='plan') return '#/'; return ''; };
 function dessinerOnglets(){
   const p=[['recherche','Recherche',I.loupe,'#/recherche'],['x0','Plan de révision',I.plan,'#/plan'],['x5','Dictionnaire',I.ecrit,'#/dico'],['x1','Ma liste de révision',I.liste,'#/liste'],['x2','Téléchargements',I.dl,'#/telecharges'],['x3','Apparence',I.ap,'#/apparence'],['x4','Réglages',I.reg,'#/reglages']].filter(o=>!BUILD.demo||!['x0','x1','x5'].includes(o[0]));
   $('#tabs').innerHTML='<span class="nom" style="display:none">Bac de français</span>'
@@ -1320,6 +1329,7 @@ async function route(){
     else if(p[0]==='citations') await pageCitations(p[1]);
     else if(p[0]==='atelier') await pageAtelier(p[1]);
     else if(p[0]==='dico') await pageDico(p[1]);
+    else if(p[0]==='mot') await pageMot(p[1]);
     else if(p[0]==='recherche') await pageRecherche();
     else if(p[0]==='reglages') pageReglages();
     else if(p[0]==='apparence') pageApparence();
@@ -1382,7 +1392,7 @@ function pageAccueil(){
 /* ---------- écrit ---------- */
 function pageEcrit(){
   sansHeros(); barre('Écrit',{racine:1});
-  let h='<h1 class="big">Écrit</h1><p class="lead">'+CAT.ecrit.intro+'</p>'+(CAT.fichiers.dico?'<div style="height:8px"></div>'+lien('#/dico',I.ecrit,'Dictionnaire','mots, histoire, auteurs'):''), rub=null, ouvert=false;
+  let h='<h1 class="big">Écrit</h1><p class="lead">'+CAT.ecrit.intro+'</p>'+(CAT.fichiers.dico?'<div style="height:8px"></div>'+lien('#/dico',I.ecrit,'Dictionnaire',CAT.mots?'tous les mots':''):''), rub=null, ouvert=false;
   for(const w of CAT.ecrit.oeuvres){
     const r=w.rubrique; if(r!==rub){ h+=(ouvert?'</div>':'')+sech(esc(r))+'<div class="grid">'; rub=r; ouvert=true; }
     h+= w.statut==='ok' ? tuile('#/ecrit/'+w.id,cover(w.id),esc(w.titre),(w.auteur?esc(w.auteur)+' · ':'')+pl((QUEUE[w.id]||[]).length,'fiche'))
@@ -1508,7 +1518,7 @@ function chercher(){
   }
   const T=[],C=[]; for(const w of CAT.ecrit.oeuvres){ const D=DATA['ecrit/'+w.id]; if(D) for(const f of D.fiches){ if(norm(f.plainTitle+' '+f.sub).includes(n)) T.push([w.id+':'+f.id]); else if(texteDe(w.id,f).includes(n)) C.push([w.id+':'+f.id,extrait(f,n)]); } }
   const O=QUEUE.oral.filter(k=>norm(TRK[k].titre+' '+TRK[k].tag+' '+TRK[k].sub).includes(n)), F=Object.values(FC.byId).filter(c=>norm(c.q+' '+c.a).includes(n)).slice(0,12);
-  let h=''; const W=DIC?trouverDico(n).filter(x=>x.k.includes(n)).slice(0,4):[]; if(W.length) h+=sech('Dictionnaire','#/dico')+'<div class="dlist">'+W.map(entree).join('')+'</div>'; if(T.length+O.length) h+=sech('Titres')+'<div class="trs">'+T.map(x=>rang(x[0],esc(nomGroupe(x[0].split(':')[0]))+' · '+fmt(TRK[x[0]].dur))).join('')+O.map(k=>rang(k)).join('')+'</div>';
+  let h=''; const W=DIC?trouverDico(n).filter(x=>x.k.includes(n)).slice(0,4):[]; if(W.length) h+=sech('Dictionnaire','#/dico')+'<div class="dlist">'+W.map(entree).join('')+'</div>'; if(CAT.mots) h+='<div style="height:8px"></div>'+lien(hMot(rq.trim()),I.ecrit,'« '+esc(rq.trim())+' » dans le dictionnaire',''); if(T.length+O.length) h+=sech('Titres')+'<div class="trs">'+T.map(x=>rang(x[0],esc(nomGroupe(x[0].split(':')[0]))+' · '+fmt(TRK[x[0]].dur))).join('')+O.map(k=>rang(k)).join('')+'</div>';
   if(C.length) h+=sech('Dans les fiches',null,C.length)+'<div class="trs k1">'+C.slice(0,30).map(x=>rang(x[0],x[1])).join('')+'</div>';
   if(F.length) h+=sech('Flashcards')+'<div class="pad">'+F.map(c=>'<div class="regle"><div><strong>'+c.q+'</strong><p>'+c.a+'</p></div></div>').join('')+'</div>';
   el.innerHTML=h||'<p class="empty">Rien pour « '+esc(rq)+' ».</p>';
@@ -2211,23 +2221,26 @@ function clicJour(T){
 }
 
 /* ---------- dictionnaire ---------- */
-let DIC=null, dc='mots', dq='';
-const DSEC=[['mots','Mots'],['lettres','Littérature'],['hist','Histoire'],['mouv','Mouvements'],['aut','Auteurs']];
+let DIC=null, dc='tout', dq='', dn=0;
+const DSEC=[['tout','Tous les mots'],['mots','Mots du programme'],['lettres','Littérature'],['hist','Histoire'],['mouv','Mouvements'],['aut','Auteurs']];
 async function chargerDico(){ if(DIC) return DIC; if(!CAT.fichiers.dico) return null; const D=await getJSON('dico'); D.e.forEach((x,i)=>{ x.i=i; x.k=norm(x.t); x.r=norm([x.t,x.n,x.d,x.o,x.p,x.e,x.s].filter(Boolean).join(' ')); }); return DIC=D; }
 const entree=x=>'<div class="de" id="e'+x.i+'"><h3>'+x.t+(x.n?' <i>'+x.n+'</i>':'')+'</h3><p>'+x.d+'</p>'+(x.e?'<div class="dx">«\u00a0'+x.e+'\u00a0»<small>'+(x.s||'')+'</small></div>':'')+(x.o?'<p class="do">'+x.o+'</p>':'')+(x.p?'<p class="dp">'+x.p+'</p>':'')+(x.u?'<a class="dl" href="https://www.cnrtl.fr/definition/'+encodeURI(x.u)+'" target="_blank" rel="noopener noreferrer">Article du CNRTL</a>':'')+'</div>';
 function trouverDico(n){ // le mot d'abord, puis ce qui le contient, puis les définitions
   const a=[],b=[],c=[]; for(const x of DIC.e){ if(x.k===n||x.k.startsWith(n)) a.push(x); else if(x.k.includes(n)) b.push(x); else if(x.r.includes(n)) c.push(x); } a.sort((x,y)=>x.k.length-y.k.length); return a.concat(b,c); }
 async function pageDico(a){
-  await chargerDico(); if(!DIC) return go('#/'); let cible=null;
+  await chargerDico(); if(!DIC) return go('#/'); let cible=null; if(sens!=='pop'&&sens!=='onglet') dq='';
   if(a){ if(DSEC.some(s=>s[0]===a)){ dc=a; dq=''; } else if(/^e\d+$/.test(a)&&DIC.e[+a.slice(1)]){ cible=DIC.e[+a.slice(1)]; dc=cible.c; dq=''; } }
   sansHeros(); barre('Dictionnaire');
-  page('<h1 class="big">Dictionnaire</h1><p class="lead">'+DIC.e.length+' entrées : les mots des sujets, les termes littéraires, l’histoire et tous les auteurs de tes fiches. Disponible sans réseau.</p>'
-    +'<label class="field">'+I.loupe+'<input id="dqi" type="search" placeholder="Mot, date, auteur" autocomplete="off" enterkeyhint="search" value="'+esc(dq)+'"></label><div class="seg">'+DSEC.map(s=>'<button data-dc="'+s[0]+'">'+s[1]+'</button>').join('')+'</div><div id="dlst"></div>'
-    +'<div class="pad" style="margin-top:26px"><button class="wide" data-dpdf="1">'+I.dl+'Télécharger en PDF</button><p class="hint">Les définitions sont rédigées pour ton programme, d’après les sens du CNRTL. « Article du CNRTL » ouvre le texte complet, avec du réseau.</p></div>');
+  page('<h1 class="big">Dictionnaire</h1><p class="lead">'+(CAT.mots?CAT.mots.n.toLocaleString('fr-FR')+' mots et locutions du français, et ':'')+DIC.e.length+' entrées pour ton programme : notions, histoire, auteurs.</p>'
+    +'<label class="field">'+I.loupe+'<input id="dqi" type="search" placeholder="Un mot, une date, un auteur" autocomplete="off" enterkeyhint="search" value="'+esc(dq)+'"></label><div class="seg">'+DSEC.filter(s=>CAT.mots||s[0]!=='tout').map(s=>'<button data-dc="'+s[0]+'">'+s[1]+'</button>').join('')+'</div><div id="dlst"></div>'
+    +'<div id="dbas"></div>');
   listeDico(); if(cible) setTimeout(()=>{ const e=$('#e'+cible.i); if(e){ window.scrollTo(0,e.getBoundingClientRect().top+scrollY-90); surDefil(true); e.classList.add('ici'); setTimeout(()=>e.classList.remove('ici'),3200); } },60);
 }
 function listeDico(){
-  const z=$('#dlst'); if(!z) return; const n=norm(dq); $$('[data-dc]').forEach(b=>b.classList.toggle('on',n.length<2&&b.dataset.dc===dc)); let h='';
+  const z=$('#dlst'); if(!z) return; const n=norm(dq); $$('[data-dc]').forEach(b=>b.classList.toggle('on',!n&&b.dataset.dc===dc)); let h='';
+  const bas=$('#dbas'); bas.innerHTML=!n&&dc!=='tout'?'<div class="pad" style="margin-top:26px"><button class="wide" data-dpdf="1">'+I.dl+'Télécharger le programme en PDF</button><p class="hint">Ces définitions sont rédigées pour ton programme, d’après les sens du CNRTL.</p></div>':'';
+  if(!n&&dc==='tout'){ dn++; accueilMots(z); return; }
+  if(n&&CAT.mots){ resultatsMots(z,n); return; }
   if(n.length>=2){ const L=trouverDico(n); z.innerHTML=L.length?'<div class="dlist">'+L.slice(0,40).map(entree).join('')+'</div>'+(L.length>40?'<p class="hint pad">'+(L.length-40)+' autres résultats : précise ta recherche.</p>':''):'<p class="empty">Aucune entrée ne contient « '+esc(dq)+' ».</p>'; espaces(z); return; }
   const L=DIC.e.filter(x=>x.c===dc); let l='';
   if(dc==='hist'||dc==='mouv') h=L.map(entree).join(''); else { const A=[]; h=L.map(x=>{ const k=x.k[0].toUpperCase(); let s=''; if(k!==l){ l=k; A.push(k); s='<div class="dlet" id="l-'+k+'">'+k+'</div>'; } return s+entree(x); }).join(''); h='<div class="alph">'+A.map(k=>'<button data-dlet="'+k+'">'+k+'</button>').join('')+'</div>'+h; }
@@ -2238,9 +2251,69 @@ function clicDico(T){
   let b; const c=s=>T.closest(s);
   if((b=c('[data-dc]'))){ dc=b.dataset.dc; dq=''; $('#dqi').value=''; listeDico(); return true; }
   if((b=c('[data-dlet]'))){ const e=document.getElementById('l-'+b.dataset.dlet); window.scrollTo({top:e.getBoundingClientRect().top+scrollY-76,behavior:calme()?'auto':'smooth'}); return true; }
+  if((b=c('[data-dhl]'))){ b.dataset.dhl==='x'?oterMots():garderMots(); return true; }
   if((b=c('[data-dpdf]'))){ pdfDico(b); return true; } return false;
 }
 let tDic; document.addEventListener('input',e=>{ if(e.target.id==='dqi'){ dq=e.target.value; clearTimeout(tDic); tDic=setTimeout(listeDico,90); } });
+
+/* ---------- tous les mots : Wiktionnaire et Littré, par morceaux ---------- */
+const CMOTS='dicofr-v1', cleMot=s=>s.toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim(), MO=new Map();
+const apo=s=>esc(s).replace(/'/g,'’'), hMot=w=>'#/mot/'+encodeURIComponent(w);
+const rangMot=n=>{ const K=CAT.mots.k; let a=0,z=K.length-1; while(a<z){ const m=(a+z+1)>>1; if(K[m]<=n) a=m; else z=m-1; } return a; };
+async function morceau(i){
+  if(MO.has(i)) return MO.get(i); const u='mots/'+CAT.mots.f[i]+'.bin'; let r=null, c=null; try{ c=await caches.open(CMOTS); r=await c.match(u); }catch(e){}
+  if(!r){ r=await fetch(u); if(!r.ok) throw new Error('reseau'); if(c) c.put(u,r.clone()).catch(()=>{}); }
+  const d=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json(); for(const e of d.e) e.k=cleMot(e[0]); if(MO.size>7) MO.delete(MO.keys().next().value); MO.set(i,d); return d;
+}
+async function chercherMots(n){ // mots exacts, formes conjuguées ou accordées, puis mots qui commencent pareil
+  const i=rangMot(n), d=await morceau(i); let P=d.e.filter(e=>e.k.startsWith(n)); if(P.length<12&&i+1<CAT.mots.f.length&&CAT.mots.k[i+1].startsWith(n)) P=P.concat((await morceau(i+1)).e.filter(e=>e.k.startsWith(n)));
+  const F=[]; for(const [b,s] of d.f) if(s.split('|').some(x=>cleMot(x)===n)) F.push(b);
+  P.sort((a,b)=>(b.k===n)-(a.k===n)||!!b[2]-!!a[2]||a.k.length-b.k.length||(a.k<b.k?-1:1)); return {P,F,d};
+}
+const premier=e=>e[1].length?e[1][0][2][0][0]:e[2]&&e[2][0]?(e[2][0][1].find(x=>x[1])||[])[1]||'':'';
+const ligneMot=e=>'<a class="dm-mr" href="'+hMot(e[0])+'"><b>'+esc(e[0])+'</b><small>'+(e[1].length?apo(e[1][0][0])+' · ':'')+apo(premier(e))+'</small></a>';
+const horsLigne=()=>'<p class="empty">Ce mot n’est pas encore sur ton appareil. Reconnecte-toi, ou garde le dictionnaire complet hors ligne.</p>';
+async function resultatsMots(z,n){
+  const t=++dn, k=cleMot(dq), Q=n.length>1?trouverDico(n):[], A=Q.filter(x=>x.k.includes(n)).slice(0,3); let h=A.length?sech('Dans ton programme')+'<div class="dlist">'+A.map(entree).join('')+'</div>':'';
+  try{ const {P,F}=k?await chercherMots(k):{P:[],F:[]}; if(t!==dn) return; if(k.length<2) P.splice(0,P.length,...P.filter(e=>e.k===k));
+    if(F.length) h+=sech('Forme de')+'<div class="dlist">'+F.slice(0,4).map(b=>'<a class="dm-mr" href="'+hMot(b)+'"><b>'+esc(b)+'</b><small>« '+esc(dq.trim())+' » en est une forme</small></a>').join('')+'</div>';
+    if(P.length) h+=sech('Tous les mots')+'<div class="dlist">'+P.slice(0,30).map(ligneMot).join('')+'</div>';
+  }catch(e){ if(t!==dn) return; h+=horsLigne(); }
+  const R=Q.filter(x=>!A.includes(x)).slice(0,12); if(R.length) h+=sech('Cité dans ton programme')+'<div class="dlist">'+R.map(entree).join('')+'</div>';
+  z.innerHTML=h||'<p class="empty">Aucun mot ne commence par « '+esc(dq)+' ».</p>'; espaces(z);
+}
+async function accueilMots(z){
+  const H=store.get('bf-mots',[]), t=dn; z.innerHTML=(H.length?sech('Derniers mots cherchés')+'<div class="dm-mch">'+H.map(w=>'<a href="'+hMot(w)+'">'+esc(w)+'</a>').join('')+'</div>':'')+'<div class="pad" style="margin-top:24px" id="dhl"></div><p class="lead" style="margin-top:14px">Définitions et exemples du Wiktionnaire ; citations d’auteurs classiques du Littré. Chaque mot renvoie aussi à son article du CNRTL.</p>'; peindreHL();
+}
+let hlEnCours=false;
+async function gardes(){ try{ const c=await caches.open(CMOTS), ks=await c.keys(), v=new Set(CAT.mots.f); let n=0; for(const k of ks){ if(v.has(k.url.split('/').pop().slice(0,-4))) n++; else await c.delete(k); } return n; }catch(e){ return 0; } }
+async function peindreHL(){ const z=$('#dhl'); if(!z||hlEnCours) return; const n=await gardes(), T=CAT.mots.f.length, mo=Math.round(CAT.mots.o/1e6); if(!$('#dhl')) return;
+  z.innerHTML=n>=T?'<p class="hint" style="margin:0 0 10px">Dictionnaire complet enregistré sur cet appareil : il fonctionne sans réseau.</p><button class="wide" data-dhl="x">Libérer '+mo+' Mo</button>':'<button class="wide pri" data-dhl="1">'+I.dl+'Garder tout le dictionnaire hors ligne · '+mo+' Mo</button><p class="hint">'+(n?n+' parties sur '+T+' déjà enregistrées. ':'')+'De préférence en wifi. Sans cela, chaque mot cherché reste tout de même enregistré.</p>'; }
+async function garderMots(){
+  if(hlEnCours) return; hlEnCours=true; const T=CAT.mots.f; let f=0, ko=0; const z=()=>$('#dhl'), p=()=>{ if(z()) z().innerHTML='<div class="prog"><i style="width:'+f/T.length*100+'%"></i></div><p class="hint">'+Math.round(f/T.length*100)+' % · tu peux continuer à chercher des mots.</p>'; }; p();
+  try{ if(navigator.storage&&navigator.storage.persist) await navigator.storage.persist(); const c=await caches.open(CMOTS), Q=T.slice(); await Promise.all([1,2,3,4].map(async()=>{ while(Q.length){ const u='mots/'+Q.shift()+'.bin'; try{ if(!(await c.match(u))){ const r=await fetch(u); if(!r.ok) throw 0; await c.put(u,r); } }catch(e){ ko++; } f++; if(f%4===0) p(); } })); }catch(e){ ko++; }
+  hlEnCours=false; toast(ko?'Téléchargement incomplet : relance-le avec du réseau':'Dictionnaire complet enregistré'); peindreHL();
+}
+async function oterMots(){ try{ await caches.delete(CMOTS); }catch(e){} toast('Dictionnaire retiré de l’appareil'); peindreHL(); }
+/* la page d'un mot */
+const exMot=(t,s)=>'<div class="dx">«\u00a0'+apo(t)+'\u00a0»'+(s?'<small>'+apo(s)+'</small>':'')+'</div>';
+const liensMots=(l,s)=>s?'<p class="dm-my"><span>'+l+'</span> '+s.split(', ').map(w=>'<a href="'+hMot(w)+'">'+apo(w)+'</a>').join(', ')+'</p>':'';
+const natLit=s=>s.replace(/^s\. ?m\. et f\.?/,'nom masculin et féminin').replace(/^s\. ?m\./,'nom masculin').replace(/^s\. ?f\./,'nom féminin').replace(/^adj\./,'adjectif').replace(/^adv\./,'adverbe').replace(/^v\. ?a\./,'verbe transitif').replace(/^v\. ?n\./,'verbe intransitif').replace(/^prép\./,'préposition').replace(/^part\. ?passé/,'participe passé');
+function motHTML(e){
+  let h=e[1].map(p=>'<section class="dm-mo"><h2>'+apo(p[0])+(p[1]?'<small>['+esc(p[1])+']</small>':'')+'</h2><ol>'+p[2].map(s=>'<li>'+(s[1]?'<i>'+apo(s[1])+'</i> ':'')+apo(s[0])+(s[2]?exMot(s[2],s[3]):'')+'</li>').join('')+'</ol>'+liensMots('Synonymes',p[4])+liensMots('Contraires',p[5])+(p[3]?'<p class="dm-my"><span>Étymologie</span> '+apo(p[3])+'</p>':'')+'</section>').join('');
+  if(e[2]) h+='<section class="dm-mo dm-lit"><h2>Dans le Littré<small>1872-1877</small></h2>'+e[2].map(a=>(a[0]?'<p class="dm-mn">'+apo(natLit(a[0]))+'</p>':'')+a[1].map(x=>'<div class="dm-ms">'+(x[0]?'<b>'+esc(x[0])+'</b>':'')+'<div>'+(x[1]?'<p>'+apo(x[1])+'</p>':'')+x.slice(2).map(q=>exMot(q[0],[q[1],q[2]].filter(Boolean).join(', '))).join('')+'</div></div>').join('')).join('')+'</section>';
+  return h;
+}
+async function pageMot(brut){
+  let w=''; try{ w=decodeURIComponent(brut||''); }catch(e){} await chargerDico(); sansHeros(); barre(w||'Dictionnaire'); if(!w||!CAT.mots) return go('#/dico'); const k=cleMot(w); let R;
+  try{ R=await chercherMots(k); }catch(e){ return page('<h1 class="big">'+esc(w)+'</h1>'+horsLigne()+'<div class="pad"><a class="wide" href="#/dico">Ouvrir le dictionnaire</a></div>'); }
+  const M=R.P.filter(e=>e.k===k), e=M.find(x=>x[0]===w)||M.find(x=>x[0].toLowerCase()===w.toLowerCase())||M[0], A=DIC?DIC.e.filter(x=>norm(x.t).split(', ')[0]===norm(w)).slice(0,2):[];
+  if(!e){ if(R.F.length) return location.replace(hMot(R.F[0])); const v=R.P.length?R.P:R.d.e.filter(x=>x.k.slice(0,3)===k.slice(0,3)).slice(0,20); return page('<h1 class="big">'+esc(w)+'</h1>'+(A.length?'<div class="dlist">'+A.map(entree).join('')+'</div>':'<p class="empty">Ce mot n’est pas dans le dictionnaire.</p>')+(v.length?sech('Mots proches')+'<div class="dlist">'+v.slice(0,20).map(ligneMot).join('')+'</div>':'')); }
+  const H=store.get('bf-mots',[]).filter(x=>x!==e[0]); H.unshift(e[0]); store.set('bf-mots',H.slice(0,14)); barre(e[0]);
+  const autres=M.filter(x=>x!==e), sui=R.P.filter(x=>x.k!==k).slice(0,8), nu0=e[0].replace(/’/g,"'");
+  page('<h1 class="big">'+esc(e[0])+'</h1>'+(A.length?sech('Dans ton programme')+'<div class="dlist">'+A.map(entree).join('')+'</div>':'')+'<div class="dlist">'+motHTML(e)+'</div>'+(autres.length?sech('Même orthographe')+'<div class="dlist">'+autres.map(ligneMot).join('')+'</div>':'')+(sui.length?sech('Mots voisins')+'<div class="dlist">'+sui.map(ligneMot).join('')+'</div>':'')
+    +sech('Aller plus loin')+'<div class="grp"><a href="https://www.cnrtl.fr/definition/'+encodeURIComponent(nu0)+'" target="_blank" rel="noopener noreferrer">'+I.txt+'<span>Article du CNRTL<small>Tous les sens et tous les exemples, avec du réseau</small></span><i class="chv">'+I.chv+'</i></a><a href="https://fr.wiktionary.org/wiki/'+encodeURIComponent(nu0)+'" target="_blank" rel="noopener noreferrer">'+I.ecrit+'<span>Page du Wiktionnaire<small>Source des définitions</small></span><i class="chv">'+I.chv+'</i></a></div><p class="hint" style="margin:14px 20px 0">Textes abrégés du Wiktionnaire (CC BY-SA 4.0) et du Littré, édition XMLittré (CC BY-SA 3.0).</p>');
+}
 /* ---------- accès ---------- */
 const ax=$('#acx'); let essais=0, finAcces=null;
 const champ=(id,l,a,x)=>'<div data-c="'+id+'"><label for="'+id+'">'+l+'</label>'+(x?x[0]:'')+'<input id="'+id+'" '+a+'>'+(x?x[1]:'')+'<span class="err" id="e-'+id+'"></span></div>';
