@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-vZx8WjFi+VcUR9TQi4X+Jcc7qDpdlsZ0Lyxxf0CtkNY=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-r5ub2IvIWls3S8jMqXztSiEqnblMZKYAdccstvFHEa8=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -720,6 +720,8 @@ mark{background:none;color:inherit;font-weight:700;text-decoration:underline;tex
 .prev i{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;font-style:normal;font-size:12px;font-variant-numeric:tabular-nums}
 .prev i u{display:block;width:100%;max-width:26px;border-radius:3px;background:var(--accent);text-decoration:none}
 @media (min-width:960px){.jour,.pj{max-width:740px}.lytxt{max-width:640px}}
+
+.grp.ech{margin-top:14px}.grp.ech b{flex:0 0 auto;font-weight:600;font-size:15px;color:var(--accent);font-variant-numeric:tabular-nums}.grp.ech small::first-letter{text-transform:uppercase}
 /* ==================== 20 thèmes ==================== */
 @media (prefers-color-scheme:dark){[data-t="studio"]{--bg:#0b0b0d;--ink:#f4f4f6;--muted:#98989f;--rule:rgba(120,120,128,.32);--card:#1b1b1e;--raise:#1f1f23;--accent:#ef8ba6;--onacc:#1a0a10;--fill:rgba(118,118,128,.25);--glassb:rgba(255,255,255,.12);--gsh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
 [data-t="nuit"]{--bg:#0d0e12;--ink:#ececf1;--muted:#8d90a0;--rule:rgba(140,145,170,.2);--card:#181a21;--raise:#1d2028;--accent:#b9bfe6;--onacc:#12142a;--fill:rgba(140,145,170,.17);--pl:#15171f;--c1:#232737;--c2:#d9dcec;--c3:#8f97cf}
@@ -940,7 +942,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "e893fc64", "cat": "d/4c906e8c3f374f17be72557136041028.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "a5f5d889", "cat": "d/5b0a2867cd3d7e19787f397b20f166da.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1052,7 +1054,7 @@ const COV={
   g01:['pirogue','#17605a','#6cc4a8','#e8cc71'],g02:['oeil','#4a2766','#a070d0','#7a48b0'],g03:['boussole','#20406a','#5f98d0','#6dbee7'],g04:['foret','#1b4f2f','#58a866','#ffcf5a'],g05:['roue','#1d5d45','#4ab78f','#fff0b8'],g06:['turban','#1a4f5e','#4aa8b8','#c9ad51'],
   g07:['jardin','#23562a','#74b858','#ffd84f'],g08:['barreaux','#2a2c46','#636a98','#ea7da5'],g09:['pacte','#234a7a','#669ee0','#ffd166'],g10:['bougies','#3a2050','#8658b0','#e6c866'],g11:['egalite','#7a1e4c','#e8609c','#ffe08a'],g12:['frise','#173f50','#4390a8','#ffd166'],
   c01:['loupe','#1f4668','#5a9ed0','#439bc7'],c02:['disques','#24204a','#5a4ea8','#ffd166'],c03:['feuilles','#5d1d32','#b0476a','#ffd66b'],c04:['fleur','#2a1430','#7a3a72','#ff8aa0'],c05:['outils','#502443','#a74f8d','#ab923f'],
-  r01:['bougies','#1d3f52','#4f93ad','#ffd166'],r02:['cle','#4a2440','#a85c8c','#ffe08a'],r03:['frise','#2b3f66','#6c8fd0','#fff0b0'],travail:['bougies','#22384f','#5f8fb8','#ffe08a'],
+  r01:['bougies','#1d3f52','#4f93ad','#ffd166'],r02:['cle','#4a2440','#a85c8c','#ffe08a'],r03:['frise','#2b3f66','#6c8fd0','#fff0b0'],r04:['boussole','#24506a','#6fb0c8','#ffd98a'],r05:['disques','#1f4d3a','#5fae86','#ffe39a'],r06:['eclats','#5c1f2e','#c0506a','#ffd98a'],m12:['colonnes','#27365e','#6f8ac8','#ffe08a'],travail:['bougies','#22384f','#5f8fb8','#ffe08a'],
   pre:['micro','#1f2f66','#5f7ce0','#ffd166'],
   douai:['ciel','#10205a','#3f6ad0','#e76a98'],peruvienne:['quipu','#5a2540','#a8587c','#ffd84f'],commentaire:['plume','#1c5145','#4fb092','#ffd166'],oral:['micro','#5a1a4e','#cc5aa8','#ffd166'],
   tout:['cartes','#7a1028','#ff5470','#e6c763'],ratees:['rate','#3a1a5e','#8c56e0','#ffd45c'],reussi:['coche','#1c5a3a','#4fc080','#ffe27a'],liste:['coche','#1d4a6a','#4fa4d8','#ffe27a'],dl:['horizon','#2d3a52','#6f86a8','#fff0c0'],set:['tas','#1d3f6a','#5a96dc','#2f6ab0']
@@ -1998,9 +2000,10 @@ function cocher(id,v){ const E=etatPlan(); if(v===undefined) v=E[id]!==1; if(v) 
 function cocherLien(h){ for(const x of tachesDu(iso())) if(x.h===h&&!fait(x.id)) cocher(x.id,true); } // terminé dans l'application : coché tout seul
 function pagePlan(){
   if(!PLAN) return go('#/'); sansHeros(); barre('Plan de révision'); const a=iso(), n=jusqua(), R=enRetard(), T=PLAN.jours.flatMap(j=>j.x), nf=T.filter(x=>fait(x.id)).length, som=(L,m)=>L.filter(x=>x.m===m).reduce((s,x)=>s+x.min,0);
-  let h='<h1 class="big">Plan de révision</h1><p class="lead">'+esc(PLAN.titre)+', '+esc(PLAN.heure)+'.'+(n>0?' Encore '+pl(n,'jour')+'.':'')+' Les maths passent en premier, le français chaque jour.</p><div class="pad"><div class="prog"><i style="width:'+nf/T.length*100+'%"></i></div><p class="hint">'+pl(nf,'tâche')+(nf>1?' faites':' faite')+' sur '+T.length+'. Les cartes et les citations du jour s’ajoutent au plan.</p></div>';
+  let h='<h1 class="big">Plan de révision</h1><p class="lead">'+esc(PLAN.texte)+'</p><div class="pad"><div class="prog"><i style="width:'+nf/T.length*100+'%"></i></div><p class="hint">'+pl(nf,'tâche')+(nf>1?' faites':' faite')+' sur '+T.length+'. Les cartes et les citations du jour s’ajoutent au plan.</p></div>';
+  h+='<div class="grp ech">'+PLAN.echeances.filter(x=>x[0]>=a).map(x=>{ const j=numJour(midi(x[0]))-numJour(); return '<div><span>'+esc(x[1])+'<small>'+dateLongue(x[0])+'</small></span><b>'+(j?'J − '+j:'Aujourd’hui')+'</b></div>'; }).join('')+'</div>';
   if(R.length) h+=sech('En retard',null,R.length)+'<section class="jour">'+R.map(x=>ligneTache(x)+'<div class="jr"><span>'+dateCourte(x.jour)+'</span><button data-report="'+x.id+'">Aujourd’hui</button><button data-laisser="'+x.id+'">Abandonner</button></div>').join('')+'</section>';
-  for(const j of PLAN.jours){ const L=tachesDu(j.d), ouvert=j.d===a||j.d===iso(new Date(Date.now()+JMS)), t=['Français','Maths','Devoirs','Sport'].map(m=>[m,som(L,m)]).filter(x=>x[1]).map(x=>x[0]+' '+dureeMin(x[1])).join(' · ');
+  for(const j of PLAN.jours){ const L=tachesDu(j.d), ouvert=j.d===a||j.d===iso(new Date(Date.now()+JMS)), sp=som(L,'Sport'), tr=L.reduce((s,x)=>s+x.min,0)-sp, t=[tr?'Travail '+dureeMin(tr):'',sp?'Sport '+dureeMin(sp):''].filter(Boolean).join(' · ');
     h+='<details class="pj'+(j.d<a?' passe':'')+(j.d===a?' auj':'')+'"'+(ouvert?' open':'')+'><summary><span><small>'+(j.d===a?'Aujourd’hui · ':'')+dateLongue(j.d)+'</small><b>'+esc(j.t)+'</b><small>'+t+'</small></span><i class="chv">'+I.chv+'</i></summary><section class="jour"><p class="jn">'+esc(j.n)+'</p>'+L.map(ligneTache).join('')+'</section></details>'; }
   h+=sech('Et ensuite')+'<div class="grp">'+PLAN.suite.filter(x=>x[0]>=a).map(x=>'<div><span>'+esc(x[1])+'</span><small style="flex:0 0 auto">'+midi(x[0]).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+'</small></div>').join('')+'</div>';
   page(h);
@@ -2016,7 +2019,7 @@ async function pageCitations(a){
     page('<h1 class="big">Citations</h1><p class="lead">L’idée s’affiche, tu écris la citation. L’application compare mot à mot et la représente au bon moment.</p><div class="pad"><a class="wide pri" href="#/citations/go">'+(nd?nd+(nd>1?' citations':' citation')+' à revoir':'En écrire cinq')+'</a><p class="hint">'+ns+' solidement '+(ns>1?'sues':'sue')+' sur '+L.length+'.</p></div>'
       +[['douai','Cahier de Douai'],['peruvienne','Lettres d’une Péruvienne']].map(o=>sech(o[1],null,L.filter(c=>c.o===o[0]).length)+'<div class="pad">'+L.filter(c=>c.o===o[0]).map(c=>'<div class="cit"><p>« '+vers2(c.q)+' »</p><small>'+esc(c.s)+' · '+esc(c.i)+'</small></div>').join('')+'</div>').join('')); return; }
   const d=L.filter(c=>R[c.id]&&R[c.id][3]<=j), n=L.filter(c=>!R[c.id]), alt=[]; const A=n.filter(c=>c.o==='douai'),B=n.filter(c=>c.o!=='douai'); while(A.length||B.length){ if(A.length) alt.push(A.shift()); if(B.length) alt.push(B.shift()); }
-  let q=d.concat(alt).slice(0,Math.max(5,Math.min(10,d.length))); if(!q.length) q=melanger(L.slice()).slice(0,5); CT={q,i:0,ok:0}; page('<div class="rfx" id="ct"></div>'); citation();
+  if(jusqua()>0) alt.sort((x,y)=>(x.o==='douai')-(y.o==='douai')); let q=d.concat(alt).slice(0,Math.max(5,Math.min(10,d.length))); if(!q.length) q=melanger(L.slice()).slice(0,5); CT={q,i:0,ok:0}; page('<div class="rfx" id="ct"></div>'); citation();
 }
 function citation(){
   const el=$('#ct'), S=CT; if(!el||!S) return; if(S.i>=S.q.length){ marquerJour('citf',1); cocherLien('#/citations/go'); el.innerHTML='<div class="entre"><div class="score">'+S.ok+' / '+S.q.length+'</div><p class="hint" style="font-size:17px">écrites sans faute de mot.</p><a class="wide pri" href="#/citations/go" data-neuf="1">Continuer</a><button class="wide" data-retour="1">Terminer</button></div>'; return; }
