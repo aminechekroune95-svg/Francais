@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gkQQ2gEPICQX1CXiB8j8VJVFgB9iZl/anGbixN1/69s=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cefQU4ItkCNVegAUbq4dMx6lwwWmsVsTbSZJ6zi8bDw=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -276,7 +276,7 @@ th{border-top:0;font-size:13px;font-weight:600;color:var(--muted)}
 .expl h2 em{display:block;font-style:normal;color:var(--muted);font-weight:400;font-size:15px}
 .para{padding:3px 8px;margin:8px -8px;border-radius:10px;transition:background .2s}
 .para.now{background:var(--hl)}
-.para q{quotes:"« " " »";font-style:italic}
+.para q{quotes:"«\00a0" "\00a0»";font-style:italic}
 .para b{font-weight:600}
 
 /* ---------- liste ---------- */
@@ -722,6 +722,28 @@ mark{background:none;color:inherit;font-weight:700;text-decoration:underline;tex
 @media (min-width:960px){.jour,.pj{max-width:740px}.lytxt{max-width:640px}}
 
 .grp.ech{margin-top:14px}.grp.ech b{flex:0 0 auto;font-weight:600;font-size:15px;color:var(--accent);font-variant-numeric:tabular-nums}.grp.ech small::first-letter{text-transform:uppercase}
+
+/* ---------- reprendre où l'on s'est arrêté ---------- */
+.lp{display:block;height:3px;border-radius:2px;background:var(--fill);margin:6px 0 1px;max-width:180px;overflow:hidden;text-decoration:none}
+.lp u{display:block;height:100%;background:var(--accent);border-radius:2px;text-decoration:none}
+.somm{margin:0 0 20px;border-radius:var(--r);background:var(--card)}
+.somm summary{list-style:none;display:flex;align-items:center;gap:12px;min-height:52px;padding:0 15px;cursor:pointer;font-size:16.5px}
+.somm summary::-webkit-details-marker{display:none}
+.somm summary>svg{width:21px;height:21px;color:var(--accent);flex:0 0 auto}
+.somm summary b{flex:1;font-weight:600}.somm summary small{color:var(--muted);font-size:14px}
+.somm .chv,.somm .chv svg{width:13px;height:13px}.somm summary .chv{color:var(--muted);transition:transform .25s var(--out)}.somm[open] summary .chv{transform:rotate(90deg)}
+.somm .sl{padding:0 15px 8px}
+.somm .sl button{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:8px 0;text-align:left;border-top:var(--bw) solid var(--rule);color:var(--ink);font-size:15.5px;line-height:1.3}
+.somm .sl span{flex:1;min-width:0}.somm .sl small{color:var(--muted);font-size:13.5px;flex:0 0 auto;font-variant-numeric:tabular-nums}
+.somm .sl span small{display:block;color:var(--accent);font-weight:600}
+.somm .sl i{flex:0 0 21px;width:21px;height:21px;border-radius:50%;border:2px solid var(--muted);display:flex;align-items:center;justify-content:center;color:var(--onacc)}
+.somm .sl i svg{width:12px;height:12px;opacity:0}
+.somm .sl .lu i{background:var(--accent);border-color:var(--accent)}.somm .sl .lu i svg{opacity:1}
+.somm .sl .cours i{border-color:var(--accent)}.somm .sl .cours span{font-weight:600}
+.somm.ouv{background:none;margin:0;max-height:62vh;overflow:auto;-webkit-overflow-scrolling:touch}
+@keyframes ici{0%,55%{background-color:color-mix(in srgb,var(--accent) 20%,transparent);box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 20%,transparent)}100%{background-color:transparent;box-shadow:0 0 0 7px transparent}}
+.ici{animation:ici 3s ease-out;border-radius:4px}
+body.scrolled #btitle{cursor:pointer;pointer-events:auto;line-height:44px}
 /* ==================== 20 thèmes ==================== */
 @media (prefers-color-scheme:dark){[data-t="studio"]{--bg:#0b0b0d;--ink:#f4f4f6;--muted:#98989f;--rule:rgba(120,120,128,.32);--card:#1b1b1e;--raise:#1f1f23;--accent:#ef8ba6;--onacc:#1a0a10;--fill:rgba(118,118,128,.25);--glassb:rgba(255,255,255,.12);--gsh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
 [data-t="nuit"]{--bg:#0d0e12;--ink:#ececf1;--muted:#8d90a0;--rule:rgba(140,145,170,.2);--card:#181a21;--raise:#1d2028;--accent:#b9bfe6;--onacc:#12142a;--fill:rgba(140,145,170,.17);--pl:#15171f;--c1:#232737;--c2:#d9dcec;--c3:#8f97cf}
@@ -942,7 +964,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "ebb31cd3", "cat": "d/21c942d8860a4b65c07af8b95f53c3f0.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "830677f6", "cat": "d/21c942d8860a4b65c07af8b95f53c3f0.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1076,6 +1098,8 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const nu=s=>String(s).replace(/<[^>]+>/g,'').replace(/&#x27;/g,"'").replace(/&amp;/g,'&').replace(/&quot;/g,'"');
 const fmt=s=>{ s=Math.max(0,Math.floor(s||0)); return Math.floor(s/60)+':'+String(s%60).padStart(2,'0'); };
 const fmtH=s=>{ const m=Math.round(s/60); return m>=60? Math.floor(m/60)+' h '+String(m%60).padStart(2,'0') : m+' min'; };
+// espaces insécables devant ? ! ; : » et après « : la ponctuation ne passe jamais seule à la ligne
+function espaces(z){ const w=document.createTreeWalker(z,4); let n; while((n=w.nextNode())){ const a=n.data, b=a.replace(/ ([?!;:»%])/g,'\u00a0$1').replace(/« /g,'«\u00a0'); if(a!==b) n.data=b; } }
 const pl=(n,m)=>n+' '+m+(n>1?'s':'');
 const EASE='cubic-bezier(.32,.72,0,1)', OUT='cubic-bezier(.23,1,.32,1)';
 const calme=()=>racine.classList.contains('calme');
@@ -1195,10 +1219,10 @@ function noeud(t){ // quipu : la forme du nœud dépend de la durée, il se dore
   return '<span class="nd"><svg viewBox="0 0 44 44">'+h+'</svg></span>';
 }
 function rang(key,sub,marque){
-  const t=TRK[key]; if(!t) return '';
+  const t=TRK[key]; if(!t) return ''; const et=etatFiche(key);
   return '<div class="tr'+(key===cur?' now':'')+(cachedSet.has(t.audio)?' dl':'')+'" data-k="'+key+'">'
     +'<button class="th" data-play="'+key+'" aria-label="Écouter '+esc(t.titre)+'">'+cover(t.id)+noeud(t)+'<i class="pl0">'+I.play+'</i>'+EQ+'</button>'
-    +'<a class="tx" href="'+t.href+'"><span><b>'+(marque||esc(t.titre))+'</b><small>'+(sub||esc(t.label)+' · '+fmt(t.dur)+(estVue(t)?' · lue':''))+'</small></span><i class="dlm">'+I.dlok+'</i></a>'
+    +'<a class="tx" href="'+t.href+'"><span><b>'+(marque||esc(t.titre))+'</b><small>'+(sub||(et.act?et.t.charAt(0).toUpperCase()+et.t.slice(1)+' · '+fmt(t.dur):esc(t.label)+' · '+fmt(t.dur)+(et.t?' · '+et.t:'')))+'</small>'+(et.p>0&&et.p<1?'<u class="lp"><u style="width:'+Math.round(et.p*100)+'%"></u></u>':'')+'</span><i class="dlm">'+I.dlok+'</i></a>'
     +'<button class="mo" data-more="'+key+'" aria-label="Plus d’options">'+I.plus3+'</button></div>';
 }
 const rangs=(ks,k)=>'<div class="trs k'+((k||0)%6)+'">'+ks.map(x=>rang(x)).join('')+'</div>';
@@ -1212,7 +1236,7 @@ const pile=[]; const defil={}; const dernier={}; let ongletActif='accueil', cadr
 const ongletDe=p=>!p[0]?'accueil':({ecrit:'ecrit',oral:'oral',oral2:'oral',cartes:'exos',set:'exos',jouer:'exos',citations:'exos',atelier:'exos',plan:'accueil',exercices:'exos',reflexes:'exos',recherche:'recherche'})[p[0]]||'accueil';
 const parent=h=>{ const p=h.replace(/^#\/?/,'').split('/').filter(Boolean);
   if(!p.length) return ''; if(p[0]==='ecrit') return p[2]?'#/ecrit/'+p[1]:p[1]?'#/ecrit':''; if(p[0]==='oral') return p[1]?'#/oral':''; if(p[0]==='oral2') return '#/oral';
-  if(p[0]==='set'||p[0]==='jouer') return '#/cartes'; if(p[0]==='citations'||p[0]==='atelier') return p[1]?'#/'+p[0]:'#/exercices'; if(p[0]==='cartes'||p[0]==='reflexes') return p[1]?'#/reflexes':'#/exercices'; if(p[0]==='apparence'||p[0]==='installer'||(p[0]==='telecharges')) return '#/reglages'; if(p[0]==='reglages'||p[0]==='liste'||p[0]==='plan') return '#/'; return ''; };
+  if(p[0]==='jouer'){ const q=(p[1]||'').split(':'); return q[0]==='f'&&TRK[q[1]+':'+q[2]]?TRK[q[1]+':'+q[2]].href:'#/cartes'; } if(p[0]==='set') return '#/cartes'; if(p[0]==='citations'||p[0]==='atelier') return p[1]?'#/'+p[0]:'#/exercices'; if(p[0]==='cartes'||p[0]==='reflexes') return p[1]?'#/reflexes':'#/exercices'; if(p[0]==='apparence'||p[0]==='installer'||(p[0]==='telecharges')) return '#/reglages'; if(p[0]==='reglages'||p[0]==='liste'||p[0]==='plan') return '#/'; return ''; };
 function dessinerOnglets(){
   const p=[['recherche','Recherche',I.loupe,'#/recherche'],['x0','Plan de révision',I.plan,'#/plan'],['x1','Ma liste de révision',I.liste,'#/liste'],['x2','Téléchargements',I.dl,'#/telecharges'],['x3','Apparence',I.ap,'#/apparence'],['x4','Réglages',I.reg,'#/reglages']];
   $('#tabs').innerHTML='<span class="nom" style="display:none">Bac de français</span>'
@@ -1234,7 +1258,7 @@ function barre(titre,o){
 }
 function montrer(el,h,cl){
   const autre=el===home?view:home; autre.innerHTML=''; autre.style.display='none'; el.style.display='block'; el.className=(el===view?'on ':'')+(cl||'');
-  el.innerHTML=h;
+  el.innerHTML=h; espaces(el);
 }
 const page=(h,cl)=>montrer(view,h,cl), racinePage=h=>montrer(home,h,'');
 function animerPage(){
@@ -1290,9 +1314,9 @@ async function route(){
     else pageAccueil();
   }catch(e){ console.error(e); barre('Indisponible'); page('<p class="empty">Cette page n’a pas pu s’ouvrir. Actualise l’application (bouton en haut) quand tu as du réseau.</p>','full-h0'); }
   if(memeHash) return;
-  window.scrollTo(0, sens==='pop'||sens==='onglet' ? (defil[h]||0) : 0); surDefil(true);
+  window.scrollTo(0, sens==='pop'||sens==='onglet' ? (defil[h]||0) : 0); surDefil(true); const saut=ouvrirLecture();
   animerPage();
-  if(sens==='push'&&cadre&&heros) envol($(heros),cadre);
+  if(sens==='push'&&cadre&&heros&&!saut) envol($(heros),cadre);
   if(sens==='pop'&&cadreHeros){ const c=$('[data-k="'+cadreHeros.k+'"] .cv'); if(c&&TH.liste!=='registre'&&TH.id!=='quipu'){ const r=c.getBoundingClientRect(); if(r.bottom>0&&r.top<innerHeight) envol(c,cadreHeros.r); } }
   cadreHeros=null; sens='';
 }
@@ -1329,8 +1353,8 @@ function pageAccueil(){
   const suite=W.flatMap(w=>QUEUE[w.id]||[]).filter(k=>!estVue(TRK[k]));
   let h='<h1 class="big">Accueil</h1><canvas id="cordes" aria-label="Quipu : une corde par partie"></canvas>';
   if(TH.id==='opale') h+=jauge();
-  h+=blocJour()+sech('Reprendre')+'<div class="hs">';
-  if(p&&p.t>5) h+=choix({attr:'data-reprise="1"',c:TRK[p.k].id,over:'Reprendre à '+fmt(p.t),t:esc(TRK[p.k].titre),s:esc(nomGroupe(TRK[p.k].group))});
+  h+=blocJour()+sech('Reprendre')+'<div class="hs">'+choixEnCours();
+  if(p&&p.t>5) h+=choix({attr:'data-reprise="1"',c:TRK[p.k].id,over:'Écoute à '+fmt(p.t),t:esc(TRK[p.k].titre),s:esc(nomGroupe(TRK[p.k].group))});
   if(rat) h+=choix({href:'#/jouer/ratees',c:'ratees',over:'Cartes ratées',t:'Mes ratées',s:pl(rat,'carte')+' à revoir'});
   for(const w of W) h+=choix({href:'#/ecrit/'+w.id,c:w.id,over:esc(w.id==='commentaire'?'Commentaire':w.id==='travail'?'Méthode':'Dissertation'),t:esc(w.titre),s:pl((QUEUE[w.id]||[]).length,'fiche')});
   h+='</div>';
@@ -1374,7 +1398,7 @@ function listeOeuvre(){
   $('#lst').innerHTML=h||'<p class="empty">Aucune fiche ne contient « '+esc(q)+' ».</p>';
 }
 const enteteFiche=(id,key,kick,titre,sub,boutons)=>'<div class="hero'+(plein()?' tint':'')+'" style="--pg:'+pgOf(id)+'">'+(plein()?cover(id,'bgc'):'')+cover(id)+'<div class="meta"><div class="kick">'+kick+'</div><h1>'+titre+'</h1>'+(sub?'<div class="inf">'+sub+'</div>':'')+'</div>'
-  +'<div class="acts"><button class="c" data-qadd="'+key+'" aria-label="Ajouter à la file d’attente">'+I.plus+'</button><button class="p" data-play="'+key+'">'+I.play+'<span>'+fmt(TRK[key].dur)+'</span></button><button class="c" data-more="'+key+'" aria-label="Plus d’options">'+I.plus3+'</button></div><button class="suiv" data-suivre="'+key+'">'+I.txt+'Suivre le texte en direct</button>'+(boutons||'')+'</div>';
+  +'<div class="acts"><button class="c" data-qadd="'+key+'" aria-label="Ajouter à la file d’attente">'+I.plus+'</button><button class="p" data-play="'+key+'">'+I.play+'<span>'+(posf()[key]?'Reprendre à '+fmt(posf()[key]):fmt(TRK[key].dur))+'</span></button><button class="c" data-more="'+key+'" aria-label="Plus d’options">'+I.plus3+'</button></div><button class="suiv" data-suivre="'+key+'">'+I.txt+'Suivre le texte en direct</button>'+(boutons||'')+'</div>';
 function hauteurHeros(){ const e=$('.hero'); heros(e?Math.max(60,e.offsetHeight-90):60); }
 const xl=(href,id,t,s)=>'<a class="xlink" href="'+href+'">'+cover(id)+'<span>'+t+'<small>'+s+'</small></span><i class="chv">'+I.chv+'</i></a>';
 function suivante(t){ return t?'<div class="nextup">'+sech('Fiche suivante')+rangs([t.key])+'</div>':''; }
@@ -1483,7 +1507,7 @@ async function loadFlash(){
     const wid=nom.slice(6), D=await getJSON(nom), w=oeuvre(wid);
     for(const f of D.fiches){ const d={key:wid+':'+f.id,wid,work:w?w.titre:wid,id:f.id,tag:f.tag,titre:f.titre,kind:f.kind,cards:f.cards}; decks[d.key]=d; for(const c of f.cards) byId[c.id]=Object.assign({deck:d},c); }
   }
-  return FC={decks,byId};
+  FC={decks,byId}; retrouverArrets(); return FC;
 }
 const ratees=()=>store.get('bf-ratees',{}), sets=()=>store.get('bf-sets',[]), nb=n=>pl(n,'carte');
 const idsOf=ds=>ds.reduce((a,d)=>a.concat(d.cards.map(c=>c.id)),[]);
@@ -1500,21 +1524,21 @@ function deckIds(spec){
 }
 function commencer(spec,ids,nom,mel,c){ SES={spec,nom,c,q:mel?melanger(ids.slice()):ids.slice(),i:0,ok:0,ko:[],flip:false,all:ids.slice()}; carte(); }
 async function pageJouer(spec){
-  await loadFlash(); const d=deckIds(spec); if(!d) return go('#/cartes'); sansHeros(); barre(d.nom,{pg:pgOf(d.c)}); page('<div class="jeu" id="jeu"></div>'); commencer(spec,d.ids,d.nom,d.mel,d.c); body.classList.add('scrolled');
+  await loadFlash(); const d=deckIds(spec); if(!d) return go('#/cartes'); sansHeros(); barre(d.nom,{pg:pgOf(d.c)}); page('<div class="jeu" id="jeu"></div>'); if(!reprendreSeance(spec,d)) commencer(spec,d.ids,d.nom,d.mel,d.c); body.classList.add('scrolled');
 }
 function carte(ent){
-  const S=SES, n=S.q.length, el=$('#jeu'); if(!el) return;
+  const S=SES, n=S.q.length, el=$('#jeu'); if(!el) return; garderSeance(S);
   if(!n){ el.innerHTML='<p class="empty">'+(S.spec==='jour'?'Tout est fait pour aujourd’hui.':S.spec==='ratees'?'Aucune carte à revoir.':'Ce paquet est vide.')+'</p><button class="wide" data-retour="1">Retour</button>'; return; }
   if(S.i>=n&&S.spec==='jour'){ const v=previsions(), N=S.all.length, ko=new Set(S.ko).size; el.innerHTML='<div class="entre"><div class="score">'+(N-ko)+' / '+N+'</div><p class="hint" style="font-size:17px">sues du premier coup. Demain : '+nb(v[1]+quotaNeuves())+', dont '+v[1]+' à revoir.</p><a class="wide pri" href="#/citations/go">Cinq citations</a><button class="wide" data-retour="1">Terminer</button></div>'; return; }
   if(S.i>=n){
-    el.innerHTML='<div class="entre"><div class="score">'+S.ok+' / '+n+'</div><p class="hint" style="font-size:17px">'+(S.ko.length?nb(S.ko.length)+' à revoir. Elles restent dans « Mes ratées » jusqu’à ce que tu les réussisses.':'Tout est su sur ce passage.')+'</p>'
-      +(S.ko.length?'<button class="wide pri" data-fc="ko">Refaire '+(S.ko.length>1?'les '+S.ko.length+' ratées':'la ratée')+'</button>':'')+'<button class="wide'+(S.ko.length?'':' pri')+'" data-fc="encore">Recommencer</button><button class="wide" data-retour="1">Terminer</button></div>'; return;
+    el.innerHTML='<div class="entre"><div class="score">'+S.ok+' / '+n+'</div><p class="hint" style="font-size:17px">'+(S.ko.length?nb(S.ko.length)+' à revoir. '+(S.ko.length>1?'Elles restent dans « Mes ratées » jusqu’à ce que tu les réussisses.':'Elle reste dans « Mes ratées » jusqu’à ce que tu la réussisses.'):'Tout est su sur ce passage.')+'</p>'
+      +suiteFiche(S.spec)+(S.ko.length?'<button class="wide'+(suiteFiche(S.spec)?'':' pri')+'" data-fc="ko">Refaire '+(S.ko.length>1?'les '+S.ko.length+' ratées':'la ratée')+'</button>':'')+'<button class="wide'+(S.ko.length||suiteFiche(S.spec)?'':' pri')+'" data-fc="encore">Recommencer</button><button class="wide" data-retour="1">Terminer</button></div>'; return;
   }
   const c=FC.byId[S.q[S.i]];
-  el.innerHTML='<div class="fc-top"><span>'+(S.i+1)+' sur '+n+'</span><button class="btn" data-fc="mel">'+I.shuf.replace('<svg','<svg width="17" height="17"')+'Mélanger</button></div><div class="prog"><i style="width:'+S.i/n*100+'%"></i></div>'
+  el.innerHTML='<div class="fc-top"><span>'+(S.i+1)+' sur '+n+(S.rep?' · reprise':'')+'</span>'+(S.rep?'<button class="btn" data-debut="1">Depuis le début</button>':'<button class="btn" data-fc="mel">'+I.shuf.replace('<svg','<svg width="17" height="17"')+'Mélanger</button>')+'</div><div class="prog"><i style="width:'+S.i/n*100+'%"></i></div>'
     +'<div class="fc-scene"><div class="fc-vol" id="vol"><div class="fc-card" id="fcc" role="button" tabindex="0" aria-label="Retourner la carte"><div class="f"><span class="fs">'+esc(c.deck.titre)+'</span><span class="fq">'+c.q+'</span><span class="fh">Réponds de tête, puis touche la carte</span></div><div class="f bk"><span class="rq">'+c.q+'</span><span class="fa">'+c.a+'</span></div></div></div></div>'
     +'<div class="fc-btns" id="fcb"></div><p class="hint" style="text-align:center"><a href="#/ecrit/'+c.deck.wid+'/'+c.deck.id+'">Relire la fiche</a></p>';
-  boutonsCarte(); if(ent&&!calme()) $('#vol').animate([{transform:'scale(.94)',opacity:0},{transform:'none',opacity:1}],{duration:240,easing:OUT}); glisserCarte();
+  espaces(el); boutonsCarte(); if(ent&&!calme()) $('#vol').animate([{transform:'scale(.94)',opacity:0},{transform:'none',opacity:1}],{duration:240,easing:OUT}); glisserCarte();
 }
 function boutonsCarte(){ $('#fcb').innerHTML=SES.flip?'<button data-fc="rate">Raté</button><button class="ok" data-fc="su">Je savais</button>':'<button data-fc="flip">Voir la réponse</button>'; }
 function retourner(){ SES.flip=!SES.flip; $('#fcc').classList.toggle('flip',SES.flip); boutonsCarte(); }
@@ -1537,7 +1561,7 @@ function actionCarte(a){
   const S=SES; if(!S) return;
   if(a==='flip') retourner(); else if(a==='su') noter(true); else if(a==='rate') noter(false);
   else if(a==='mel'){ S.q=S.q.slice(0,S.i).concat(melanger(S.q.slice(S.i))); S.flip=false; carte(true); }
-  else if(a==='ko') commencer(S.spec,S.ko,S.nom,true,S.c); else if(a==='encore') commencer(S.spec,S.all,S.nom,true,S.c);
+  else if(a==='ko'){ const k=S.ko.slice(); SES={spec:S.spec,nom:S.nom,c:S.c,q:melanger(k.slice()),i:0,ok:0,ko:[],flip:false,all:S.all,tmp:1}; carte(); } else if(a==='encore') commencer(S.spec,S.all,S.nom,true,S.c);
 }
 async function pageExercices(){
   await loadFlash(); await getJSON('reflexes'); sansHeros(); barre('Exercices',{racine:1});
@@ -1555,7 +1579,7 @@ async function pageCartes(){
     +sets().map(s=>'<div class="tile"><a href="#/jouer/set:'+s.id+'">'+mosDe(s.decks)+'</a><b>'+esc(s.nom)+'</b><small>'+nb(idsOf(s.decks.map(k=>FC.decks[k]).filter(Boolean)).length)+' · <a href="#/set/'+s.id+'">Modifier</a></small></div>').join('')
     +tuile('#/set/nouveau','<span class="cv plus">'+I.plus+'</span>','Nouveau set','Combine des fiches')+'</div>';
   const g={}; for(const d of ds) (g[d.wid]=g[d.wid]||[]).push(d);
-  for(const l of Object.values(g)) h+=sech(esc(l[0].work),null,pl(l.length,'fiche'))+l.map(d=>'<a class="pickrow" style="color:inherit;text-decoration:none" href="#/jouer/f:'+d.key+'">'+cover(d.id)+'<span class="tx1">'+esc(d.titre)+'<small>'+nb(d.cards.length)+'</small></span></a>').join('');
+  for(const l of Object.values(g)) h+=sech(esc(l[0].work),null,pl(l.length,'fiche'))+l.map(d=>'<a class="pickrow" style="color:inherit;text-decoration:none" href="#/jouer/f:'+d.key+'">'+cover(d.id)+'<span class="tx1">'+esc(d.titre)+'<small>'+texteCartes('f:'+d.key,'Paquet',d.cards.length).replace('Paquet · ','')+'</small></span></a>').join('');
   page(h);
 }
 let SET=null;
@@ -1575,8 +1599,8 @@ function jeterSet(id){ const av=sets(); store.set('bf-sets',av.filter(x=>x.id!==
 async function cartesDansFiche(wid,id){
   if(!CAT.fichiers['flash/'+wid]) return; await loadFlash(); const d=FC.decks[wid+':'+id], b=$('#fbody'); if(!d||!b||!d.cards.length) return;
   const H=[...b.querySelectorAll(':scope > h3')], bt=(href,t)=>{ const a=document.createElement('a'); a.className='fc-test'; a.href=href; a.innerHTML=I.cartes+'<span>'+t+'</span>'; return a; };
-  H.forEach((t,i)=>{ const n=d.cards.filter(c=>c.s===i).length; if(n) b.insertBefore(bt('#/jouer/f:'+d.key+':'+i,'Teste-toi sur cette partie · '+nb(n)),H[i+1]||null); });
-  const f=document.createElement('a'); f.className='wide pri'; f.style.marginTop='30px'; f.href='#/jouer/f:'+d.key; f.innerHTML=I.cartes+'Toute la fiche · '+nb(d.cards.length); b.appendChild(f);
+  H.forEach((t,i)=>{ const n=d.cards.filter(c=>c.s===i).length; if(n) b.insertBefore(bt('#/jouer/f:'+d.key+':'+i,texteCartes('f:'+d.key+':'+i,'Teste-toi sur cette partie',n)),H[i+1]||null); });
+  const f=document.createElement('a'); f.className='wide pri'; f.style.marginTop='30px'; f.href='#/jouer/f:'+d.key; f.innerHTML=I.cartes+texteCartes('f:'+d.key,'Toute la fiche',d.cards.length); b.appendChild(f);
 }
 
 /* ---------- réflexes ---------- */
@@ -1648,7 +1672,7 @@ function playList(keys,idx,at,hasard){
   savePL(); const k=PL.q[PL.i]; if(cur===k){ if(at!==undefined) seekTo(at); lire(); panneau(); } else load(k,true,at); modes();
 }
 const contextOf=key=>QUEUE[TRK[key].group]||[key];
-function playKey(key,at){ const ks=contextOf(key); playList(ks,ks.indexOf(key),at); }
+function playKey(key,at){ const ks=contextOf(key); if(at===undefined&&posf()[key]){ at=posf()[key]; toast('Reprise à '+fmt(at),'Début',()=>seekTo(0)); } playList(ks,ks.indexOf(key),at); }
 function playFrom(key,t,end){ if(cur!==key) playKey(key,t); else { seekTo(t); lire(); } segStart=end?t:null; stopAt=end||null; }
 function toggle(){ if(!cur){ if(PL.q.length) load(PL.q[PL.i],true); else playList(QUEUE.oral||Object.keys(TRK),0); return; } au.paused?lire():au.pause(); }
 const curIdx=()=>PL.q[PL.i]===cur?PL.i:PL.q.indexOf(cur);
@@ -1750,6 +1774,7 @@ function menu(key,lecteur){
   $('#menuin').innerHTML='<div class="mhead">'+cover(t.id)+'<div><b>'+esc(t.titre)+'</b><small>'+esc(nomGroupe(t.group))+' · '+fmt(t.dur)+'</small></div></div>'
     +(lecteur?'':m('data-mplay="'+key+'"',I.play,'Lire')+m('data-mnext="'+key+'"',I.next,'Lire ensuite')+m('data-madd="'+key+'"',I.file,'Ajouter à la file d’attente'))
     +'<a class="mi" href="'+t.href+'" data-mclose="1">'+I.ecrit+'Ouvrir la fiche</a>'+(FC&&FC.decks[key]?'<a class="mi" href="#/jouer/f:'+key+'" data-mclose="1">'+I.cartes+'Flashcards de la fiche</a>':'')
+    +m('data-mlue="'+key+'"',I.ok,finie(lec()[key])?'Marquer comme non lue':'Marquer comme lue')
     +m('data-mdl="'+key+'"',dl?I.dlok:I.dl,dl?'Supprimer le téléchargement':'Télécharger')+(lecteur?m('data-stop="1"',I.stop,'Arrêter la lecture',' red'):'');
   $('#menu').classList.add('on');
 }
@@ -1757,7 +1782,7 @@ const closeMenu=()=>$('#menu').classList.remove('on');
 
 /* ---------- événements audio ---------- */
 const etatLecture=()=>{ const p=au.paused; body.classList.toggle('paused',p); $('#pp').innerHTML=$('#mpp').innerHTML=p?I.play:I.pause; $('#pp').setAttribute('aria-label',p?'Lecture':'Pause'); if('mediaSession' in navigator) navigator.mediaSession.playbackState=p?'paused':'playing'; };
-au.addEventListener('play',etatLecture); au.addEventListener('pause',()=>{ etatLecture(); save(); }); au.addEventListener('ended',()=>{ const k=cur, t=TRK[k]; cocherLien('suivre:'+k); next(true); if(t&&CAT.fichiers['flash/'+t.group]&&!document.hidden) setTimeout(()=>toast(t.titre+' : fiche terminée','Trois questions',()=>{ au.pause(); fermerLecteur(); go('#/jouer/fin:'+k); }),350); });
+au.addEventListener('play',etatLecture); au.addEventListener('pause',()=>{ etatLecture(); save(); }); au.addEventListener('ended',()=>{ const k=cur, t=TRK[k]; cocherLien('suivre:'+k); lireTout(k); { const P=posf(); delete P[k]; store.set('bf-posf',P); } next(true); if(t&&CAT.fichiers['flash/'+t.group]&&!document.hidden) setTimeout(()=>toast(t.titre+' : fiche terminée','Trois questions',()=>{ au.pause(); fermerLecteur(); go('#/jouer/fin:'+k); }),350); });
 au.addEventListener('loadedmetadata',()=>{ $('#dur').textContent=fmt(au.duration); });
 au.addEventListener('error',()=>{ if(!cur||!au.getAttribute('src')) return; if(!secours){ secours=true; const k=cur, at=au.currentTime||0; sourceSecours(TRK[k]).then(u=>{ if(cur===k){ au.src=u; au.playbackRate=curRate(); au.currentTime=at; au.play().catch(()=>{}); } }).catch(()=>toast(navigator.onLine?'Audio indisponible pour le moment':'Cet audio n’est pas téléchargé')); } });
 let lastSave=0, seeking=false;
@@ -1769,7 +1794,7 @@ au.addEventListener('timeupdate',()=>{
   if('mediaSession' in navigator&&d&&navigator.mediaSession.setPositionState){ try{ navigator.mediaSession.setPositionState({duration:d,position:Math.min(t,d),playbackRate:au.playbackRate}); }catch(e){} }
   highlight(false); if(au.paused||document.hidden) suivreTexte();
 });
-function save(){ if(cur) store.set('bf-pos',{k:cur,t:au.currentTime||0}); }
+function save(){ if(!cur) return; const t=au.currentTime||0; store.set('bf-pos',{k:cur,t}); const P=posf(), d=TRK[cur]?TRK[cur].dur:0; if(t>20&&t<d-20) P[cur]=Math.round(t); else if(t>=d-20) delete P[cur]; else return; store.set('bf-posf',P); }
 $('#seek').addEventListener('input',e=>{ seeking=true; const v=e.target.value, d=au.duration||(TRK[cur]||{}).dur||0; e.target.style.setProperty('--p',v+'%'); $('#cur').textContent=fmt(v/100*d); });
 $('#seek').addEventListener('change',e=>{ const d=au.duration||0; if(d) seekTo(e.target.value/100*d); seeking=false; stopAt=null; segStart=null; });
 if('mediaSession' in navigator){ const h=(a,f)=>{ try{ navigator.mediaSession.setActionHandler(a,f); }catch(e){} }; h('play',lire); h('pause',()=>au.pause()); h('previoustrack',prev); h('nexttrack',()=>next(false)); h('seekbackward',()=>skip(-15)); h('seekforward',()=>skip(15)); h('seekto',e=>seekTo(e.seekTime)); }
@@ -1929,6 +1954,81 @@ function reglageSuivi(T){
   $$('[data-smode]').forEach(x=>x.classList.toggle('on',x.dataset.smode===suiviMode())); const r=$('#sret'); if(r) r.textContent=suiviRetard()+' ms'; reglerSuivi(); lyPause=0; marquerPause(); suivreTexte(true); return true;
 }
 function ouvrirSuivi(k){ if(k!==cur){ playKey(k); } else if(au.paused) lire(); ouvrirLecteur('t'); }
+/* ---------- reprendre où l'on s'est arrêté : texte, cartes, audio ---------- */
+// bf-lec : par fiche, partie s et rang o du paragraphe où l'on s'est arrêté, parties déjà lues v ; bf-ses : cartes, par paquet ; bf-posf : audio, par piste
+const lec=()=>store.get('bf-lec',{}), ses=()=>store.get('bf-ses',{}), posf=()=>store.get('bf-posf',{});
+let LK=null, VISER=null, lecT=0, MES=[], CAND=null, ecrit=0, LM=null;
+const titres=()=>$$('#view .sheetb #fbody > h3, #view .sheetb .poemhead h2, #view .sheetb .expl h2, #view .sheetb .body:not(#fbody) > h3'), blocs=()=>$$('#view .sheetb :is(h2,h3,p,li,tr,.v)').filter(e=>!e.closest('.nextup,.somm,.xlink,.chips,.legend')&&!(e.matches('p')&&e.closest('li,td')));
+const cleDeHash=h=>{ const p=(h||'').replace(/^#\/?/,'').split('/'); const k=p[0]==='ecrit'&&p[2]?p[1]+':'+p[2]:(p[0]==='oral'||p[0]==='oral2')&&p[1]?p[0]+':'+p[1]:null; return k&&TRK[k]?k:null; };
+const nomPartie=e=>nu((e.querySelector('span')||e).childNodes[0]&&e.querySelector('span')?e.querySelector('span').childNodes[0].textContent:e.textContent).trim();
+const finie=r=>!!r&&(!!r.m||r.n>0&&r.v.length>=r.n), enCours=r=>!!r&&!finie(r)&&(r.s>0||r.o>2);
+function etatFiche(k){ // texte court pour les listes
+  const r=lec()[k], S=ses(), c=Object.keys(S).filter(x=>x.startsWith('f:'+k)&&(x.length===k.length+2||x[k.length+2]===':')&&!S[x].fin&&S[x].i>0).sort((a,b)=>S[b].d-S[a].d)[0], L=[];
+  if(finie(r)) L.push('lue'); else if(enCours(r)) L.push('partie '+(r.s+1)+' sur '+r.n); else if(TRK[k]&&estVue(TRK[k])) L.push('ouverte');
+  if(c) L.push('carte '+(S[c].i+1)+' sur '+S[c].q.length); return {t:L.join(' · '),p:finie(r)?1:r&&r.n?r.v.length/r.n:0,act:enCours(r)||!!c};
+}
+/* suivi de la lecture */
+function ouvrirLecture(){
+  LK=cleDeHash(location.hash); CAND=null; LM=null; clearInterval(lecT); if(!LK) return false; const T=titres(), r=lec()[LK]; let saut=false; { const B=blocs(), ix=T.map(e=>B.indexOf(e)); MES=ix.map((a,i)=>B.slice(a,ix[i+1]===undefined?B.length:ix[i+1]).reduce((s,e)=>s+e.textContent.split(/\s+/).length,0)); }
+  if(T.length>1) poserSommaire(T);
+  const v=VISER; VISER=null;
+  if(v&&v.k===LK) saut=allerPartie(v.s,v.o||0,!!v.o);
+  else if(sens!=='pop'&&enCours(r)){ saut=allerPartie(r.s,r.o,true); if(saut) toast('Reprise : '+(T[r.s]?nomPartie(T[r.s]):'partie '+(r.s+1)),'Début',()=>window.scrollTo({top:0,behavior:calme()?'auto':'smooth'})); }
+  else if(sens!=='pop'&&finie(r)&&r.s>0&&r.s<T.length-1&&T[r.s]) toast('Dernier arrêt : '+nomPartie(T[r.s]),'Y aller',()=>allerPartie(r.s,r.o,true));
+  lecT=setInterval(compterLecture,1000); return saut;
+}
+function allerPartie(s,o,marquer){
+  const T=titres(), B=blocs(), t=T[Math.min(s,T.length-1)]; if(!t) return false; let i=B.indexOf(t); if(i<0) return false; const suiv=T[s+1]?B.indexOf(T[s+1]):B.length; i=Math.min(i+(o||0),Math.max(i,suiv-1));
+  const e=B[i]; window.scrollTo(0,Math.max(0,e.getBoundingClientRect().top+scrollY-(marquer?innerHeight*.3:76))); surDefil(true); if(marquer){ e.classList.remove('ici'); void e.offsetWidth; e.classList.add('ici'); setTimeout(()=>e.classList.remove('ici'),3200); } return true;
+}
+// Une partie est lue quand on en a vu la fin et qu'on y a passé le temps minimal (dix mots par seconde) ; la place ne bouge qu'après trois secondes au même endroit, pour qu'un aller-retour au sommaire ne l'efface pas.
+function compterLecture(){
+  if(!LK||cleDeHash(location.hash)!==LK) return clearInterval(lecT); if(document.hidden||full.classList.contains('on')||$('#menu').classList.contains('on')) return;
+  const T=titres(), H=innerHeight, n=T.length; if(!n) return; const y=T.map(e=>e.getBoundingClientRect().top), bas=scrollY+H>document.documentElement.scrollHeight-120, L=LM||(LM=lec()), r=L[LK]||{s:0,o:0,v:[],n}; let ch=r.n!==n; r.n=n; r.v=r.m?T.map((_,i)=>i):r.v.filter(i=>i<n); r.t=r.t||{};
+  const fond=document.documentElement.scrollHeight-scrollY-60, fin=i=>i+1<n?y[i+1]:fond, l=H*.45;
+  T.forEach((e,i)=>{ if(r.v.includes(i)) return; const vu=fin(i)<H*.95||(bas&&i===n-1); if((y[i]<l&&fin(i)>l)||(y[i]>50&&vu&&fin(i)>50)){ r.t[i]=(r.t[i]||0)+1; if(++ecrit%3===0) ch=true; } if(vu&&(r.t[i]||0)>=Math.min(40,Math.max(3,(MES[i]||0)/10))&&fin(i)>-H){ r.v.push(i); delete r.t[i]; ch=true; } });
+  const B=blocs(); let a=0,z=B.length-1,b=-1; while(a<=z){ const m=(a+z)>>1; if(B[m].getBoundingClientRect().top<=H*.34){ b=m; a=m+1; } else z=m-1; }
+  if(b<B.indexOf(T[0])) CAND=null; else if(CAND&&Math.abs(CAND.b-b)<=2){ CAND.b=b; CAND.n++; } else CAND={b,n:1};
+  if(CAND&&CAND.n>=3){ let s=0; T.forEach((e,i)=>{ if(B.indexOf(e)<=b) s=i; }); const o=Math.max(0,b-B.indexOf(T[s])); if(s!==r.s||o!==r.o){ r.s=s; r.o=o; ch=true; } }
+  if(ch){ r.d=Date.now(); L[LK]=r; store.set('bf-lec',L); majSommaire(); }
+}
+function lireTout(k){ LM=null; const L=lec(), r=L[k]||{s:0,o:0,v:[],n:0}; r.m=1; r.v=Array.from({length:r.n},(_,i)=>i); r.d=Date.now(); L[k]=r; store.set('bf-lec',L); if(!estVue(TRK[k])){ if(isOral(k)){ seenLL[TRK[k].id]=1; store.set('bf-seen-oral',seenLL); } else { seen[TRK[k].id]=1; store.set('cdd-seen',seen); } } }
+function basculerLue(k){ LM=null; const L=lec(), f=finie(L[k]); if(f){ delete L[k]; store.set('bf-lec',L); } else lireTout(k); $$('.tr[data-k="'+k+'"]').forEach(e=>{ e.outerHTML=rang(k); }); majSommaire(); toast(f?'Marquée comme non lue':'Marquée comme lue'); }
+/* sommaire : parties lues, partie en cours, cartes */
+function etatPaquet(sp){ const s=ses()[sp]; return !s?'':s.fin?s.ok+' / '+s.n:s.i>0?'carte '+(s.i+1)+' / '+s.q.length:''; }
+function lignesSommaire(){ const r=lec()[LK]||{s:-1,v:[]}; return titres().map((e,i)=>'<button data-sec="'+i+'" class="'+(finie(r)||r.v.includes(i)?'lu':'')+(enCours(r)&&r.s===i?' cours':'')+'"><i>'+I.ok+'</i><span>'+esc(nomPartie(e))+(enCours(r)&&r.s===i?'<small>Tu en es là</small>':'')+'</span><small>'+etatPaquet('f:'+LK+':'+i)+'</small></button>').join(''); }
+const resumeSommaire=()=>{ const r=lec()[LK], n=titres().length; return finie(r)?'Fiche lue':!r||!r.v.length?pl(n,'partie'):r.v.length+' sur '+n+(r.v.length>1?' lues':' lue'); };
+function poserSommaire(){ const z=$('#view .sheetb'); if(!z||$('.somm')) return; const d=document.createElement('details'); d.className='somm'; d.innerHTML='<summary>'+I.liste+'<b>Sommaire</b><small></small><i class="chv">'+I.chv+'</i></summary><div class="sl"></div>'; z.prepend(d); d.addEventListener('toggle',majSommaire); majSommaire(); }
+function majSommaire(){ const d=$('#view .somm'); if(!d) return; d.querySelector('summary small').textContent=resumeSommaire(); d.querySelector('.sl').innerHTML=lignesSommaire(); }
+function feuilleSommaire(){ if(!LK||titres().length<2) return false; $('#menuin').innerHTML='<div class="mhead"><div><b>Sommaire</b><small>'+resumeSommaire()+'</small></div></div><div class="somm ouv"><div class="sl">'+lignesSommaire()+'</div></div>'; $('#menu').classList.add('on'); return true; }
+/* cartes : la séance reprend à la carte où l'on s'est arrêté */
+const gardee=sp=>/^(f|tout|set)(:|$)/.test(sp);
+function garderSeance(S){ if(!S||!gardee(S.spec)) return; const A=ses(), n=S.q.length;
+  if(S.i>=n){ const a=A[S.spec]; if(S.tmp){ if(a&&a.fin) a.ok=Math.min(a.n,a.ok+S.ok); } else A[S.spec]={fin:1,ok:S.ok,n,d:Date.now()}; } else if(!S.tmp&&S.i>0) A[S.spec]={q:S.q,i:S.i,ok:S.ok,ko:S.ko,d:Date.now(),nom:S.nom,c:S.c}; else return; store.set('bf-ses',A); }
+function reprendreSeance(sp,d){ const a=ses()[sp]; if(!gardee(sp)||!a||a.fin||!(a.i>0)||a.i>=a.q.length||a.q.length!==d.ids.length||a.q.some(x=>!FC.byId[x])) return false; SES={spec:sp,nom:d.nom,c:d.c,q:a.q.slice(),i:a.i,ok:a.ok,ko:a.ko.slice(),flip:false,all:d.ids.slice(),rep:1}; carte(); return true; }
+// première ouverture après la mise à jour : l'arrêt se déduit des cartes déjà répondues, dans l'ordre de la fiche
+function retrouverArrets(){
+  if(store.get('bf-ses',null)) return; const A={}, s=store.get('bf-sues',{}), r=ratees(), R=store.get('bf-srs',{})||{}, vue=i=>s[i]||r[i]||R[i];
+  const un=(sp,C,d)=>{ const q=C.map(c=>c.id), n=q.length; let k=0; while(k<n&&vue(q[k])) k++; if(!k) return; const ko=q.slice(0,k).filter(i=>r[i]), ok=k-ko.length, t=Math.max(1,...q.slice(0,k).map(i=>R[i]?R[i][2]*864e5:1)); A[sp]=k<n?{q,i:k,ok,ko,d:t,nom:d.titre,c:d.id}:{fin:1,ok,n,d:t}; };
+  for(const d of Object.values(FC.decks)){ un('f:'+d.key,d.cards,d); for(const p of new Set(d.cards.map(c=>c.s))) if(p!==undefined) un('f:'+d.key+':'+p,d.cards.filter(c=>c.s===p),d); }
+  store.set('bf-ses',A);
+}
+const texteCartes=(sp,t,n)=>{ const a=ses()[sp]; return a&&!a.fin&&a.i>0?'Reprendre à la carte '+(a.i+1)+' sur '+a.q.length:a&&a.fin?t+' · '+a.ok+' sur '+a.n+(a.ok>1?' sues':' sue'):t+' · '+nb(n); };
+function suiteFiche(sp){ const p=sp.split(':'); if(p[0]!=='f'||!TRK[p[1]+':'+p[2]]) return ''; return '<button class="wide pri" data-suite="'+sp+'">'+(p[3]===undefined?'Retour à la fiche':'Continuer la fiche')+'</button>'; }
+function clicReprise(T){
+  let b; const c=s=>T.closest(s);
+  if((b=c('[data-sec]'))){ const m=$('#menu').classList.contains('on'), s=+b.dataset.sec, r=lec()[LK]; if(m) closeMenu(); setTimeout(()=>allerPartie(s,enCours(r)&&r.s===s?r.o:0,enCours(r)&&r.s===s),m?60:0); return true; }
+  if((b=c('[data-suite]'))){ const p=b.dataset.suite.split(':'), k=p[1]+':'+p[2], h=TRK[k].href; if(p[3]!==undefined){ const n=(lec()[k]||{}).n||99; VISER={k,s:Math.min(+p[3]+1,n-1)}; } if(pile.length>1&&pile[pile.length-2]===h) history.back(); else go(h); return true; }
+  if((b=c('[data-mlue]'))){ closeMenu(); basculerLue(b.dataset.mlue); return true; }
+  if(c('[data-debut]')){ const A=ses(); delete A[SES.spec]; store.set('bf-ses',A); const d=deckIds(SES.spec); commencer(SES.spec,d.ids,d.nom,d.mel,d.c); return true; }
+  if(c('#btitle')) return feuilleSommaire(); return false;
+}
+/* accueil : ce qui est commencé et pas fini */
+function choixEnCours(){
+  const L=lec(), S=ses(), k=Object.keys(L).filter(x=>TRK[x]&&enCours(L[x])).sort((a,b)=>L[b].d-L[a].d)[0], s=Object.keys(S).filter(x=>!S[x].fin&&S[x].i>0).sort((a,b)=>S[b].d-S[a].d)[0]; let h='';
+  if(k) h+=choix({href:TRK[k].href,c:TRK[k].id,over:'Continuer la lecture',t:esc(TRK[k].titre),s:'Partie '+(L[k].s+1)+' sur '+L[k].n});
+  if(s) h+=choix({href:'#/jouer/'+s,c:S[s].c||'set',over:'Cartes en cours',t:esc(S[s].nom||'Cartes'),s:'Carte '+(S[s].i+1)+' sur '+S[s].q.length}); return h;
+}
 /* ---------- répétition espacée (FSRS-6), calée sur la date de l'écrit ---------- */
 let PLAN=null; const EXAMEN=new Date(2027,5,15), FIN_NEUVES=new Date(2027,4,1), JMS=864e5;
 const numJour=d=>{ d=d||new Date(); return Math.floor((d.getTime()-d.getTimezoneOffset()*6e4)/JMS); }, restants=()=>numJour(EXAMEN)-numJour(), midi=s=>new Date(s+'T12:00:00'), jusqua=()=>PLAN?numJour(midi(PLAN.exam))-numJour():-1;
@@ -2074,7 +2174,7 @@ function importer(txt){ // on fusionne : par carte, la révision la plus récent
   let o; try{ o=JSON.parse(txt); if(o.app!=='bacfr') throw 0; }catch(e){ return toast('Ce fichier n’est pas une sauvegarde de l’application'); }
   for(const [k,v] of Object.entries(o.d)){ if(!CLES.test(k)) continue; let n; try{ n=JSON.parse(v); }catch(e){ continue; } const a=store.get(k,null);
     if(k==='bf-srs'&&a){ for(const i in n) if(!a[i]||n[i][2]>a[i][2]||(n[i][2]===a[i][2]&&n[i][4]>a[i][4])) a[i]=n[i]; store.set(k,a); } else if(k==='bf-atelier'&&a){ const vus=new Set(a.map(x=>x.d)); store.set(k,a.concat(n.filter(x=>!vus.has(x.d))).sort((x,y)=>y.d-x.d)); } else if(k==='bf-sets'&&a){ const vus=new Set(a.map(x=>x.id)); store.set(k,a.concat(n.filter(x=>!vus.has(x.id)))); }
-    else if(a&&n&&typeof a==='object'&&typeof n==='object'&&!Array.isArray(a)&&/seen|sues|ratees|liste|reflexes|plan/.test(k)) store.set(k,Object.assign({},n,a)); else if(a===null) store.set(k,n); }
+    else if(a&&n&&typeof a==='object'&&typeof n==='object'&&!Array.isArray(a)&&/seen|sues|ratees|liste|reflexes|plan|lec|posf|ses/.test(k)) store.set(k,Object.assign({},n,a)); else if(a===null) store.set(k,n); }
   const S=store.get('bf-srs',{}), r=store.get('bf-ratees',{}), s=store.get('bf-sues',{}); for(const i in s) if(r[i]) delete r[i]; store.set('bf-ratees',r); seen=store.get('cdd-seen',{}); seenLL=store.get('bf-seen-oral',{}); toast('Progression fusionnée : '+pl(Object.keys(S).length,'carte')); route();
 }
 function rappelCalendrier(){
@@ -2121,7 +2221,7 @@ async function seDeconnecter(){ au.pause(); try{ await kv('readwrite',s=>s.delet
 document.addEventListener('click',e=>{
   if(!K) return; const T=e.target, c=s=>T.closest(s); let b;
   const a=c('a[href^="#"]'); if(a){ const cv=a.querySelector('.cv')||(a.closest('.tr')&&a.closest('.tr').querySelector('.th .cv')); cadreClic=cv?cv.getBoundingClientRect():null; if(cadreClic&&!cadreClic.width) cadreClic=null; }
-  if(clicJour(T)) return;
+  if(clicReprise(T)||clicJour(T)) return;
   if((b=c('[data-tab]'))){ if(body.classList.contains('mini')&&!grand()){ body.classList.remove('mini'); return; } const t=b.dataset.tab, r=ONGLETS.find(o=>o[0]===t)[3]; if(t===ongletActif){ if((location.hash||'#/')===r) window.scrollTo({top:0,behavior:calme()?'auto':'smooth'}); else { sens='onglet'; defil[r]=defil[r]||0; go(r); } } else { sens='onglet'; go(dernier[t]||r); } return; }
   if(c('#tsearch')){ sens='onglet'; if(ongletActif==='recherche'){ const i=$('#rech'); if(i) i.focus(); } go('#/recherche'); return; }
   if(c('#bback')||c('[data-retour]')){ if(pile.length>1) history.back(); else { sens='pop'; go(parent(location.hash)||'#/'); } return; }
@@ -2173,6 +2273,7 @@ async function demarrer(){
   CAT=await lireBin(BUILD.cat); buildTracks(); sanitizePL(); dessinerOnglets(); try{ PLAN=await getJSON('plan'); }catch(e){} reprendreCartes(); majBadge(); if(navigator.storage&&navigator.storage.persist) navigator.storage.persist().catch(()=>{});
   if(!location.hash){ const l=store.get('bf-last',''); if(l&&l!=='#/') history.replaceState(null,'',l); }
   const p=savedPos(); if(p){ if(PL.q[PL.i]!==p.k){ const j=PL.q.indexOf(p.k); if(j>=0) PL.i=j; else { PL.q=contextOf(p.k).slice(); PL.i=PL.q.indexOf(p.k); PL.orig=null; PL.shuffle=false; } savePL(); } load(p.k,false,p.t); }
+  if(!store.get('bf-ses',null)) try{ await loadFlash(); }catch(e){}
   await route(); reprendreAnciens().then(rafraichirCache);
 }
 (async function(){
