@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Kwq297/jfmuBsPJDCjlx0wPXQmeEvQOe3tJRhVdeYxY=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-gkQQ2gEPICQX1CXiB8j8VJVFgB9iZl/anGbixN1/69s=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -942,7 +942,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "e12a775f", "cat": "d/202dd7595784e8d7722bf1df6601c066.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "ebb31cd3", "cat": "d/21c942d8860a4b65c07af8b95f53c3f0.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1054,7 +1054,7 @@ const COV={
   g01:['pirogue','#17605a','#6cc4a8','#e8cc71'],g02:['oeil','#4a2766','#a070d0','#7a48b0'],g03:['boussole','#20406a','#5f98d0','#6dbee7'],g04:['foret','#1b4f2f','#58a866','#ffcf5a'],g05:['roue','#1d5d45','#4ab78f','#fff0b8'],g06:['turban','#1a4f5e','#4aa8b8','#c9ad51'],
   g07:['jardin','#23562a','#74b858','#ffd84f'],g08:['barreaux','#2a2c46','#636a98','#ea7da5'],g09:['pacte','#234a7a','#669ee0','#ffd166'],g10:['bougies','#3a2050','#8658b0','#e6c866'],g11:['egalite','#7a1e4c','#e8609c','#ffe08a'],g12:['frise','#173f50','#4390a8','#ffd166'],
   c01:['loupe','#1f4668','#5a9ed0','#439bc7'],c02:['disques','#24204a','#5a4ea8','#ffd166'],c03:['feuilles','#5d1d32','#b0476a','#ffd66b'],c04:['fleur','#2a1430','#7a3a72','#ff8aa0'],c05:['outils','#502443','#a74f8d','#ab923f'],
-  r01:['bougies','#1d3f52','#4f93ad','#ffd166'],r02:['cle','#4a2440','#a85c8c','#ffe08a'],r03:['frise','#2b3f66','#6c8fd0','#fff0b0'],r04:['boussole','#24506a','#6fb0c8','#ffd98a'],r05:['disques','#1f4d3a','#5fae86','#ffe39a'],r06:['eclats','#5c1f2e','#c0506a','#ffd98a'],m12:['colonnes','#27365e','#6f8ac8','#ffe08a'],travail:['bougies','#22384f','#5f8fb8','#ffe08a'],
+  r01:['bougies','#1d3f52','#4f93ad','#ffd166'],r02:['cle','#4a2440','#a85c8c','#ffe08a'],r03:['frise','#2b3f66','#6c8fd0','#fff0b0'],r04:['boussole','#24506a','#6fb0c8','#ffd98a'],r05:['disques','#1f4d3a','#5fae86','#ffe39a'],r06:['eclats','#5c1f2e','#c0506a','#ffd98a'],m13:['lettre','#4a2438','#a8587c','#ffd84f'],m12:['colonnes','#27365e','#6f8ac8','#ffe08a'],travail:['bougies','#22384f','#5f8fb8','#ffe08a'],
   pre:['micro','#1f2f66','#5f7ce0','#ffd166'],
   douai:['ciel','#10205a','#3f6ad0','#e76a98'],peruvienne:['quipu','#5a2540','#a8587c','#ffd84f'],commentaire:['plume','#1c5145','#4fb092','#ffd166'],oral:['micro','#5a1a4e','#cc5aa8','#ffd166'],
   tout:['cartes','#7a1028','#ff5470','#e6c763'],ratees:['rate','#3a1a5e','#8c56e0','#ffd45c'],reussi:['coche','#1c5a3a','#4fc080','#ffe27a'],liste:['coche','#1d4a6a','#4fa4d8','#ffe27a'],dl:['horizon','#2d3a52','#6f86a8','#fff0c0'],set:['tas','#1d3f6a','#5a96dc','#2f6ab0']
