@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-cefQU4ItkCNVegAUbq4dMx6lwwWmsVsTbSZJ6zi8bDw=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aZ9jan4rFcCbrGEGyvPqOYqWvvcMux692ieq8ekj274=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -964,7 +964,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "830677f6", "cat": "d/21c942d8860a4b65c07af8b95f53c3f0.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "1f31430f", "cat": "d/21c942d8860a4b65c07af8b95f53c3f0.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1238,7 +1238,7 @@ const parent=h=>{ const p=h.replace(/^#\/?/,'').split('/').filter(Boolean);
   if(!p.length) return ''; if(p[0]==='ecrit') return p[2]?'#/ecrit/'+p[1]:p[1]?'#/ecrit':''; if(p[0]==='oral') return p[1]?'#/oral':''; if(p[0]==='oral2') return '#/oral';
   if(p[0]==='jouer'){ const q=(p[1]||'').split(':'); return q[0]==='f'&&TRK[q[1]+':'+q[2]]?TRK[q[1]+':'+q[2]].href:'#/cartes'; } if(p[0]==='set') return '#/cartes'; if(p[0]==='citations'||p[0]==='atelier') return p[1]?'#/'+p[0]:'#/exercices'; if(p[0]==='cartes'||p[0]==='reflexes') return p[1]?'#/reflexes':'#/exercices'; if(p[0]==='apparence'||p[0]==='installer'||(p[0]==='telecharges')) return '#/reglages'; if(p[0]==='reglages'||p[0]==='liste'||p[0]==='plan') return '#/'; return ''; };
 function dessinerOnglets(){
-  const p=[['recherche','Recherche',I.loupe,'#/recherche'],['x0','Plan de révision',I.plan,'#/plan'],['x1','Ma liste de révision',I.liste,'#/liste'],['x2','Téléchargements',I.dl,'#/telecharges'],['x3','Apparence',I.ap,'#/apparence'],['x4','Réglages',I.reg,'#/reglages']];
+  const p=[['recherche','Recherche',I.loupe,'#/recherche'],['x0','Plan de révision',I.plan,'#/plan'],['x1','Ma liste de révision',I.liste,'#/liste'],['x2','Téléchargements',I.dl,'#/telecharges'],['x3','Apparence',I.ap,'#/apparence'],['x4','Réglages',I.reg,'#/reglages']].filter(o=>!BUILD.demo||o[0]!=='x0'&&o[0]!=='x1');
   $('#tabs').innerHTML='<span class="nom" style="display:none">Bac de français</span>'
     +ONGLETS.map(o=>'<button data-tab="'+o[0]+'">'+o[2]+'<span>'+o[1]+'</span></button>').join('')
     +p.map((o,i)=>(i===1?'<span class="sep" style="display:none">Outils</span>':'')+'<button class="plus" style="display:none" data-go="'+o[3]+'" data-tabx="'+o[0]+'">'+o[2]+'<span>'+o[1]+'</span></button>').join('');
@@ -2270,7 +2270,7 @@ document.addEventListener('copy',e=>{ if(!e.target.matches||!e.target.matches('i
 
 /* ---------- démarrage ---------- */
 async function demarrer(){
-  CAT=await lireBin(BUILD.cat); buildTracks(); sanitizePL(); dessinerOnglets(); try{ PLAN=await getJSON('plan'); }catch(e){} reprendreCartes(); majBadge(); if(navigator.storage&&navigator.storage.persist) navigator.storage.persist().catch(()=>{});
+  CAT=await lireBin(BUILD.cat); buildTracks(); sanitizePL(); dessinerOnglets(); if(CAT.fichiers.plan) try{ PLAN=await getJSON('plan'); }catch(e){} reprendreCartes(); majBadge(); if(navigator.storage&&navigator.storage.persist) navigator.storage.persist().catch(()=>{});
   if(!location.hash){ const l=store.get('bf-last',''); if(l&&l!=='#/') history.replaceState(null,'',l); }
   const p=savedPos(); if(p){ if(PL.q[PL.i]!==p.k){ const j=PL.q.indexOf(p.k); if(j>=0) PL.i=j; else { PL.q=contextOf(p.k).slice(); PL.i=PL.q.indexOf(p.k); PL.orig=null; PL.shuffle=false; } savePL(); } load(p.k,false,p.t); }
   if(!store.get('bf-ses',null)) try{ await loadFlash(); }catch(e){}
