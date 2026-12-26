@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dXl8mfFfVqyKYAeykObxiUhXaCxHsGk0/g8yV+5/nHU=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-/ADg45M4dDElbnstEQPlYtd1gpARTAniVFkSKcdd7f4=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -758,7 +758,7 @@ body.scrolled #btitle{cursor:pointer;pointer-events:auto;line-height:44px}
 .dlet{padding:24px 0 2px;font:var(--hw) 24px/1 var(--fh);color:var(--accent)}
 .alph{display:flex;flex-wrap:wrap;gap:2px;margin:6px -8px 0}.alph button{min-width:38px;height:38px;border-radius:10px;font-size:16px;font-weight:600;color:var(--accent)}.alph button:active{background:var(--fill)}
 
-.dm-mr{display:block;padding:12px 0;border-bottom:var(--bw) solid var(--rule);color:inherit;text-decoration:none}.dm-mr:active{opacity:.6}
+.dm-mr{display:flex;align-items:center;gap:2px;border-bottom:var(--bw) solid var(--rule)}.dm-mr>a{flex:1;min-width:0;padding:12px 0;color:inherit;text-decoration:none}.dm-mr>a:active{opacity:.6}
 .dm-mr b{display:block;font-size:17px;font-weight:600;color:var(--ink)}.dm-mr small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px;font-size:14px;line-height:1.4;color:var(--muted)}
 .dm-mch{display:flex;flex-wrap:wrap;gap:8px;padding:0 20px}.dm-mch a{display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border-radius:19px;background:var(--fill);color:var(--ink);font-size:15.5px;text-decoration:none}
 .dm-mo{padding:16px 0 18px;border-bottom:var(--bw) solid var(--rule)}.dm-mo h2{margin:0 0 8px;font:var(--hw) 19px/1.3 var(--fh);color:var(--ink)}.dm-mo h2 small{margin-left:8px;font:400 14.5px/1.3 var(--fu);color:var(--muted)}
@@ -767,6 +767,14 @@ body.scrolled #btitle{cursor:pointer;pointer-events:auto;line-height:44px}
 .dm-my{margin:8px 0 0;font-size:15px;line-height:1.5;color:var(--ink)}.dm-my span{color:var(--muted)}.dm-my a{color:var(--accent);text-decoration:none}
 .dm-lit .dm-mn{margin:10px 0 6px;font-size:14.5px;color:var(--muted)}.dm-lit .dm-ms{display:flex;gap:10px;margin:0 0 10px}.dm-lit .dm-ms>b{flex:0 0 14px;color:var(--muted);font-size:15px;line-height:1.6}.dm-lit .dm-ms>div{flex:1;min-width:0}.dm-lit .dm-ms p{margin:0;font-size:16px;line-height:1.5;color:var(--ink)}.dm-lit .dx{border-left-color:var(--accent)}
 .dlist,.dlist *,#view h1.big,.dm-mch a{overflow-wrap:anywhere;min-width:0}
+
+.dm-fv,.dm-hx{flex:0 0 44px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--muted);border-radius:50%}.dm-fv svg{width:23px;height:23px}.dm-hx svg{width:18px;height:18px}
+.dm-fv.on{color:var(--accent)}.dm-fv.on svg,.dm-fb.on svg{fill:currentColor}.dm-fv:active{transform:scale(.86)}.dm-fv{transition:transform .2s var(--out)}
+.de{position:relative}.de>.dm-fv{position:absolute;top:6px;right:-10px}.de h3{padding-right:38px}
+.dm-fb svg{width:21px;height:21px}.dm-id{margin:14px 0 6px}.dm-id label{display:block;margin:0 0 7px;font-size:14.5px;font-weight:600;color:var(--ink)}.dm-id .champ{font-size:16.5px;line-height:1.45}
+.dm-fi{border-bottom:var(--bw) solid var(--rule);padding-bottom:8px}.dm-fi .dm-mr{border-bottom:0}.dm-fi .dm-mr>a{padding-bottom:4px}.dm-fi small{-webkit-line-clamp:4;font-size:15px;color:var(--ink)}.dm-mod{min-height:36px;font-size:14.5px;font-weight:500;color:var(--accent)}
+.dm-ar ol{margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.6}.dm-ar a{color:var(--accent)}.dm-ar .champ{margin:12px 0}
+.dm-at{padding:4px 0 10px;font-size:16px;line-height:1.55;color:var(--ink)}.dm-at p{margin:0 0 10px}
 /* ==================== 20 thèmes ==================== */
 @media (prefers-color-scheme:dark){[data-t="studio"]{--bg:#0b0b0d;--ink:#f4f4f6;--muted:#98989f;--rule:rgba(120,120,128,.32);--card:#1b1b1e;--raise:#1f1f23;--accent:#ef8ba6;--onacc:#1a0a10;--fill:rgba(118,118,128,.25);--glassb:rgba(255,255,255,.12);--gsh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
 [data-t="nuit"]{--bg:#0d0e12;--ink:#ececf1;--muted:#8d90a0;--rule:rgba(140,145,170,.2);--card:#181a21;--raise:#1d2028;--accent:#b9bfe6;--onacc:#12142a;--fill:rgba(140,145,170,.17);--pl:#15171f;--c1:#232737;--c2:#d9dcec;--c3:#8f97cf}
@@ -987,7 +995,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "72162ff8", "cat": "d/95818d9c3569cc9cd3ace03967088a48.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "17171746", "cat": "d/95818d9c3569cc9cd3ace03967088a48.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1532,7 +1540,7 @@ async function loadFlash(){
     const wid=nom.slice(6), D=await getJSON(nom), w=oeuvre(wid);
     for(const f of D.fiches){ const d={key:wid+':'+f.id,wid,work:w?w.titre:wid,id:f.id,tag:f.tag,titre:f.titre,kind:f.kind,cards:f.cards}; decks[d.key]=d; for(const c of f.cards) byId[c.id]=Object.assign({deck:d},c); }
   }
-  FC={decks,byId}; retrouverArrets(); return FC;
+  FC={decks,byId}; poserFav(); retrouverArrets(); return FC;
 }
 const ratees=()=>store.get('bf-ratees',{}), sets=()=>store.get('bf-sets',[]), nb=n=>pl(n,'carte');
 const idsOf=ds=>ds.reduce((a,d)=>a.concat(d.cards.map(c=>c.id)),[]);
@@ -1542,6 +1550,7 @@ function deckIds(spec){
   if(p[0]==='tout') return {nom:p[1]?(oeuvre(p[1])||{}).titre:'Toutes les cartes',ids:idsOf(all.filter(d=>!p[1]||d.wid===p[1])),mel:true,c:p[1]||'tout'};
   if(p[0]==='jour') return {nom:'Aujourd’hui',ids:cartesDuJour(),mel:false,c:'set'};
   if(p[0]==='fin'){ const d=FC.decks[p[1]+':'+p[2]]; return d?{nom:d.titre,ids:melanger(d.cards.map(c=>c.id)).slice(0,3),mel:false,c:d.id}:null; }
+  if(p[0]==='fav') return {nom:'Mes mots',ids:idsFav(),mel:true,c:'set'};
   if(p[0]==='ratees') return {nom:'Mes ratées',ids:Object.keys(ratees()).filter(i=>FC.byId[i]),mel:true,c:'ratees'};
   if(p[0]==='set'){ const s=sets().find(x=>x.id===p[1]); return s?{nom:s.nom,ids:idsOf(s.decks.map(k=>FC.decks[k]).filter(Boolean)),mel:true,c:'set'}:null; }
   if(p[0]==='f'){ const d=FC.decks[p[1]+':'+p[2]]; if(!d) return null; return {nom:d.titre,ids:(p[3]===undefined?d.cards:d.cards.filter(c=>c.s===+p[3])).map(c=>c.id),mel:false,c:d.id}; }
@@ -1562,7 +1571,7 @@ function carte(ent){
   const c=FC.byId[S.q[S.i]];
   el.innerHTML='<div class="fc-top"><span>'+(S.i+1)+' sur '+n+(S.rep?' · reprise':'')+'</span>'+(S.rep?'<button class="btn" data-debut="1">Depuis le début</button>':'<button class="btn" data-fc="mel">'+I.shuf.replace('<svg','<svg width="17" height="17"')+'Mélanger</button>')+'</div><div class="prog"><i style="width:'+S.i/n*100+'%"></i></div>'
     +'<div class="fc-scene"><div class="fc-vol" id="vol"><div class="fc-card" id="fcc" role="button" tabindex="0" aria-label="Retourner la carte"><div class="f"><span class="fs">'+esc(c.deck.titre)+'</span><span class="fq">'+c.q+'</span><span class="fh">Réponds de tête, puis touche la carte</span></div><div class="f bk"><span class="rq">'+c.q+'</span><span class="fa">'+c.a+'</span></div></div></div></div>'
-    +'<div class="fc-btns" id="fcb"></div><p class="hint" style="text-align:center"><a href="#/ecrit/'+c.deck.wid+'/'+c.deck.id+'">Relire la fiche</a></p>';
+    +'<div class="fc-btns" id="fcb"></div><p class="hint" style="text-align:center">'+(c.deck.wid==='mots'?'<a href="'+hFav(c.id)+'">Voir l’article</a>':'<a href="#/ecrit/'+c.deck.wid+'/'+c.deck.id+'">Relire la fiche</a>')+'</p>';
   espaces(el); boutonsCarte(); if(ent&&!calme()) $('#vol').animate([{transform:'scale(.94)',opacity:0},{transform:'none',opacity:1}],{duration:240,easing:OUT}); glisserCarte();
 }
 function boutonsCarte(){ $('#fcb').innerHTML=SES.flip?'<button data-fc="rate">Raté</button><button class="ok" data-fc="su">Je savais</button>':'<button data-fc="flip">Voir la réponse</button>'; }
@@ -1594,13 +1603,13 @@ async function pageExercices(){
   racinePage('<h1 class="big">Exercices</h1>'+(TH.id==='opale'?'':jauge())
     +'<div class="grp" style="margin-top:16px"><a href="#/jouer/jour">'+I.cartes+'<span>Cartes du jour<small>'+(resteJour().t?nb(resteJour().t)+', environ '+resteJour().min+' min':'Terminé pour aujourd’hui')+'</small></span><i class="chv">'+I.chv+'</i></a><a href="#/citations">'+I.txt+'<span>Citations<small>À écrire de mémoire</small></span><i class="chv">'+I.chv+'</i></a><a href="#/atelier">'+I.chr+'<span>Atelier chronométré<small>Plan, introduction, sous-partie, copie entière</small></span><i class="chv">'+I.chv+'</i></a></div>'
     +sech('Réflexes','#/reflexes')+'<div class="hs">'+choix({href:'#/reflexes/hasard',c:'m11',over:'Au hasard',t:'N’importe quel sujet',s:pl(R.sujets.length,'sujet')})+R.oeuvres.map(o=>choix({href:'#/reflexes/hasard-'+o.id,c:o.id,over:'Dissertation',t:esc(o.nom),s:pl(R.sujets.filter(s=>s.o===o.id).length,'sujet')})).join('')+'</div>'
-    +sech('Flashcards','#/cartes')+'<div class="hs">'+choix({href:'#/jouer/ratees',c:'ratees',over:'À revoir',t:'Mes ratées',s:nb(nr)})+choix({href:'#/jouer/tout',c:'tout',over:'Tout d’un coup',t:'Toutes les cartes',s:nb(idsOf(ds).length)})
+    +sech('Flashcards','#/cartes')+'<div class="hs">'+choix({href:'#/jouer/ratees',c:'ratees',over:'À revoir',t:'Mes ratées',s:nb(nr)})+(idsFav().length?choix({href:'#/jouer/fav',c:'set',over:'Dictionnaire',t:'Mes mots',s:texteCartes('fav','Réviser',idsFav().length)}):'')+choix({href:'#/jouer/tout',c:'tout',over:'Tout d’un coup',t:'Toutes les cartes',s:nb(idsOf(ds).length)})
     +Object.keys(CAT.fichiers).filter(x=>x.startsWith('flash/')).map(x=>x.slice(6)).map(w=>choix({href:'#/jouer/tout:'+w,c:w,over:'Par œuvre',t:esc(oeuvre(w).titre),s:nb(idsOf(ds.filter(d=>d.wid===w)).length)})).join('')+'</div>');
 }
 const mosDe=ids=>mosaic(ids.map(k=>(FC.decks[k]||{}).id).filter(Boolean));
 async function pageCartes(){
   await loadFlash(); const ds=Object.values(FC.decks); sansHeros(); barre('Flashcards'); const nr=Object.keys(ratees()).filter(i=>FC.byId[i]).length;
-  let h='<h1 class="big">Flashcards</h1><div class="grid">'+tuile('#/jouer/tout',cover('tout'),'Toutes les cartes',nb(idsOf(ds).length))+tuile('#/jouer/ratees',cover('ratees'),'Mes ratées',nb(nr))+'</div>'+sech('Mes sets')+'<div class="grid">'
+  let h='<h1 class="big">Flashcards</h1><div class="grid">'+tuile('#/jouer/tout',cover('tout'),'Toutes les cartes',nb(idsOf(ds).length))+tuile('#/jouer/ratees',cover('ratees'),'Mes ratées',nb(nr))+(idsFav().length?tuile('#/jouer/fav',cover('set'),'Mes mots',nb(idsFav().length)):'')+'</div>'+sech('Mes sets')+'<div class="grid">'
     +sets().map(s=>'<div class="tile"><a href="#/jouer/set:'+s.id+'">'+mosDe(s.decks)+'</a><b>'+esc(s.nom)+'</b><small>'+nb(idsOf(s.decks.map(k=>FC.decks[k]).filter(Boolean)).length)+' · <a href="#/set/'+s.id+'">Modifier</a></small></div>').join('')
     +tuile('#/set/nouveau','<span class="cv plus">'+I.plus+'</span>','Nouveau set','Combine des fiches')+'</div>';
   const g={}; for(const d of ds) (g[d.wid]=g[d.wid]||[]).push(d);
@@ -1666,7 +1675,7 @@ let PL=store.get('bf-player',null)||{q:[],i:0,shuffle:false,orig:null,repeat:'of
 const savePL=()=>store.set('bf-player',PL);
 function sanitizePL(){ PL.q=(PL.q||[]).filter(k=>TRK[k]); PL.orig=PL.orig?PL.orig.filter(k=>TRK[k]):null; PL.i=Math.max(0,Math.min(PL.i|0,PL.q.length-1)); PL.shuffle=!!PL.shuffle; if(!['off','all','one'].includes(PL.repeat)) PL.repeat='off'; }
 const curRate=()=>store.get('bf-rate',store.get('cdd-rate',1)), rateTxt=()=>(curRate()+'').replace('.',',')+'×', RATES=[1,1.15,1.3,1.5,.9];
-function toast(msg,btn,fn){ const t=$('#toast'); t.innerHTML='<span>'+esc(msg)+'</span>'+(btn?'<button>'+esc(btn)+'</button>':''); if(btn) t.querySelector('button').onclick=()=>{ t.classList.remove('on'); fn(); }; t.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('on'),btn?(btn==='Annuler'?4500:12000):2200); }
+function toast(msg,btn,fn){ const t=$('#toast'); t.innerHTML='<span>'+esc(msg)+'</span>'+(btn?'<button>'+esc(btn)+'</button>':''); if(btn) t.querySelector('button').onclick=()=>{ t.classList.remove('on'); fn(); }; t.classList.add('on'); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove('on'),btn?(btn==='Annuler'||btn==='Voir'?4000:12000):2200); }
 function setMeta(){ const t=TRK[cur]; if(!t||!('mediaSession' in navigator)) return; const ci=chapAt(t,au.currentTime||0);
   try{ navigator.mediaSession.metadata=new MediaMetadata({title:t.titre+(ci>=0?' · '+t.chapitres[ci].court:''),artist:nomGroupe(t.group),album:'Bac de français',artwork:[{src:'icon-512.png',sizes:'512x512',type:'image/png'}]}); }catch(e){} }
 const swPret=()=>'serviceWorker' in navigator&&!!navigator.serviceWorker.controller;
@@ -2027,7 +2036,7 @@ function poserSommaire(){ const z=$('#view .sheetb'); if(!z||$('.somm')) return;
 function majSommaire(){ const d=$('#view .somm'); if(!d) return; d.querySelector('summary small').textContent=resumeSommaire(); d.querySelector('.sl').innerHTML=lignesSommaire(); }
 function feuilleSommaire(){ if(!LK||titres().length<2) return false; $('#menuin').innerHTML='<div class="mhead"><div><b>Sommaire</b><small>'+resumeSommaire()+'</small></div></div><div class="somm ouv"><div class="sl">'+lignesSommaire()+'</div></div>'; $('#menu').classList.add('on'); return true; }
 /* cartes : la séance reprend à la carte où l'on s'est arrêté */
-const gardee=sp=>/^(f|tout|set)(:|$)/.test(sp);
+const gardee=sp=>/^(f|tout|set|fav)(:|$)/.test(sp);
 function garderSeance(S){ if(!S||!gardee(S.spec)) return; const A=ses(), n=S.q.length;
   if(S.i>=n){ const a=A[S.spec]; if(S.tmp){ if(a&&a.fin) a.ok=Math.min(a.n,a.ok+S.ok); } else A[S.spec]={fin:1,ok:S.ok,n,d:Date.now()}; } else if(!S.tmp&&S.i>0) A[S.spec]={q:S.q,i:S.i,ok:S.ok,ko:S.ko,d:Date.now(),nom:S.nom,c:S.c}; else return; store.set('bf-ses',A); }
 function reprendreSeance(sp,d){ const a=ses()[sp]; if(!gardee(sp)||!a||a.fin||!(a.i>0)||a.i>=a.q.length||a.q.length!==d.ids.length||a.q.some(x=>!FC.byId[x])) return false; SES={spec:sp,nom:d.nom,c:d.c,q:a.q.slice(),i:a.i,ok:a.ok,ko:a.ko.slice(),flip:false,all:d.ids.slice(),rep:1}; carte(); return true; }
@@ -2074,13 +2083,13 @@ function reviser(c,g,r){ // c = [stabilité, difficulté, jour vu, jour dû, nom
   return [+s.toFixed(3),+d.toFixed(3),j,j+(g<3?1:iv),(c?c[4]:0)+1];
 }
 const etatJour=()=>{ const e=store.get('bf-jour',null); return e&&e.j===numJour()?e:{j:numJour(),n:0,r:0,cit:0}; };
-function noterSrs(id,su,w){ const R=srs(), e=etatJour(); if(!R[id]) { if(id.startsWith('cit:')) e.cit++; else e.n++; } e.r++; R[id]=reviser(R[id],su?3:1,echeance(w)); store.set('bf-srs',R); store.set('bf-jour',e); majBadge(); }
+function noterSrs(id,su,w){ const R=srs(), e=etatJour(); if(!R[id]) { if(id.startsWith('cit:')) e.cit++; else if(!id.startsWith('mot:')) e.n++; } e.r++; R[id]=reviser(R[id],su?3:1,echeance(w)); store.set('bf-srs',R); store.set('bf-jour',e); majBadge(); }
 function reprendreCartes(){ // cartes déjà travaillées avant la répétition espacée : réparties sur sept jours
   if(store.get('bf-srs',null)) return; const R={}, j=numJour(); Object.keys(store.get('bf-sues',{})).forEach((id,i)=>{ R[id]=[FW[2],5,j-1,j+1+i%7,1]; }); Object.keys(ratees()).forEach(id=>{ R[id]=[FW[0],7,j-1,j,1]; }); store.set('bf-srs',R);
 }
-function quotaNeuves(){ const c=store.get('bf-neuves',0); if(c) return c; if(jusqua()>1) return PLAN.neuves; if(jusqua()===1||jusqua()===0) return 0; const reste=(CAT.nbCartes||0)-Object.keys(srs()).filter(i=>!i.startsWith('cit:')).length, j=numJour(FIN_NEUVES)-numJour(); return reste<=0?0:borne(Math.ceil(reste/Math.max(1,j)),5,20); }
+function quotaNeuves(){ const c=store.get('bf-neuves',0); if(c) return c; if(jusqua()>1) return PLAN.neuves; if(jusqua()===1||jusqua()===0) return 0; const reste=(CAT.nbCartes||0)-Object.keys(srs()).filter(i=>!/^(cit|mot):/.test(i)).length, j=numJour(FIN_NEUVES)-numJour(); return reste<=0?0:borne(Math.ceil(reste/Math.max(1,j)),5,20); }
 const dues=()=>{ const R=srs(), j=numJour(); return Object.keys(R).filter(i=>R[i][3]<=j&&!i.startsWith('cit:')); };
-function resteJour(){ const e=etatJour(), d=dues().length, vus=Object.keys(srs()).filter(i=>!i.startsWith('cit:')).length, n=Math.max(0,Math.min(quotaNeuves()-e.n,(CAT.nbCartes||0)-vus)); return {d,n,t:d+n,min:Math.max(1,Math.round((d*14+n*28)/60))}; }
+function resteJour(){ const e=etatJour(), d=dues().length, vus=Object.keys(srs()).filter(i=>!/^(cit|mot):/.test(i)).length, n=Math.max(0,Math.min(quotaNeuves()-e.n,(CAT.nbCartes||0)-vus)); return {d,n,t:d+n,min:Math.max(1,Math.round((d*14+n*28)/60))}; }
 function cartesDuJour(){
   const R=srs(), j=numJour(), D=dues().filter(i=>FC.byId[i]).sort((a,b)=>rappel(j-R[a][2],R[a][0])-rappel(j-R[b][2],R[b][0])), n=resteJour().n, N=[];
   if(jusqua()>0) for(const i of PLAN.ordre) for(const d of Object.values(FC.decks)) if(d.id===i) for(const c of d.cards) if(N.length<n&&!R[c.id]) N.push(c.id); // avant la dissertation, l'essentiel d'abord
@@ -2199,7 +2208,8 @@ function importer(txt){ // on fusionne : par carte, la révision la plus récent
   let o; try{ o=JSON.parse(txt); if(o.app!=='bacfr') throw 0; }catch(e){ return toast('Ce fichier n’est pas une sauvegarde de l’application'); }
   for(const [k,v] of Object.entries(o.d)){ if(!CLES.test(k)) continue; let n; try{ n=JSON.parse(v); }catch(e){ continue; } const a=store.get(k,null);
     if(k==='bf-srs'&&a){ for(const i in n) if(!a[i]||n[i][2]>a[i][2]||(n[i][2]===a[i][2]&&n[i][4]>a[i][4])) a[i]=n[i]; store.set(k,a); } else if(k==='bf-atelier'&&a){ const vus=new Set(a.map(x=>x.d)); store.set(k,a.concat(n.filter(x=>!vus.has(x.d))).sort((x,y)=>y.d-x.d)); } else if(k==='bf-sets'&&a){ const vus=new Set(a.map(x=>x.id)); store.set(k,a.concat(n.filter(x=>!vus.has(x.id)))); }
-    else if(a&&n&&typeof a==='object'&&typeof n==='object'&&!Array.isArray(a)&&/seen|sues|ratees|liste|reflexes|plan|lec|posf|ses/.test(k)) store.set(k,Object.assign({},n,a)); else if(a===null) store.set(k,n); }
+    else if(k==='bf-hist'&&a){ const vus=new Set(a.map(x=>x.w)); store.set(k,a.concat(n.filter(x=>!vus.has(x.w))).sort((x,y)=>y.t-x.t)); }
+    else if(a&&n&&typeof a==='object'&&typeof n==='object'&&!Array.isArray(a)&&/seen|sues|ratees|liste|reflexes|plan|lec|posf|ses|fav/.test(k)) store.set(k,Object.assign({},n,a)); else if(a===null) store.set(k,n); }
   const S=store.get('bf-srs',{}), r=store.get('bf-ratees',{}), s=store.get('bf-sues',{}); for(const i in s) if(r[i]) delete r[i]; store.set('bf-ratees',r); seen=store.get('cdd-seen',{}); seenLL=store.get('bf-seen-oral',{}); toast('Progression fusionnée : '+pl(Object.keys(S).length,'carte')); route();
 }
 function rappelCalendrier(){
@@ -2223,15 +2233,15 @@ function clicJour(T){
 
 /* ---------- dictionnaire ---------- */
 let DIC=null, dc='tout', dq='', dn=0;
-const DSEC=[['tout','Tous les mots'],['mots','Mots du programme'],['lettres','Littérature'],['hist','Histoire'],['mouv','Mouvements'],['aut','Auteurs']];
+const DSEC=[['tout','Tous les mots'],['fav','Mes mots'],['hst','Historique'],['mots','Mots du programme'],['lettres','Littérature'],['hist','Histoire'],['mouv','Mouvements'],['aut','Auteurs']];
 async function chargerDico(){ if(DIC) return DIC; if(!CAT.fichiers.dico) return null; const D=await getJSON('dico'); D.e.forEach((x,i)=>{ x.i=i; x.k=norm(x.t); x.r=norm([x.t,x.n,x.d,x.o,x.p,x.e,x.s].filter(Boolean).join(' ')); }); return DIC=D; }
-const entree=x=>'<div class="de" id="e'+x.i+'"><h3>'+x.t+(x.n?' <i>'+x.n+'</i>':'')+'</h3><p>'+x.d+'</p>'+(x.e?'<div class="dx">«\u00a0'+x.e+'\u00a0»<small>'+(x.s||'')+'</small></div>':'')+(x.o?'<p class="do">'+x.o+'</p>':'')+(x.p?'<p class="dp">'+x.p+'</p>':'')+(x.u?'<a class="dl" href="https://www.cnrtl.fr/definition/'+encodeURI(x.u)+'" target="_blank" rel="noopener noreferrer">Article du CNRTL</a>':'')+'</div>';
+const entree=x=>'<div class="de" id="e'+x.i+'">'+etoile(nu(x.t),x.i)+'<h3>'+x.t+(x.n?' <i>'+x.n+'</i>':'')+'</h3><p>'+x.d+'</p>'+(x.e?'<div class="dx">«\u00a0'+x.e+'\u00a0»<small>'+(x.s||'')+'</small></div>':'')+(x.o?'<p class="do">'+x.o+'</p>':'')+(x.p?'<p class="dp">'+x.p+'</p>':'')+(x.u?'<a class="dl" href="https://www.cnrtl.fr/definition/'+encodeURI(x.u)+'" target="_blank" rel="noopener noreferrer">Article du CNRTL</a>':'')+'</div>';
 function trouverDico(n){ // le mot d'abord, puis ce qui le contient, puis les définitions
   const a=[],b=[],c=[]; for(const x of DIC.e){ if(x.k===n||x.k.startsWith(n)) a.push(x); else if(x.k.includes(n)) b.push(x); else if(x.r.includes(n)) c.push(x); } a.sort((x,y)=>x.k.length-y.k.length); return a.concat(b,c); }
 async function pageDico(a){
   await chargerDico(); if(!DIC) return go('#/'); let cible=null; if(sens!=='pop'&&sens!=='onglet') dq='';
   if(a){ if(DSEC.some(s=>s[0]===a)){ dc=a; dq=''; } else if(/^e\d+$/.test(a)&&DIC.e[+a.slice(1)]){ cible=DIC.e[+a.slice(1)]; dc=cible.c; dq=''; } }
-  sansHeros(); barre('Dictionnaire');
+  sansHeros(); barre('Dictionnaire'); if(dc==='fav') await loadFlash();
   page('<h1 class="big">Dictionnaire</h1><p class="lead">'+(CAT.mots?CAT.mots.n.toLocaleString('fr-FR')+' mots et locutions du français, et ':'')+DIC.e.length+' entrées pour ton programme : notions, histoire, auteurs.</p>'
     +'<label class="field">'+I.loupe+'<input id="dqi" type="search" placeholder="Un mot, une date, un auteur" autocomplete="off" enterkeyhint="search" value="'+esc(dq)+'"></label><div class="seg">'+DSEC.filter(s=>CAT.mots||s[0]!=='tout').map(s=>'<button data-dc="'+s[0]+'">'+s[1]+'</button>').join('')+'</div><div id="dlst"></div>'
     +'<div id="dbas"></div>');
@@ -2239,8 +2249,9 @@ async function pageDico(a){
 }
 function listeDico(){
   const z=$('#dlst'); if(!z) return; const n=norm(dq); $$('[data-dc]').forEach(b=>b.classList.toggle('on',!n&&b.dataset.dc===dc)); let h='';
-  const bas=$('#dbas'); bas.innerHTML=!n&&dc!=='tout'?'<div class="pad" style="margin-top:26px"><button class="wide" data-dpdf="1">'+I.dl+'Télécharger le programme en PDF</button><p class="hint">Ces définitions sont rédigées pour ton programme, d’après les sens du CNRTL.</p></div>':'';
+  const bas=$('#dbas'); bas.innerHTML=!n&&!['tout','fav','hst'].includes(dc)?'<div class="pad" style="margin-top:26px"><button class="wide" data-dpdf="1">'+I.dl+'Télécharger le programme en PDF</button><p class="hint">Ces définitions sont rédigées pour ton programme, d’après les sens du CNRTL.</p></div>':'';
   if(!n&&dc==='tout'){ dn++; accueilMots(z); return; }
+  if(!n&&dc==='fav') return vueFav(z); if(!n&&dc==='hst') return vueHist(z);
   if(n&&CAT.mots){ resultatsMots(z,n); return; }
   if(n.length>=2){ const L=trouverDico(n); z.innerHTML=L.length?'<div class="dlist">'+L.slice(0,40).map(entree).join('')+'</div>'+(L.length>40?'<p class="hint pad">'+(L.length-40)+' autres résultats : précise ta recherche.</p>':''):'<p class="empty">Aucune entrée ne contient « '+esc(dq)+' ».</p>'; espaces(z); return; }
   const L=DIC.e.filter(x=>x.c===dc); let l='';
@@ -2252,10 +2263,11 @@ function clicDico(T){
   let b; const c=s=>T.closest(s);
   if((b=c('[data-dc]'))){ dc=b.dataset.dc; dq=''; $('#dqi').value=''; listeDico(); return true; }
   if((b=c('[data-dlet]'))){ const e=document.getElementById('l-'+b.dataset.dlet); window.scrollTo({top:e.getBoundingClientRect().top+scrollY-76,behavior:calme()?'auto':'smooth'}); return true; }
+  if(clicMots(T)) return true;
   if((b=c('[data-dhl]'))){ b.dataset.dhl==='x'?oterMots():garderMots(); return true; }
   if((b=c('[data-dpdf]'))){ pdfDico(b); return true; } return false;
 }
-let tDic; document.addEventListener('input',e=>{ if(e.target.id==='dqi'){ dq=e.target.value; clearTimeout(tDic); tDic=setTimeout(listeDico,90); } });
+let tDic; document.addEventListener('input',e=>{ if(e.target.id==='dqi'){ dq=e.target.value; clearTimeout(tDic); tDic=setTimeout(listeDico,90); } else if(e.target.dataset.idee) garderIdee(e.target.dataset.idee,e.target.value); });
 
 /* ---------- tous les mots : Wiktionnaire et Littré, par morceaux ---------- */
 const CMOTS='dicofr-v1', cleMot=s=>s.toLowerCase().replace(/œ/g,'oe').replace(/æ/g,'ae').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim(), MO=new Map();
@@ -2271,20 +2283,21 @@ async function chercherMots(n){ // mots exacts, formes conjuguées ou accordées
   const F=[]; for(const [b,s] of d.f) if(s.split('|').some(x=>cleMot(x)===n)) F.push(b);
   P.sort((a,b)=>(b.k===n)-(a.k===n)||!!b[2]-!!a[2]||a.k.length-b.k.length||(a.k<b.k?-1:1)); return {P,F,d};
 }
-const premier=e=>e[1].length?e[1][0][2][0][0]:e[2]&&e[2][0]?(e[2][0][1].find(x=>x[1])||[])[1]||'':'';
-const ligneMot=e=>'<a class="dm-mr" href="'+hMot(e[0])+'"><b>'+esc(e[0])+'</b><small>'+(e[1].length?apo(e[1][0][0])+' · ':'')+apo(premier(e))+'</small></a>';
+const nette=s=>s.replace(/^[\s,;:.]+(?=\S)/,''), premier=e=>e[1].length?nette(e[1][0][2][0][0]):e[2]&&e[2][0]?(e[2][0][1].find(x=>x[1])||[])[1]||'':'';
+const ligne=(w,h,s,x)=>'<div class="dm-mr"><a href="'+h+'"><b>'+esc(w)+'</b><small>'+s+'</small></a>'+(x||'')+'</div>';
+const ligneMot=e=>ligne(e[0],hMot(e[0]),(e[1].length?apo(e[1][0][0])+' · ':'')+apo(premier(e)),etoile(e[0]));
 const horsLigne=()=>'<p class="empty">Ce mot n’est pas encore sur ton appareil. Reconnecte-toi, ou garde le dictionnaire complet hors ligne.</p>';
 async function resultatsMots(z,n){
   const t=++dn, k=cleMot(dq), Q=n.length>1?trouverDico(n):[], A=Q.filter(x=>x.k.includes(n)).slice(0,3); let h=A.length?sech('Dans ton programme')+'<div class="dlist">'+A.map(entree).join('')+'</div>':'';
   try{ const {P,F}=k?await chercherMots(k):{P:[],F:[]}; if(t!==dn) return; if(k.length<2) P.splice(0,P.length,...P.filter(e=>e.k===k));
-    if(F.length) h+=sech('Forme de')+'<div class="dlist">'+F.slice(0,4).map(b=>'<a class="dm-mr" href="'+hMot(b)+'"><b>'+esc(b)+'</b><small>« '+esc(dq.trim())+' » en est une forme</small></a>').join('')+'</div>';
+    if(F.length) h+=sech('Forme de')+'<div class="dlist">'+F.slice(0,4).map(b=>ligne(b,hMot(b),'« '+esc(dq.trim())+' » en est une forme',etoile(b))).join('')+'</div>';
     if(P.length) h+=sech('Tous les mots')+'<div class="dlist">'+P.slice(0,30).map(ligneMot).join('')+'</div>';
   }catch(e){ if(t!==dn) return; h+=horsLigne(); }
   const R=Q.filter(x=>!A.includes(x)).slice(0,12); if(R.length) h+=sech('Cité dans ton programme')+'<div class="dlist">'+R.map(entree).join('')+'</div>';
   z.innerHTML=h||'<p class="empty">Aucun mot ne commence par « '+esc(dq)+' ».</p>'; espaces(z);
 }
 async function accueilMots(z){
-  const H=store.get('bf-mots',[]), t=dn; z.innerHTML=(H.length?sech('Derniers mots cherchés')+'<div class="dm-mch">'+H.map(w=>'<a href="'+hMot(w)+'">'+esc(w)+'</a>').join('')+'</div>':'')+'<div class="pad" style="margin-top:24px" id="dhl"></div><p class="lead" style="margin-top:14px">Définitions et exemples du Wiktionnaire ; citations d’auteurs classiques du Littré. Chaque mot renvoie aussi à son article du CNRTL.</p>'; peindreHL();
+  const H=hist().slice(0,12); z.innerHTML=(H.length?sech('Derniers mots cherchés','#/dico/hst')+'<div class="dm-mch">'+H.map(x=>'<a href="'+hMot(x.w)+'">'+esc(x.w)+'</a>').join('')+'</div>':'')+'<div class="pad" style="margin-top:24px" id="dhl"></div><p class="lead" style="margin-top:14px">Définitions et exemples du Wiktionnaire ; citations d’auteurs classiques du Littré. Chaque mot renvoie aussi à son article du CNRTL.</p>'; peindreHL();
 }
 let hlEnCours=false;
 async function gardes(){ try{ const c=await caches.open(CMOTS), ks=await c.keys(), v=new Set(CAT.mots.f); let n=0; for(const k of ks){ if(v.has(k.url.split('/').pop().slice(0,-4))) n++; else await c.delete(k); } return n; }catch(e){ return 0; } }
@@ -2301,7 +2314,7 @@ const exMot=(t,s)=>'<div class="dx">«\u00a0'+apo(t)+'\u00a0»'+(s?'<small>'+apo
 const liensMots=(l,s)=>s?'<p class="dm-my"><span>'+l+'</span> '+s.split(', ').map(w=>'<a href="'+hMot(w)+'">'+apo(w)+'</a>').join(', ')+'</p>':'';
 const natLit=s=>s.replace(/^s\. ?m\. et f\.?/,'nom masculin et féminin').replace(/^s\. ?m\./,'nom masculin').replace(/^s\. ?f\./,'nom féminin').replace(/^adj\./,'adjectif').replace(/^adv\./,'adverbe').replace(/^v\. ?a\./,'verbe transitif').replace(/^v\. ?n\./,'verbe intransitif').replace(/^prép\./,'préposition').replace(/^part\. ?passé/,'participe passé');
 function motHTML(e){
-  let h=e[1].map(p=>'<section class="dm-mo"><h2>'+apo(p[0])+(p[1]?'<small>['+esc(p[1])+']</small>':'')+'</h2><ol>'+p[2].map(s=>'<li>'+(s[1]?'<i>'+apo(s[1])+'</i> ':'')+apo(s[0])+(s[2]?exMot(s[2],s[3]):'')+'</li>').join('')+'</ol>'+liensMots('Synonymes',p[4])+liensMots('Contraires',p[5])+(p[3]?'<p class="dm-my"><span>Étymologie</span> '+apo(p[3])+'</p>':'')+'</section>').join('');
+  let h=e[1].map(p=>'<section class="dm-mo"><h2>'+apo(p[0])+(p[1]?'<small>['+esc(p[1])+']</small>':'')+'</h2><ol>'+p[2].map(s=>'<li>'+(s[1]?'<i>'+apo(s[1])+'</i> ':'')+apo(nette(s[0]))+(s[2]?exMot(s[2],s[3]):'')+'</li>').join('')+'</ol>'+liensMots('Synonymes',p[4])+liensMots('Contraires',p[5])+(p[3]?'<p class="dm-my"><span>Étymologie</span> '+apo(p[3])+'</p>':'')+'</section>').join('');
   if(e[2]) h+='<section class="dm-mo dm-lit"><h2>Dans le Littré<small>1872-1877</small></h2>'+e[2].map(a=>(a[0]?'<p class="dm-mn">'+apo(natLit(a[0]))+'</p>':'')+a[1].map(x=>'<div class="dm-ms">'+(x[0]?'<b>'+esc(x[0])+'</b>':'')+'<div>'+(x[1]?'<p>'+apo(x[1])+'</p>':'')+x.slice(2).map(q=>exMot(q[0],[q[1],q[2]].filter(Boolean).join(', '))).join('')+'</div></div>').join('')).join('')+'</section>';
   return h;
 }
@@ -2310,10 +2323,68 @@ async function pageMot(brut){
   try{ R=await chercherMots(k); }catch(e){ return page('<h1 class="big">'+esc(w)+'</h1>'+horsLigne()+'<div class="pad"><a class="wide" href="#/dico">Ouvrir le dictionnaire</a></div>'); }
   const M=R.P.filter(e=>e.k===k), e=M.find(x=>x[0]===w)||M.find(x=>x[0].toLowerCase()===w.toLowerCase())||M[0], A=DIC?DIC.e.filter(x=>norm(x.t).split(', ')[0]===norm(w)).slice(0,2):[];
   if(!e){ if(R.F.length) return location.replace(hMot(R.F[0])); const v=R.P.length?R.P:R.d.e.filter(x=>x.k.slice(0,3)===k.slice(0,3)).slice(0,20); return page('<h1 class="big">'+esc(w)+'</h1>'+(A.length?'<div class="dlist">'+A.map(entree).join('')+'</div>':'<p class="empty">Ce mot n’est pas dans le dictionnaire.</p>')+(v.length?sech('Mots proches')+'<div class="dlist">'+v.slice(0,20).map(ligneMot).join('')+'</div>':'')); }
-  const H=store.get('bf-mots',[]).filter(x=>x!==e[0]); H.unshift(e[0]); store.set('bf-mots',H.slice(0,14)); barre(e[0]);
+  { const H=hist(), a=H.find(x=>x.w===e[0]); store.set('bf-hist',[{w:e[0],t:Date.now(),n:((a||{}).n||0)+1,i:ideeDe(e)}].concat(H.filter(x=>x!==a)).slice(0,400)); } barre(e[0]);
   const autres=M.filter(x=>x!==e), sui=R.P.filter(x=>x.k!==k).slice(0,8), nu0=e[0].replace(/’/g,"'");
-  page('<h1 class="big">'+esc(e[0])+'</h1>'+(A.length?sech('Dans ton programme')+'<div class="dlist">'+A.map(entree).join('')+'</div>':'')+'<div class="dlist">'+motHTML(e)+'</div>'+(autres.length?sech('Même orthographe')+'<div class="dlist">'+autres.map(ligneMot).join('')+'</div>':'')+(sui.length?sech('Mots voisins')+'<div class="dlist">'+sui.map(ligneMot).join('')+'</div>':'')
-    +sech('Aller plus loin')+'<div class="grp"><a href="https://www.cnrtl.fr/definition/'+encodeURIComponent(nu0)+'" target="_blank" rel="noopener noreferrer">'+I.txt+'<span>Article du CNRTL<small>Tous les sens et tous les exemples, avec du réseau</small></span><i class="chv">'+I.chv+'</i></a><a href="https://fr.wiktionary.org/wiki/'+encodeURIComponent(nu0)+'" target="_blank" rel="noopener noreferrer">'+I.ecrit+'<span>Page du Wiktionnaire<small>Source des définitions</small></span><i class="chv">'+I.chv+'</i></a></div><p class="hint" style="margin:14px 20px 0">Textes abrégés du Wiktionnaire (CC BY-SA 4.0) et du Littré, édition XMLittré (CC BY-SA 3.0).</p>');
+  page('<h1 class="big">'+esc(e[0])+'</h1><div class="pad" id="dmfav" data-mot="'+esc(e[0])+'"></div>'+(A.length?sech('Dans ton programme')+'<div class="dlist">'+A.map(entree).join('')+'</div>':'')+'<div class="dlist">'+motHTML(e)+'</div>'+(autres.length?sech('Même orthographe')+'<div class="dlist">'+autres.map(ligneMot).join('')+'</div>':'')+(sui.length?sech('Mots voisins')+'<div class="dlist">'+sui.map(ligneMot).join('')+'</div>':'')
+    +'<div id="dmart" data-mot="'+esc(e[0])+'"></div>'+sech('Aller plus loin')+'<div class="grp"><a href="https://www.cnrtl.fr/definition/'+encodeURIComponent(nu0)+'" target="_blank" rel="noopener noreferrer">'+I.txt+'<span>Ouvrir l’article du CNRTL<small>Tous les sens et tous les exemples, avec du réseau</small></span><i class="chv">'+I.chv+'</i></a><a href="https://fr.wiktionary.org/wiki/'+encodeURIComponent(nu0)+'" target="_blank" rel="noopener noreferrer">'+I.ecrit+'<span>Page du Wiktionnaire<small>Source des définitions</small></span><i class="chv">'+I.chv+'</i></a></div><p class="hint" style="margin:14px 20px 0">Textes abrégés du Wiktionnaire (CC BY-SA 4.0) et du Littré, édition XMLittré (CC BY-SA 3.0).</p>'); peindreFav(); peindreArt();
+}
+
+/* ---------- mes mots : favoris en flashcards, historique, articles gardés ---------- */
+I.fav=sv('<path d="M12 4.2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.6l-4.8 2.5.9-5.4-3.9-3.8 5.4-.8z"/>');
+const favs=()=>store.get('bf-fav',{}), idMot=w=>'mot:'+(cleMot(w)||w), idsFav=()=>{ const F=favs(); return Object.keys(F).sort((a,b)=>F[b].d-F[a].d); };
+const hist=()=>{ let h=store.get('bf-hist',null); if(!h){ h=store.get('bf-mots',[]).map(w=>({w,t:Date.now(),n:1,i:''})); store.set('bf-hist',h); } return h; };
+const etoile=(w,x)=>'<button class="dm-fv'+(favs()[idMot(w)]?' on':'')+'" data-fav="'+esc(w)+'"'+(x===undefined?'':' data-fx="'+x+'"')+' aria-label="Mettre « '+esc(w)+' » dans mes mots">'+I.fav+'</button>';
+const hFav=i=>{ const f=favs()[i]; if(!f) return '#/dico/fav'; if(f.p&&DIC){ const x=DIC.e.find(x=>nu(x.t)===f.w); if(x) return '#/dico/e'+x.i; } return hMot(f.w); };
+// l'idée générale : la première définition utile, ramenée à une ou deux phrases
+const court=s=>{ s=nu(s).replace(/[ \n]+/g,' ').trim(); const m=/^.{30,}?[a-zà-ÿ)»][.!?](?=\s+[A-ZÀ-Ý«])/.exec(s); if(m&&m[0].length<=170) return m[0]; if(s.length<=170) return s; const c=s.slice(0,170), k=Math.max(c.lastIndexOf('. '),c.lastIndexOf(' ; '),c.lastIndexOf('\u00a0; ')); return k>45?c.slice(0,k).replace(/[.\s]+$/,'')+'.':c.slice(0,c.lastIndexOf(' '))+'…'; };
+function ideeDe(e){ const a=DIC&&DIC.e.find(x=>(x.c==='mots'||x.c==='lettres')&&norm(x.t).split(', ')[0]===norm(e[0])); if(a) return court(a.d); const S=e[1].length?e[1][0][2]:[], s=S.find(x=>!/Vieilli|Désuet|Archaïsme|Rare/.test(x[1]))||S[0]; return court(s?nette(s[0]).replace(/^\([^)]{2,30}\)\s*/,''):premier(e)).replace(/'/g,'’'); }
+const ideeProg=x=>x.c==='hist'||x.c==='mouv'?nu(x.n)+' : '+court(x.d):x.c==='aut'&&x.o?court(x.d)+' '+(/^[^)]*\)/.exec(nu(x.o))||[nu(x.o)])[0]+'.':court(x.d);
+function poserFav(){ if(!FC) return; for(const i in FC.byId) if(i.startsWith('mot:')) delete FC.byId[i]; const d={key:'mots:fav',wid:'mots',work:'Dictionnaire',id:'set',titre:'Mes mots',cards:[]}, F=favs(); for(const i of idsFav()){ const c={id:i,q:esc(F[i].w),a:esc(F[i].i||'Écris l’idée générale dans « Mes mots ».')}; d.cards.push(c); FC.byId[i]=Object.assign({deck:d},c); } }
+async function basculerFav(w,x){
+  const i=idMot(w); let F=favs();
+  if(F[i]){ const f=F[i], G=['bf-srs','bf-ratees','bf-sues'].map(k=>[k,store.get(k,{})[i]]); delete F[i]; store.set('bf-fav',F); for(const [k] of G){ const o=store.get(k,{}); delete o[i]; store.set(k,o); } finFav();
+    return toast('Retiré de tes mots','Annuler',()=>{ const F=favs(); F[i]=f; store.set('bf-fav',F); for(const [k,v] of G) if(v!==undefined){ const o=store.get(k,{}); o[i]=v; store.set(k,o); } finFav(); }); }
+  let s='', p=0; if(x!==undefined&&DIC.e[x]){ s=ideeProg(DIC.e[x]); p=1; } else try{ const R=await chercherMots(cleMot(w)), e=R.P.find(y=>y[0]===w)||R.P[0]; s=e?ideeDe(e):''; }catch(e){}
+  F=favs(); F[i]={w,i:s,d:Date.now()}; if(p) F[i].p=1; store.set('bf-fav',F); finFav(); toast('Ajouté à tes mots','Voir',()=>go('#/dico/fav'));
+}
+function finFav(){ poserFav(); majBadge(); const F=favs(); $$('[data-fav]').forEach(b=>b.classList.toggle('on',!!F[idMot(b.dataset.fav)])); peindreFav(); if($('#dlst')&&dc==='fav'&&!norm(dq)) listeDico(); }
+let tIdee; function garderIdee(i,v){ const F=favs(); if(!F[i]) return; F[i].i=v.trim(); F[i].m=1; store.set('bf-fav',F); clearTimeout(tIdee); tIdee=setTimeout(poserFav,300); }
+const zoneIdee=i=>'<div class="dm-id"><label for="z-'+esc(i)+'">L’idée générale, au verso de ta carte</label><textarea class="champ" id="z-'+esc(i)+'" data-idee="'+esc(i)+'" rows="'+Math.max(2,Math.ceil((favs()[i].i||'').length/32)+1)+'">'+esc(favs()[i].i)+'</textarea><p class="hint">Reformule avec tes mots : tu retiendras mieux. C’est enregistré tout seul.</p></div>';
+function peindreFav(){ const z=$('#dmfav'); if(!z) return; const w=z.dataset.mot, i=idMot(w), on=!!favs()[i]; z.innerHTML='<button class="wide dm-fb'+(on?' on':' pri')+'" data-fav="'+esc(w)+'">'+I.fav+(on?'Dans tes mots':'Ajouter à mes mots')+'</button>'+(on?zoneIdee(i)+'<a class="wide" href="#/jouer/fav">'+I.cartes+'Réviser mes mots</a>':''); }
+const listeArts=()=>{ const L=[]; for(let j=0;j<localStorage.length;j++){ const k=localStorage.key(j); if(k.startsWith('bf-art:')){ const a=store.get(k,null); if(a) L.push(a); } } return L.sort((a,b)=>b.d-a.d); };
+function vueFav(z){
+  const F=favs(), L=idsFav(), A=listeArts(); let h='';
+  if(L.length) h+='<div class="pad" style="margin-top:18px"><a class="wide pri" href="#/jouer/fav">'+I.cartes+texteCartes('fav','Réviser en flashcards',L.length)+'</a><p class="hint">Chaque mot appris revient ensuite dans tes cartes du jour, juste avant que tu l’oublies.</p></div><div class="dlist">'+L.map(i=>'<div class="dm-fi" data-fi="'+esc(i)+'">'+ligne(F[i].w,hFav(i),esc(F[i].i)||'Sans idée générale pour l’instant',etoile(F[i].w,F[i].p&&DIC?Math.max(0,DIC.e.findIndex(x=>nu(x.t)===F[i].w)):undefined))+'<button class="dm-mod" data-mod="'+esc(i)+'">Modifier l’idée</button></div>').join('')+'</div>';
+  else h+='<p class="empty">Touche l’étoile à côté d’un mot : il arrive ici avec son idée générale, et devient une flashcard.</p>';
+  if(A.length) h+=sech('Articles du CNRTL gardés',null,A.length)+'<div class="dlist">'+A.map(a=>ligne(a.w,hMot(a.w),'Lisible sans réseau')).join('')+'</div>';
+  z.innerHTML=h; espaces(z);
+}
+function vueHist(z){
+  const H=hist(), a=iso(), b=iso(new Date(Date.now()-JMS)); if(!H.length){ z.innerHTML='<p class="empty">Les mots que tu ouvres s’affichent ici.</p>'; return; } let j='', h='';
+  for(const x of H){ const d=iso(new Date(x.t)); if(d!==j){ h+=(j?'</div>':'')+sech(d===a?'Aujourd’hui':d===b?'Hier':dateLongue(d).replace(/^./,c=>c.toUpperCase()))+'<div class="dlist">'; j=d; } h+=ligne(x.w,hMot(x.w),(x.n>1?'Ouvert '+x.n+' fois · ':'')+esc(x.i||''),etoile(x.w)+'<button class="dm-hx" data-hx="'+esc(x.w)+'" aria-label="Retirer de l’historique">'+I.croix+'</button>'); }
+  z.innerHTML=h+'</div><div class="pad" style="margin-top:22px"><button class="wide" data-hvide="1">Effacer l’historique</button></div>'; espaces(z);
+}
+/* un article du CNRTL gardé par toi, sur cet appareil seulement */
+const kArt=w=>'bf-art:'+(cleMot(w)||w);
+function nettoyerArt(s){ s=s.replace(/\r/g,'').replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim(); const a=s.search(/Définition du Trésor de la Langue Française/i); if(a>0) s=s.slice(a); const b=s.search(/©\s*20\d\d\s*ATILF/i); if(b>200) s=s.slice(0,b); return s.trim(); }
+function peindreArt(ed){
+  const z=$('#dmart'); if(!z) return; const w=z.dataset.mot, a=store.get(kArt(w),null), u='https://www.cnrtl.fr/definition/'+encodeURIComponent(w.replace(/’/g,"'"));
+  if(ed) z.innerHTML=sech('Garder l’article du CNRTL')+'<div class="pad dm-ar"><ol><li><a href="'+u+'" target="_blank" rel="noopener noreferrer">Ouvre l’article</a>.</li><li>Appuie longuement sur le texte, puis « Tout sélectionner » et « Copier ».</li><li>Reviens ici et colle.</li></ol><button class="wide pri" data-acol="1">Coller</button><textarea class="champ" id="dma" rows="5" placeholder="Le texte de l’article" aria-label="Texte de l’article"></textarea><button class="wide" data-agar="1">Enregistrer</button></div>';
+  else if(a) z.innerHTML=sech('Article du CNRTL')+'<div class="dlist"><div class="dm-at">'+esc(a.x).split(/\n+/).map(p=>'<p>'+p+'</p>').join('')+'</div></div><div class="pad"><p class="hint">TLFi, © ATILF (CNRS, Université de Lorraine). Gardé pour ton usage personnel, sur cet appareil.</p><button class="wide" data-aote="1">Retirer cet article</button></div>';
+  else z.innerHTML='<div class="pad" style="margin-top:22px"><button class="wide" data-aouv="1">'+I.dl+'Garder l’article du CNRTL hors ligne</button></div>';
+}
+function garderArt(){ const z=$('#dmart'), x=nettoyerArt($('#dma').value), w=z.dataset.mot, k=kArt(w); if(x.length<20) return toast('Colle d’abord le texte de l’article'); try{ localStorage.setItem(k,JSON.stringify({w,x,d:Date.now()})); }catch(e){ return toast('Mémoire pleine : retire d’abord un autre article'); } peindreArt(); toast('Article gardé hors ligne'); }
+function clicMots(T){
+  let b; const c=s=>T.closest(s);
+  if((b=c('[data-fav]'))){ basculerFav(b.dataset.fav,b.dataset.fx===undefined?undefined:+b.dataset.fx); return true; }
+  if((b=c('[data-mod]'))){ const i=b.dataset.mod, p=b.parentNode, o=p.querySelector('.dm-id'); if(o){ o.remove(); p.querySelector('small').textContent=favs()[i].i||'Sans idée générale pour l’instant'; b.textContent='Modifier l’idée'; } else { b.insertAdjacentHTML('beforebegin',zoneIdee(i)); b.textContent='Terminer'; p.querySelector('textarea').focus(); } return true; }
+  if((b=c('[data-hx]'))){ store.set('bf-hist',hist().filter(x=>x.w!==b.dataset.hx)); listeDico(); return true; }
+  if(c('[data-hvide]')){ const h=hist(); store.set('bf-hist',[]); listeDico(); toast('Historique effacé','Annuler',()=>{ store.set('bf-hist',h); listeDico(); }); return true; }
+  if(c('[data-aouv]')){ peindreArt(true); $('#dmart').scrollIntoView({block:'center',behavior:calme()?'auto':'smooth'}); return true; }
+  if(c('[data-acol]')){ if(navigator.clipboard&&navigator.clipboard.readText) navigator.clipboard.readText().then(s=>{ $('#dma').value=s; if(nettoyerArt(s).length>=20) garderArt(); else toast('Le presse-papiers est vide'); }).catch(()=>{ $('#dma').focus(); toast('Colle le texte dans le cadre'); }); else $('#dma').focus(); return true; }
+  if(c('[data-agar]')){ garderArt(); return true; }
+  if(c('[data-aote]')){ const k=kArt($('#dmart').dataset.mot), a=store.get(k,null); localStorage.removeItem(k); peindreArt(); toast('Article retiré','Annuler',()=>{ store.set(k,a); peindreArt(); }); return true; }
+  return false;
 }
 /* ---------- accès ---------- */
 const ax=$('#acx'); let essais=0, finAcces=null;
