@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-bPdm/5udhiQgbtqLYfBr9Kv+TYvIs59ZDEAIiUupDiQ=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-IhJ2fuFTidFnY8/RGpIPhdGL+UEWm20L4mrRjeRdYkM=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -807,6 +807,11 @@ body.scrolled #btitle{cursor:pointer;pointer-events:auto;line-height:44px}
 .dm-fi{border-bottom:var(--bw) solid var(--rule);padding-bottom:8px}.dm-fi .dm-mr{border-bottom:0}.dm-fi .dm-mr>a{padding-bottom:4px}.dm-fi small{-webkit-line-clamp:4;font-size:15px;color:var(--ink)}.dm-mod{min-height:36px;font-size:14.5px;font-weight:500;color:var(--accent)}
 .dm-ar ol{margin:0 0 14px;padding-left:22px;font-size:16px;line-height:1.6}.dm-ar a{color:var(--accent)}.dm-ar .champ{margin:12px 0}
 .dm-at{padding:4px 0 10px;font-size:16px;line-height:1.55;color:var(--ink)}.dm-at p{margin:0 0 10px}
+
+/* ---------- vidéo d'une fiche ---------- */
+.fvid{margin:4px 0 22px}.fvid video{display:block;width:100%;aspect-ratio:16/9;border-radius:var(--r);background:#f3f5f6}
+.fvid summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;font-size:16px;font-weight:600;color:var(--accent);cursor:pointer;list-style:none}.fvid summary::-webkit-details-marker{display:none}.fvid .chv{width:14px;height:14px;transition:transform .25s var(--out)}.fvid .chv svg{width:14px;height:14px}.fvid details[open] .chv{transform:rotate(90deg)}
+.fvid button{display:flex;justify-content:space-between;gap:12px;align-items:center;width:100%;min-height:46px;padding:6px 0;text-align:left;font-size:16px;color:var(--ink);border-bottom:var(--bw) solid var(--rule)}.fvid small{color:var(--muted);font-variant-numeric:tabular-nums}
 /* ==================== 20 thèmes ==================== */
 @media (prefers-color-scheme:dark){[data-t="studio"]{--bg:#0b0b0d;--ink:#f4f4f6;--muted:#98989f;--rule:rgba(120,120,128,.32);--card:#1b1b1e;--raise:#1f1f23;--accent:#ef8ba6;--onacc:#1a0a10;--fill:rgba(118,118,128,.25);--glassb:rgba(255,255,255,.12);--gsh:0 8px 30px rgba(0,0,0,.5);color-scheme:dark}}
 [data-t="nuit"]{--bg:#0d0e12;--ink:#ececf1;--muted:#8d90a0;--rule:rgba(140,145,170,.2);--card:#181a21;--raise:#1d2028;--accent:#b9bfe6;--onacc:#12142a;--fill:rgba(140,145,170,.17);--pl:#15171f;--c1:#232737;--c2:#d9dcec;--c3:#8f97cf}
@@ -1027,7 +1032,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "ec155334", "cat": "d/48ac63a432e4c53efde1956cebd7ac38.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "765f2685", "cat": "d/ef08b3bc3a4ba4facbcbdacf29642aa4.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1259,7 +1264,7 @@ async function lireBin(f){
 }
 async function getJSON(nom){ return DATA[nom]||(DATA[nom]=await lireBin(CAT.fichiers[nom])); }
 const compteur=nom=>{ const c=new Uint8Array(16); for(let i=0;i<8;i++) c[i]=parseInt(nom.substr(i*2,2),16); return {name:'AES-CTR',counter:c,length:64}; };
-const nomDe=a=>a.split('/').pop().replace('.mp3','');
+const nomDe=a=>a.split('/').pop().replace(/\.mp[34]$/,'');
 
 /* ---------- état ---------- */
 let TRK={}, QUEUE={}, cur=null, stopAt=null, cachedSet=new Set();
@@ -1468,6 +1473,11 @@ const enteteFiche=(id,key,kick,titre,sub,boutons)=>'<div class="hero'+(plein()?'
 function hauteurHeros(){ const e=$('.hero'); heros(e?Math.max(60,e.offsetHeight-90):60); }
 const xl=(href,id,t,s)=>'<a class="xlink" href="'+href+'">'+cover(id)+'<span>'+t+'<small>'+s+'</small></span><i class="chv">'+I.chv+'</i></a>';
 function suivante(t){ return t?'<div class="nextup">'+sech('Fiche suivante')+rangs([t.key])+'</div>':''; }
+// vidéo d'une fiche : déchiffrée par le service worker, ou ici s'il n'est pas encore actif
+function blocVideo(id){ const v=(CAT.videos||{})[id]; if(!v) return ''; return '<figure class="fvid"><video id="fvid" controls playsinline preload="none" poster="'+v.p+'" data-v="'+id+'" src="'+v.f+'"></video><details><summary>Aller à un chapitre<i class="chv">'+I.chv+'</i></summary>'+v.ch.map(c=>'<button data-vt="'+c[1]+'"><span>'+esc(c[0])+'</span><small>'+fmt(c[1])+'</small></button>').join('')+'</details></figure>'; }
+document.addEventListener('error',async e=>{ const x=e.target; if(x.id!=='fvid'||x.dataset.s) return; x.dataset.s=1; try{ const v=CAT.videos[x.dataset.v], r=await fetch(v.f+'?brut'); if(!r.ok) throw 0; const b=await crypto.subtle.decrypt(compteur(nomDe(v.f)),K.audio,await r.arrayBuffer()); x.src=URL.createObjectURL(new Blob([b],{type:'video/mp4'})); x.play().catch(()=>{}); }catch(z){ toast('Vidéo indisponible sans réseau'); } },true);
+document.addEventListener('play',e=>{ if(e.target.id==='fvid'){ if(!au.paused) au.pause(); } else if(e.target===au){ const x=$('#fvid'); if(x) x.pause(); } },true);
+document.addEventListener('click',e=>{ const b=e.target.closest&&e.target.closest('[data-vt]'); if(!b) return; const x=$('#fvid'), t=+b.dataset.vt, f=()=>{ x.currentTime=t; x.play().catch(()=>{}); }; if(x.readyState) f(); else { x.addEventListener('loadedmetadata',f,{once:true}); x.play().catch(()=>{}); } x.scrollIntoView({block:'center',behavior:calme()?'auto':'smooth'}); });
 async function pageFiche(wid,id){
   const w=oeuvre(wid); if(!w) return go('#/ecrit'); const D=await getJSON('ecrit/'+wid);
   const f=D.fiches.find(x=>x.id===id); if(!f) return go('#/ecrit/'+wid);
@@ -1475,7 +1485,7 @@ async function pageFiche(wid,id){
   const key=wid+':'+f.id, ks=QUEUE[wid], nx=TRK[ks[ks.indexOf(key)+1]], ll=(CAT.liens||{})[f.id];
   barre(TRK[key].titre,{hero:pgOf(f.id)});
   page(enteteFiche(f.id,key,esc(TRK[key].label)+' · '+esc(w.titre),f.titreCourt||esc(TRK[key].titre),f.sub)
-    +'<div class="sheetb">'+(ll?xl('#/oral/'+ll,ll,'Ce texte a sa lecture linéaire','Texte annoté, explication, audio'):'')+'<div class="body" id="fbody">'+f.body+'</div>'+suivante(nx)+'</div>','full-h');
+    +'<div class="sheetb">'+(ll?xl('#/oral/'+ll,ll,'Ce texte a sa lecture linéaire','Texte annoté, explication, audio'):'')+blocVideo(f.id)+'<div class="body" id="fbody">'+f.body+'</div>'+suivante(nx)+'</div>','full-h');
   hauteurHeros(); await cartesDansFiche(wid,f.id); return '.hero .cv:not(.bgc)';
 }
 
