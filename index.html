@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-j1co5x89IDLXJht+FacFFpTfh2OU6em7TZYByJpItCk=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-bPdm/5udhiQgbtqLYfBr9Kv+TYvIs59ZDEAIiUupDiQ=' 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="referrer" content="no-referrer">
@@ -725,7 +725,35 @@ mark{background:none;color:inherit;font-weight:700;text-decoration:underline;tex
 .prev i u{display:block;width:100%;max-width:26px;border-radius:3px;background:var(--accent);text-decoration:none}
 @media (min-width:960px){.jour,.pj{max-width:740px}.lytxt{max-width:640px}}
 
-.grp.ech{margin-top:14px}.grp.ech b{flex:0 0 auto;font-weight:600;font-size:15px;color:var(--accent);font-variant-numeric:tabular-nums}.grp.ech small::first-letter{text-transform:uppercase}
+/* ---------- échéances ---------- */
+.el{display:flex;align-items:center;gap:14px;min-height:66px;padding:11px 0;color:var(--ink);text-decoration:none;border-bottom:var(--bw) solid var(--rule);cursor:pointer;list-style:none}
+.el::-webkit-details-marker{display:none}
+.el>span{flex:1;min-width:0}.el>span b{display:block;font-size:16.5px;font-weight:600;line-height:1.28}
+.el small{display:block;color:var(--muted);font-size:14px;line-height:1.38;margin-top:2px}
+.ej{flex:0 0 58px;font:var(--hw) 25px/1 var(--fh);letter-spacing:-.02em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.ej i{display:block;font:500 12px/1.2 var(--fr,inherit);font-family:inherit;letter-spacing:0;margin-bottom:2px}
+.ej.vite{color:var(--accent)}.ej.mot{font-size:13px;line-height:1.2;letter-spacing:0}
+.ep{display:block;height:4px;border-radius:2px;background:var(--fill);margin-top:8px;overflow:hidden}.ep u{display:block;height:100%;background:var(--accent);border-radius:2px;text-decoration:none;transition:width .4s var(--out)}
+.el .chv{flex:0 0 auto;width:14px;height:14px;color:var(--muted);transition:transform .25s var(--out)}.el .chv svg{width:14px;height:14px}
+.ed[open]>.el{border-bottom-color:transparent}.ed[open]>.el .chv{transform:rotate(90deg)}
+.ed.ok>.el{opacity:.5}.ed.ok>.el>span b{text-decoration:line-through}
+.ec{padding:0 0 18px 72px;border-bottom:var(--bw) solid var(--rule);animation:monte .3s var(--out)}
+.ec p{margin:0 0 10px;font-size:16px;line-height:1.45;text-wrap:pretty}.ec p.hint{font-size:14.5px;padding:0}
+.es{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:7px 0;font-size:15px;line-height:1.35}.es small,.es a{flex:0 0 auto;font-size:14px;color:var(--muted)}.es a{color:var(--accent);font-weight:600;text-decoration:none;padding:8px 0}
+.ec .jf{padding:10px 0 4px}.ec .wide{margin-top:12px}
+.jour.el0{margin-top:0}
+.eh{display:flex;align-items:center;gap:20px;padding:6px 0 4px}.eh>b{font:var(--hw) 84px/.86 var(--fh);letter-spacing:-.05em;font-variant-numeric:tabular-nums;color:var(--accent)}
+.eh>b:not(:empty){flex:0 0 auto}.eh small{display:block;color:var(--muted);font-size:15px;line-height:1.4}.eh small::first-letter{text-transform:uppercase}.eh strong{display:block;font-size:17px;font-weight:600;line-height:1.3;margin:2px 0}
+.ecal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin:20px 14px 18px;max-width:560px}
+.ecal small{text-align:center;font-size:12.5px;color:var(--muted);padding-bottom:4px}
+.ecal button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:46px;border-radius:min(var(--r),12px);font-size:16px;font-variant-numeric:tabular-nums;color:var(--ink);background:none}
+.ecal button.av{opacity:.35}.ecal button.pl{background:var(--fill);font-weight:700}.ecal button.auj span{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.ecal i{display:flex;gap:3px;height:5px}.ecal u{width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.ecal button:active{opacity:.6}
+.ef{display:flex;gap:8px;overflow-x:auto;padding:2px 20px;scrollbar-width:none}.ef::-webkit-scrollbar{display:none}
+.ef button{flex:0 0 auto;min-height:42px;padding:0 15px;border-radius:min(var(--rb),21px);background:var(--fill);font-size:15px;font-weight:600;color:var(--ink)}
+.ef button[aria-pressed=true]{background:var(--accent);color:var(--onacc)}
+@media (min-width:960px){.ecal{margin-left:20px}}
 
 /* ---------- reprendre où l'on s'est arrêté ---------- */
 .lp{display:block;height:3px;border-radius:2px;background:var(--fill);margin:6px 0 1px;max-width:180px;overflow:hidden;text-decoration:none}
@@ -999,7 +1027,7 @@ html:not([data-alb="plein"]) .sheetb{margin-top:0;border-radius:0;padding-top:4p
 <div id="toast" class="glass" role="status" aria-live="polite"></div>
 <audio id="au" preload="none" x-webkit-airplay="allow"></audio>
 <script>
-const BUILD={"v": "70bb7730", "cat": "d/230c736c359d8800e3df8ef9a4899284.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
+const BUILD={"v": "ec155334", "cat": "d/48ac63a432e4c53efde1956cebd7ac38.bin", "coffre": {"sel": "4D53a5fYAvZ+awBZe47n7g==", "iter": 1000000, "iv": "5WyPkkpmq6lG7ENC", "cle": "ZIZz9j80a+CsLkMw80o3ZMSe6+RfAuU24raNWsJAQyRhO8h7bqAn90uY7uE6QSX1"}};
 /* ---------- pochettes : dessins originaux, un motif et deux couleurs par fiche ---------- */
 const W='var(--cw,#fff)', D='var(--cd,#000)';
 const ln=(d,c=W,w=1.6,o=1)=>'<path d="'+d+'" fill="none" style="stroke:'+c+'" stroke-width="'+w+'" stroke-linecap="round" stroke-linejoin="round" opacity="'+o+'"/>';
@@ -1153,7 +1181,7 @@ const I={
   ecrit:sv('<path d="M5 4h10l4 4v12H5z"/><path d="M8.5 12h7M8.5 16h5"/>'),
   oral:sv('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3"/>'),
   cartes:sv('<rect x="3.5" y="7" width="12" height="14" rx="2"/><path d="M8.5 3.5h10a2 2 0 0 1 2 2V17"/>'),
-  chr:sv('<circle cx="12" cy="12.5" r="8"/><path d="M12 8v4.5l3 1.8M9.5 2.5h5"/>'), plan:sv('<rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>'),
+  ech:sv('<path d="M6 21V4M6 5h11.5l-2.8 3.7 2.8 3.8H6"/>'), chr:sv('<circle cx="12" cy="12.5" r="8"/><path d="M12 8v4.5l3 1.8M9.5 2.5h5"/>'), plan:sv('<rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>'),
   loupe:sv('<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/>',{w:2.2}),
   retour:sv('<path d="M15 5l-7 7 7 7"/>',{w:2.4}), chv:sv('<path d="M9 5l7 7-7 7"/>',{w:2.6}),
   maj:sv('<path d="M20 11a8 8 0 0 0-14.3-3.8L3.5 9.5"/><path d="M3.5 4.5v5h5"/><path d="M4 13a8 8 0 0 0 14.3 3.8l2.2-2.3"/><path d="M20.5 19.5v-5h-5"/>'),
@@ -1268,12 +1296,12 @@ const lien=(href,ic,t,s)=>'<a class="lib" href="'+href+'">'+ic+'<span>'+t+'</spa
 /* ---------- navigation ---------- */
 const ONGLETS=[['accueil','Accueil',I.home,'#/'],['ecrit','Écrit',I.ecrit,'#/ecrit'],['oral','Oral',I.oral,'#/oral'],['exos','Exercices',I.cartes,'#/exercices']];
 const pile=[]; const defil={}; const dernier={}; let ongletActif='accueil', cadreClic=null, sens='';
-const ongletDe=p=>!p[0]?'accueil':({ecrit:'ecrit',dico:'ecrit',mot:'ecrit',oral:'oral',oral2:'oral',cartes:'exos',set:'exos',jouer:'exos',citations:'exos',atelier:'exos',plan:'accueil',exercices:'exos',reflexes:'exos',recherche:'recherche'})[p[0]]||'accueil';
+const ongletDe=p=>!p[0]?'accueil':({ecrit:'ecrit',dico:'ecrit',mot:'ecrit',oral:'oral',oral2:'oral',cartes:'exos',set:'exos',jouer:'exos',citations:'exos',atelier:'exos',plan:'accueil',echeances:'accueil',exercices:'exos',reflexes:'exos',recherche:'recherche'})[p[0]]||'accueil';
 const parent=h=>{ const p=h.replace(/^#\/?/,'').split('/').filter(Boolean);
   if(!p.length) return ''; if(p[0]==='ecrit') return p[2]?'#/ecrit/'+p[1]:p[1]?'#/ecrit':''; if(p[0]==='oral') return p[1]?'#/oral':''; if(p[0]==='oral2') return '#/oral';
-  if(p[0]==='jouer'){ const q=(p[1]||'').split(':'); return q[0]==='f'&&TRK[q[1]+':'+q[2]]?TRK[q[1]+':'+q[2]].href:'#/cartes'; } if(p[0]==='set') return '#/cartes'; if(p[0]==='citations'||p[0]==='atelier') return p[1]?'#/'+p[0]:'#/exercices'; if(p[0]==='cartes'||p[0]==='reflexes') return p[1]?'#/reflexes':'#/exercices'; if(p[0]==='apparence'||p[0]==='installer'||(p[0]==='telecharges')) return '#/reglages'; if(p[0]==='mot') return '#/dico'; if(p[0]==='dico') return '#/ecrit'; if(p[0]==='reglages'||p[0]==='liste'||p[0]==='plan') return '#/'; return ''; };
+  if(p[0]==='jouer'){ const q=(p[1]||'').split(':'); return q[0]==='f'&&TRK[q[1]+':'+q[2]]?TRK[q[1]+':'+q[2]].href:'#/cartes'; } if(p[0]==='set') return '#/cartes'; if(p[0]==='citations'||p[0]==='atelier') return p[1]?'#/'+p[0]:'#/exercices'; if(p[0]==='cartes'||p[0]==='reflexes') return p[1]?'#/reflexes':'#/exercices'; if(p[0]==='apparence'||p[0]==='installer'||(p[0]==='telecharges')) return '#/reglages'; if(p[0]==='mot') return '#/dico'; if(p[0]==='dico') return '#/ecrit'; if(p[0]==='reglages'||p[0]==='liste'||p[0]==='plan'||p[0]==='echeances') return '#/'; return ''; };
 function dessinerOnglets(){
-  const p=[['recherche','Recherche',I.loupe,'#/recherche'],['x0','Plan de révision',I.plan,'#/plan'],['x5','Dictionnaire',I.ecrit,'#/dico'],['x1','Ma liste de révision',I.liste,'#/liste'],['x2','Téléchargements',I.dl,'#/telecharges'],['x3','Apparence',I.ap,'#/apparence'],['x4','Réglages',I.reg,'#/reglages']].filter(o=>!BUILD.demo||!['x0','x1','x5'].includes(o[0]));
+  const p=[['recherche','Recherche',I.loupe,'#/recherche'],['x6','Échéances',I.ech,'#/echeances'],['x0','Plan de révision',I.plan,'#/plan'],['x5','Dictionnaire',I.ecrit,'#/dico'],['x1','Ma liste de révision',I.liste,'#/liste'],['x2','Téléchargements',I.dl,'#/telecharges'],['x3','Apparence',I.ap,'#/apparence'],['x4','Réglages',I.reg,'#/reglages']].filter(o=>!BUILD.demo||!['x0','x1','x5','x6'].includes(o[0]));
   $('#tabs').innerHTML='<span class="nom" style="display:none">Bac de français</span>'
     +ONGLETS.map(o=>'<button data-tab="'+o[0]+'">'+o[2]+'<span>'+o[1]+'</span></button>').join('')
     +p.map((o,i)=>(i===1?'<span class="sep" style="display:none">Outils</span>':'')+'<button class="plus" style="display:none" data-go="'+o[3]+'" data-tabx="'+o[0]+'">'+o[2]+'<span>'+o[1]+'</span></button>').join('');
@@ -1334,6 +1362,7 @@ async function route(){
     else if(p[0]==='oral2') heros=await pageOral2(p[1]);
     else if(p[0]==='liste') pageListe();
     else if(p[0]==='plan') await pagePlan();
+    else if(p[0]==='echeances') pageEcheances();
     else if(p[0]==='exercices') await pageExercices();
     else if(p[0]==='cartes') await pageCartes();
     else if(p[0]==='set' && p[1]) await pageSet(p[1]);
@@ -1390,7 +1419,7 @@ function pageAccueil(){
   const suite=W.flatMap(w=>QUEUE[w.id]||[]).filter(k=>!estVue(TRK[k]));
   let h='<h1 class="big">Accueil</h1><canvas id="cordes" aria-label="Quipu : une corde par partie"></canvas>';
   if(TH.id==='opale') h+=jauge();
-  h+=blocJour()+sech('Reprendre')+'<div class="hs">'+choixEnCours();
+  h+=blocJour()+blocEcheances()+sech('Reprendre')+'<div class="hs">'+choixEnCours();
   if(p&&p.t>5) h+=choix({attr:'data-reprise="1"',c:TRK[p.k].id,over:'Écoute à '+fmt(p.t),t:esc(TRK[p.k].titre),s:esc(nomGroupe(TRK[p.k].group))});
   if(rat) h+=choix({href:'#/jouer/ratees',c:'ratees',over:'Cartes ratées',t:'Mes ratées',s:pl(rat,'carte')+' à revoir'});
   for(const w of W) h+=choix({href:'#/ecrit/'+w.id,c:w.id,over:esc(w.id==='commentaire'?'Commentaire':w.id==='travail'?'Méthode':'Dissertation'),t:esc(w.titre),s:pl((QUEUE[w.id]||[]).length,'fiche')});
@@ -2140,13 +2169,41 @@ function cocherLien(h){ for(const x of tachesDu(iso())) if(x.h===h&&!fait(x.id))
 function pagePlan(){
   if(!PLAN) return go('#/'); sansHeros(); barre('Plan de révision'); const a=iso(), n=jusqua(), R=enRetard(), T=PLAN.jours.flatMap(j=>j.x), nf=T.filter(x=>fait(x.id)).length, som=(L,m)=>L.filter(x=>x.m===m).reduce((s,x)=>s+x.min,0);
   let h='<h1 class="big">Plan de révision</h1><p class="lead">'+esc(PLAN.texte)+'</p><div class="pad"><div class="prog"><i style="width:'+nf/T.length*100+'%"></i></div><p class="hint">'+pl(nf,'tâche')+(nf>1?' faites':' faite')+' sur '+T.length+'. La durée des cartes est une estimation.</p></div>';
-  h+='<div class="grp ech">'+PLAN.echeances.filter(x=>x[0]>=a).map(x=>{ const j=numJour(midi(x[0]))-numJour(); return '<div><span>'+esc(x[1])+'<small>'+dateLongue(x[0])+'</small></span><b>'+(j?'J − '+j:'Aujourd’hui')+'</b></div>'; }).join('')+'</div>';
+  h+=blocEcheances();
   if(R.length) h+=sech('En retard',null,R.length)+'<section class="jour">'+R.map(x=>ligneTache(x)+'<div class="jr"><span>'+dateCourte(x.jour)+'</span><button data-report="'+x.id+'">Aujourd’hui</button><button data-laisser="'+x.id+'">Abandonner</button></div>').join('')+'</section>';
   for(const j of PLAN.jours){ const L=tachesDu(j.d), ouvert=j.d===a||j.d===iso(new Date(Date.now()+JMS)), sp=som(L,'Sport'), tr=L.reduce((s,x)=>s+x.min,0)-sp, t=[tr?'Travail '+dureeMin(tr):'',j.cm&&j.d>=a?'cartes '+j.cm+' min':'',sp?'Sport '+dureeMin(sp):''].filter(Boolean).join(' · ');
     h+='<details class="pj'+(j.d<a?' passe':'')+(j.d===a?' auj':'')+'"'+(ouvert?' open':'')+'><summary><span><small>'+(j.d===a?'Aujourd’hui · ':'')+dateLongue(j.d)+'</small><b>'+esc(j.t)+'</b><small>'+t+'</small></span><i class="chv">'+I.chv+'</i></summary><section class="jour"><p class="jn">'+esc(j.n)+'</p>'+L.map(ligneTache).join('')+'</section></details>'; }
-  h+=sech('Et ensuite')+'<div class="grp">'+PLAN.suite.filter(x=>x[0]>=a).map(x=>'<div><span>'+esc(x[1])+'</span><small style="flex:0 0 auto">'+midi(x[0]).toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+'</small></div>').join('')+'</div>';
   page(h);
 }
+
+/* ---------- échéances : tout ce qui tombe, et où en est la préparation ---------- */
+const NOMS_G={eval:'Évaluations',rendre:'À rendre',concours:'Concours'}; let FE='tout';
+const echFaite=e=>store.get('bf-ech',{})[e.id]===1, dansJ=d=>numJour(midi(d))-numJour(), compte=j=>j<0?'En cours':j===0?'Aujourd’hui':j===1?'Demain':'J − '+j;
+const avenir=()=>PLAN?PLAN.echeances.filter(e=>dansJ(e.f||e.d)>=0):[];
+function prepaEch(e){ const X=new Set(e.x), L=PLAN.jours.flatMap(j=>j.x.map(x=>Object.assign({jour:j.d},x))).filter(x=>X.has(x.id)), E=etatPlan(), f=L.filter(x=>E[x.id]===1), r=L.filter(x=>E[x.id]!==1&&E[x.id]!==0); return {L,n:L.length,f:f.length,r,min:r.reduce((s,x)=>s+x.min,0)}; }
+const quandEch=e=>e.f?'du '+midi(e.d).getDate()+' au '+dateLongue(e.f):dateLongue(e.d)+(e.h?(/^\d+ h( \d+)?$/.test(e.h)&&+e.h.split(' ')[0]>6?', à '+e.h:', '+e.h):'');
+function ligneEch(e,court){
+  const j=dansJ(e.d), p=prepaEch(e), ok=echFaite(e), J='<b class="ej'+(j<=3?' vite':'')+(j>1?'':' mot')+'">'+(j>1?'<i>J −</i>'+j:compte(j))+'</b>', T='<span><b>'+esc(e.t)+'</b><small>'+esc(e.m)+' · '+quandEch(e)+'</small>'+(p.n?'<i class="ep" role="img" aria-label="'+pl(p.f,'séance')+' sur '+p.n+'"><u style="width:'+p.f/p.n*100+'%"></u></i>':'')+'</span>';
+  if(court) return '<a class="el" href="#/echeances/'+e.id+'">'+J+T+'<i class="chv">'+I.chv+'</i></a>';
+  const pro=p.r.slice().sort((a,b)=>a.jour<b.jour?-1:1).slice(0,4), fi=(e.l||[]).filter(k=>TRK[k]);
+  return '<details class="ed'+(ok?' ok':'')+'" id="e-'+e.id+'"><summary class="el">'+J+T+'<i class="chv">'+I.chv+'</i></summary><div class="ec">'+(e.n?'<p>'+esc(e.n)+'</p>':'')
+    +(p.n?'<p class="hint">'+(p.r.length?pl(p.f,'séance')+(p.f>1?' faites':' faite')+' sur '+p.n+', encore '+dureeMin(p.min)+' au plan.':'Toutes les séances prévues sont faites.')+'</p>'+pro.map(x=>'<div class="es"><span>'+esc(x.t)+'</span><small>'+(x.jour===iso()?'aujourd’hui':midi(x.jour).toLocaleDateString('fr-FR',{day:'numeric',month:'short'}))+'</small></div>').join('')+(p.r.length>4?'<div class="es"><span>Et '+pl(p.r.length-4,'autre séance').replace('autre séances','autres séances')+'</span><a href="#/plan">Voir le plan</a></div>':''):'<p class="hint">Aucune séance au plan pour l’instant.</p>')
+    +(fi.length?'<div class="jf">'+fi.map(k=>'<a href="'+TRK[k].href+'"><span>'+esc(TRK[k].titre)+'</span></a>').join('')+'</div>':'')+'<button class="wide" data-ech="'+e.id+'">'+(ok?'Remettre à venir':'C’est passé')+'</button></div></details>';
+}
+function blocEcheances(){ const L=avenir().filter(e=>!echFaite(e)); return L.length?'<section class="jour"><div class="jt"><h2>Échéances</h2><span>'+L.length+' à venir</span></div>'+L.slice(0,4).map(e=>ligneEch(e,1)).join('')+'<a class="jp" href="#/echeances">Voir toutes les échéances</a></section>':''; }
+function pageEcheances(garde){
+  if(!PLAN) return go('#/'); sansHeros(); barre('Échéances'); const id=(location.hash.split('/')[2]||''), T=avenir(), A=T.filter(e=>!echFaite(e)), L=T.filter(e=>FE==='tout'||e.g===FE), n=A.find(e=>e.g!=='rendre')||A[0];
+  let h='<h1 class="big">Échéances</h1>';
+  if(n){ const j=dansJ(n.d), m=A.filter(e=>e.d===n.d&&e.g===n.g); h+='<div class="pad"><div class="eh"><b>'+(j>1?j:compte(j))+'</b><span>'+(j>1?'<small>jours avant</small>':'')+m.map(e=>'<strong>'+esc(e.t)+'</strong>').join('')+'<small>'+dateLongue(n.d)+'</small></span></div></div>'; }
+  // trois semaines d'un coup d'œil : un point par échéance
+  const l=new Date(), dec=(l.getDay()+6)%7, G=[]; for(let i=-dec;i<28-dec;i++){ const d=iso(new Date(Date.now()+i*JMS)), k=A.filter(e=>e.d<=d&&(e.f||e.d)>=d); G.push('<button '+(k.length?'data-echj="'+k[0].id+'" aria-label="'+dateLongue(d)+', '+pl(k.length,'échéance')+'"':'disabled')+' class="'+(i<0?'av':i===0?'auj':'')+(k.length?' pl':'')+'"><span>'+midi(d).getDate()+'</span><i>'+k.slice(0,3).map(()=>'<u></u>').join('')+'</i></button>'); }
+  h+='<div class="ecal" aria-label="Les quatre prochaines semaines">'+['L','M','M','J','V','S','D'].map(x=>'<small>'+x+'</small>').join('')+G.join('')+'</div>';
+  h+='<div class="ef" role="group" aria-label="Filtrer">'+[['tout','Tout']].concat(Object.entries(NOMS_G)).map(x=>'<button data-ef="'+x[0]+'" aria-pressed="'+(FE===x[0])+'">'+x[1]+'</button>').join('')+'</div>';
+  let mois=''; for(const e of L){ const m=midi(e.d).toLocaleDateString('fr-FR',{month:'long',year:'numeric'}); if(m!==mois){ if(mois) h+='</section>'; h+=sech(m[0].toUpperCase()+m.slice(1),null,L.filter(x=>x.d.slice(0,7)===e.d.slice(0,7)).length)+'<section class="jour el0">'; mois=m; } h+=ligneEch(e); }
+  page(h+(mois?'</section>':'<p class="hint pad">Rien dans cette catégorie.</p>')+'<p class="hint pad">Relevé dans tes devoirs Notion le '+dateCourte(PLAN.releve)+'.</p>');
+  if(id&&!garde) ouvrirEch(id);
+}
+function ouvrirEch(id){ const d=$('#e-'+id); if(!d){ if(FE!=='tout'){ FE='tout'; pageEcheances(1); return ouvrirEch(id); } return; } d.open=true; setTimeout(()=>scrollTo({top:d.getBoundingClientRect().top+scrollY-90,behavior:calme()?'auto':'smooth'}),60); }
 
 /* ---------- citations à écrire de mémoire ---------- */
 let CT=null;
@@ -2214,7 +2271,7 @@ function importer(txt){ // on fusionne : par carte, la révision la plus récent
   for(const [k,v] of Object.entries(o.d)){ if(!CLES.test(k)) continue; let n; try{ n=JSON.parse(v); }catch(e){ continue; } const a=store.get(k,null);
     if(k==='bf-srs'&&a){ for(const i in n) if(!a[i]||n[i][2]>a[i][2]||(n[i][2]===a[i][2]&&n[i][4]>a[i][4])) a[i]=n[i]; store.set(k,a); } else if(k==='bf-atelier'&&a){ const vus=new Set(a.map(x=>x.d)); store.set(k,a.concat(n.filter(x=>!vus.has(x.d))).sort((x,y)=>y.d-x.d)); } else if(k==='bf-sets'&&a){ const vus=new Set(a.map(x=>x.id)); store.set(k,a.concat(n.filter(x=>!vus.has(x.id)))); }
     else if(k==='bf-hist'&&a){ const vus=new Set(a.map(x=>x.w)); store.set(k,a.concat(n.filter(x=>!vus.has(x.w))).sort((x,y)=>y.t-x.t)); }
-    else if(a&&n&&typeof a==='object'&&typeof n==='object'&&!Array.isArray(a)&&/seen|sues|ratees|liste|reflexes|plan|lec|posf|ses|fav/.test(k)) store.set(k,Object.assign({},n,a)); else if(a===null) store.set(k,n); }
+    else if(a&&n&&typeof a==='object'&&typeof n==='object'&&!Array.isArray(a)&&/seen|sues|ratees|liste|reflexes|plan|ech|lec|posf|ses|fav/.test(k)) store.set(k,Object.assign({},n,a)); else if(a===null) store.set(k,n); }
   const S=store.get('bf-srs',{}), r=store.get('bf-ratees',{}), s=store.get('bf-sues',{}); for(const i in s) if(r[i]) delete r[i]; store.set('bf-ratees',r); seen=store.get('cdd-seen',{}); seenLL=store.get('bf-seen-oral',{}); toast('Progression fusionnée : '+pl(Object.keys(S).length,'carte')); route();
 }
 function rappelCalendrier(){
@@ -2228,6 +2285,8 @@ function reglagesJour(){
 }
 function clicJour(T){
   let b; const c=s=>T.closest(s);
+  if((b=c('[data-ef]'))){ FE=b.dataset.ef; const y=scrollY; pageEcheances(1); scrollTo(0,y); return true; } if((b=c('[data-echj]'))){ ouvrirEch(b.dataset.echj); return true; }
+  if((b=c('[data-ech]'))){ const E=store.get('bf-ech',{}), i=b.dataset.ech; E[i]?delete E[i]:E[i]=1; store.set('bf-ech',E); const y=scrollY; pageEcheances(1); scrollTo(0,y); toast(E[i]?'Échéance passée':'Échéance remise à venir'); return true; }
   if((b=c('a[data-neuf]'))&&b.getAttribute('href')===location.hash){ route(); scrollTo(0,0); return true; }
   if((b=c('[data-fait]'))){ cocher(b.dataset.fait); if(navigator.vibrate) navigator.vibrate(8); return true; } if((b=c('[data-report]'))||c('[data-laisser]')){ const E=etatPlan(); b?E[b.dataset.report]=iso():E[c('[data-laisser]').dataset.laisser]=0; store.set('bf-plan',E); const y=scrollY; pagePlan(); scrollTo(0,y); return true; }
   if((b=c('[data-suivre]'))){ marquerJour('ec',b.dataset.suivre); ouvrirSuivi(b.dataset.suivre); return true; } if((b=c('[data-ct]'))){ actionCitation(b.dataset.ct); return true; } if((b=c('[data-at]'))){ actionAtelier(b.dataset.at,b.dataset.v); return true; }
